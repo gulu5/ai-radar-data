@@ -964,20 +964,6 @@
    "value_score": 70,
    "claim_difficulty": "易",
    "source_type": "媒体"
-  },
-  {
-   "id": 9999,
-   "name": "推送测试条目（看到弹窗说明通了）",
-   "benefit": "测试用，确认后删除",
-   "category": "免费模型/API",
-   "official_url": "https://github.com/gulu5/ai-radar-data",
-   "discovered_at": "2026-12-14T22:40:41+08:00",
-   "verified_at": "2026-12-14T22:40:41+08:00",
-   "value_score": 50,
-   "claim_difficulty": "易",
-   "source_type": "官方",
-   "status": "新发现",
-   "note": "推送链路测试"
   }
  ]
 }
