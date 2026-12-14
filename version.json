@@ -1,1 +1,1 @@
-{"version": "2.3.4", "versionCode": 22, "notes": ["首页新增状态筛选：新发现/已推送/待核实/已领取/已过期", "顶部扫描信息卡瘦身，同步时间/下次扫描/待核实数一目了然"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T19:16:39.432522+08:00"}
+{"version": "2.3.5", "versionCode": 23, "notes": ["修复立即扫描按钮竖排，顶部卡重排", "更新历史显示发布时间"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T19:22:45.992752+08:00"}
