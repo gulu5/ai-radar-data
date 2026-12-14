@@ -1,1 +1,1 @@
-{"version": "2.3.0", "versionCode": 18, "notes": ["过滤重做：强信号才命中，讨论/合集/抽奖推广全排除", "存量垃圾自动清理，本机条目上限30条7天过期", "云端核实条目排前面"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T17:11:17.568252+08:00"}
+{"version": "2.3.1", "versionCode": 19, "notes": ["修复滑动卡死：界面不再等后台扫描锁，清单解析移后台线程", "去掉逐项动画，降低阴影，滑动更顺"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T17:17:32.386635+08:00"}
