@@ -1,6 +1,36 @@
 {
   "deals": [
     {
+      "benefit": "官网称9款开源聊天模型免费、无需钱包/Key/注册，OpenAI兼容端点 https://blockrun.ai/api/v1，示例模型 nvidia/nemotron-3.5-bolt（131K上下文）；免费请求体上限128KB",
+      "card_required": "否（官网：No key, no wallet, no signup）",
+      "category": "免费模型/API",
+      "deadline": "免费档持续，官网未写截止；上游为NVIDIA免费档，提示词可能被用于改进服务，勿发敏感数据",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T17:01:00+08:00",
+      "id": 45,
+      "name": "BlockRun 免费模型 API（免Key免注册，9款开源模型）",
+      "note": "第三方网关路由NVIDIA免费档；限速官网未公布，以实际返回为准",
+      "official_url": "https://blockrun.ai/free-llama",
+      "realname_required": "否",
+      "source": "官网核实 2026-12-14",
+      "status": "新发现"
+    },
+    {
+      "benefit": "官网模型页在列多款限时免费：DeepSeek V4.1 Flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning/Super VL Free、Big Pickle、Muse Ember 1.1 Free、Hy4 flash Free、SubQ Savant 1.4 Free、Jev 1.13 Free等；免费档仅限OpenCode内使用，其他客户端403",
+      "card_required": "未确认（官网步骤写添加billing details与credits，是否免绑卡可用免费模型未官方确认）",
+      "category": "AI编程工具/免费模型",
+      "deadline": "限时免费，官网未写截止；部分模型有各自每日请求上限/地区限制",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T17:01:00+08:00",
+      "id": 44,
+      "name": "OpenCode Console 限时免费模型（仅OpenCode客户端内，待核实免绑卡）",
+      "note": "待核实：不加billing/不绑卡能否在OpenCode内直接用免费模型；数据条款各模型不同",
+      "official_url": "https://opencode.ai/docs/console/models",
+      "realname_required": "未确认",
+      "source": "官网核实 2026-12-14",
+      "status": "待核实"
+    },
+    {
       "benefit": "未绑定支付方式即Free Tier：每模型20次/分钟、20次/天、20万Token/天；当前文档列 gpt-oss-120b、gemma-4-31B-it 等Preview模型",
       "card_required": "否（官网明示Free Tier为未绑支付方式）",
       "category": "免费模型/API",
