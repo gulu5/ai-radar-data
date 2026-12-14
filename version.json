@@ -1,1 +1,1 @@
-{"version": "2.6.4", "versionCode": 33, "notes": ["修复补推：被仅高价值等过滤压住的条目关掉过滤后24小时内自动补弹，每轮最多5条", "已弹窗单独记账，夜间压住早上补，已领取不补"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T22:10:09.808246+08:00"}
+{"version": "2.6.5", "versionCode": 34, "notes": ["修复推送断档：云清单防回退，拉到旧清单保留本地", "雷达最新发现置顶", "状态计数按已弹窗记录判定", "清单恢复后24小时内未弹窗自动补弹"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T22:19:05.514653+08:00"}
