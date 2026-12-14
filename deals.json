@@ -1,6 +1,38 @@
 {
   "deals": [
     {
+      "benefit": "未绑定支付方式即Free Tier：每模型20次/分钟、20次/天、20万Token/天；当前文档列 gpt-oss-120b、gemma-4-31B-it 等Preview模型",
+      "card_required": "否（官网明示Free Tier为未绑支付方式）",
+      "category": "免费模型/API",
+      "deadline": "免费档持续，官方未写截止；Preview模型可能短通知下线",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T16:31:00+08:00",
+      "id": 43,
+      "name": "SambaNova SambaCloud Free Tier（不绑支付方式，每模型每日20次/20万Token）",
+      "note": "官网2026-12-14核实Free Tier定义与Preview仅供评估/实验、勿用于生产；每日20次口径见官方集成文档，20万Token/天见官方社区答复。绑支付方式即转Developer按量计费，不要绑。",
+      "official_url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "realname_required": "未确认",
+      "source": "聚合线索+SambaNova官方文档核实 2026-12-14",
+      "status": "新发现",
+      "updated_at": "2026-12-14T08:32:11.556Z"
+    },
+    {
+      "benefit": "标 :free 的模型零费用，匿名与登录均可调用，免费模型按IP限速200次/小时；模型名单轮换，以官方目录为准",
+      "card_required": "否（匿名可用）",
+      "category": "免费模型/API",
+      "deadline": "免费档持续，官方未写截止",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T16:31:00+08:00",
+      "id": 42,
+      "name": "Kilo AI Gateway :free 免费模型（匿名可用，每IP每小时200次）",
+      "note": "官网2026-12-14核实：:free模型zero cost，免费请求（匿名/登录）200次/小时/IP。坑：部分免费模型要求允许数据收集，可能用于改进/训练，勿发私密代码与个人数据；付费模型需余额，别误选。",
+      "official_url": "https://kilo.ai/docs/gateway/usage-and-billing",
+      "realname_required": "否（匿名可用）",
+      "source": "聚合线索+Kilo官方文档核实 2026-12-14",
+      "status": "新发现",
+      "updated_at": "2026-12-14T08:32:11.354Z"
+    },
+    {
       "benefit": "30天试用，每日1M tokens，全Core模型（含GLM-5.3/Qwen3.8-27B/DeepSeek V4.1 Flash等），更严限速+公平使用节流；模型有用量倍率，旗舰模型消耗更快",
       "card_required": "否（官网明示No credit card required）",
       "category": "免费模型/API",
