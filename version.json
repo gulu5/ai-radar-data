@@ -1,1 +1,1 @@
-{"version": "2.3.8", "versionCode": 26, "notes": ["设置「监控」与「监控平台」合并为一个栏目", "去掉本机扫描，只同步云端核实清单，新条目弹窗", "更新历史顶部显示当前与最新版本，全部版本列全"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T19:54:35.744986+08:00"}
+{"version": "2.4.0", "versionCode": 27, "notes": ["一键领取：去领取直达官方页，返回确认领到了吗", "我的额度：领取时间、到期倒计时、7天内到期汇总", "到期提醒：截止前3天/1天/当天各弹一次", "失效下架：已过期默认不显示"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T20:03:21.056993+08:00"}
