@@ -1,1 +1,1 @@
-{"version": "2.3.7", "versionCode": 25, "notes": ["设置新增监控平台三级菜单", "13个平台逐个列明网址、扫描方式与过滤规则", "网址可复制、可打开"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T19:43:49.100341+08:00"}
+{"version": "2.3.8", "versionCode": 26, "notes": ["设置「监控」与「监控平台」合并为一个栏目", "去掉本机扫描，只同步云端核实清单，新条目弹窗", "更新历史顶部显示当前与最新版本，全部版本列全"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T19:54:35.744986+08:00"}
