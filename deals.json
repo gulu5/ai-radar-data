@@ -1,6 +1,36 @@
 {
   "deals": [
     {
+      "id": 70,
+      "name": "Deepgram 新账号 $200 免费额度（语音转写/TTS，不绑卡）",
+      "category": "免费模型/API",
+      "benefit": "Pay as you go 新账号 $200 free credit，约43,000分钟（700+小时）Nova-3转写，也可用于TTS/Voice Agent；官网称不expire",
+      "deadline": "活动截止官网未写；官网定价页称额度no expiration（第三方称开发者文档写推广额度注册后1年，以控制台为准）",
+      "deadline_at": null,
+      "card_required": "不绑卡（官网明示 no credit card required，无卡时额度用完请求402，不自动扣费）",
+      "realname_required": "未确认（官网未写实名）",
+      "official_url": "https://deepgram.com/pricing",
+      "source": "Deepgram官网定价页核实 2026-12-14",
+      "discovered_at": "2026-12-14T19:31:00+08:00",
+      "status": "新发现",
+      "note": "只记录不自动注册；额度用完不要绑卡续用"
+    },
+    {
+      "id": 71,
+      "name": "ElevenLabs Free 免费版每月10,000 credits（待核实，官网抓取被拦）",
+      "category": "免费模型/API",
+      "benefit": "多家2026-12核对官网口径：Free $0每月10,000 credits，约10分钟TTS（1 credit/字符），含STT/音效/音乐等，非商用需署名，不滚存",
+      "deadline": "免费档持续，官网未写截止；每月重置",
+      "deadline_at": null,
+      "card_required": "未确认（第三方核对称no card needed，官网页本轮抓取被拦未亲核）",
+      "realname_required": "未确认",
+      "official_url": "https://elevenlabs.io/pricing",
+      "source": "第三方2026-12-04至12-08核对官网口径，本轮官网抓取被政策拦截待核实",
+      "discovered_at": "2026-12-14T19:31:00+08:00",
+      "status": "待核实",
+      "note": "待核实绑卡口径；首月$1 Starter等付费促销不要订；只记录不自动注册"
+    },
+    {
       "benefit": "FreeDNS用户9,999,999 coins，Apex Atlas即DeepSeek V4.1 Flash，OpenAI兼容；每Key并发上限2",
       "card_required": "不绑卡（NodeLoc/FreeDNS登录，官网未见绑卡/付费要求）",
       "category": "免费模型API",
