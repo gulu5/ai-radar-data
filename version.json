@@ -1,1 +1,1 @@
-{"version": "2.5.0", "versionCode": 28, "notes": ["数据护城河：核实时间/价值分/领取难度/来源类型", "数据洞察与历史档案", "领取反馈闭环与成功率统计"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T20:12:14.867705+08:00"}
+{"version": "2.6.0", "versionCode": 29, "notes": ["我的关注：多选分类+关键词，雷达为我推荐排序，设置后新条目只弹相关的", "领取前看清：预计步骤、绑卡/实名/难度、到账说明与坑点，卡片成本徽标", "信任分级：已核实+日期/待核实，价值分可点开看口径", "今日待签到台账+早上汇总提醒", "每日摘要模式：每轮同步最多一条汇总"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T20:26:14.713415+08:00"}
