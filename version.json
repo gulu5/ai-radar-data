@@ -1,1 +1,1 @@
-{"version": "2.6.6", "versionCode": 35, "notes": ["通知说明写清楚：状态栏/横幅悬浮/锁屏三档分开讲", "保活教程按系统分栏：小米/OPPO/vivo/华为/荣耀/三星/原生", "通知与权限页加直达系统通知设置入口"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T22:59:23.641251+08:00"}
+{"version": "2.6.7", "versionCode": 36, "notes": ["修复防回退误杀：云端正常删除1-2条不再被拦", "拦截后不长退避，手动立即同步可强制接受云端"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T23:15:19.972478+08:00"}
