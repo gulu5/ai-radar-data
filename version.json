@@ -1,1 +1,1 @@
-{"version": "2.6.1", "versionCode": 30, "notes": ["设置精简：去掉数据洞察、历史档案与云端监控平台列表", "云清单同步与监控合并为同步与监控", "检查更新移入更新历史页"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T20:34:08.387606+08:00"}
+{"version": "2.6.2", "versionCode": 31, "notes": ["修复推送设置页开关点不动，点击即时切换并持久化，整行可点", "同步与监控常驻开关、同步间隔同样修复"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T21:11:06.421984+08:00"}
