@@ -1,1 +1,1 @@
-{"version": "2.6.5", "versionCode": 34, "notes": ["修复推送断档：云清单防回退，拉到旧清单保留本地", "雷达最新发现置顶", "状态计数按已弹窗记录判定", "清单恢复后24小时内未弹窗自动补弹"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T22:19:05.514653+08:00"}
+{"version": "2.6.6", "versionCode": 35, "notes": ["通知说明写清楚：状态栏/横幅悬浮/锁屏三档分开讲", "保活教程按系统分栏：小米/OPPO/vivo/华为/荣耀/三星/原生", "通知与权限页加直达系统通知设置入口"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T22:59:23.641251+08:00"}
