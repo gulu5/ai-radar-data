@@ -1,6 +1,21 @@
 {
   "deals": [
     {
+      "benefit": "B站实测+中关村在线2026-11-30报道：新用户注册、下载超算互联网智能体客户端登录，在「新人专享」领1亿Tokens量包；新用户3款AI应用任选1款含光影智创每日免费生成3个10秒视频。与已推MaaS新客1000万为两个入口、称可叠加",
+      "card_required": "未确认（官方MaaS页未写此1亿包绑卡口径）",
+      "category": "免费模型/API",
+      "deadline": "报道称年终特惠2026-12-31截止；1亿包有效期官方页未取到",
+      "deadline_at": "2026-12-31T23:59:00+08:00",
+      "discovered_at": "2026-12-14T17:51:00+08:00",
+      "id": 54,
+      "name": "国家超算互联网客户端新人1亿Token+光影智创每日3个10秒视频（待核实）",
+      "note": "待核实：超算官网MaaS活动页只写新客1000万Token（已推）和光影智创免费 listing，未写客户端1亿包/每日3个10秒视频口径；领取以客户端「新人专享」实际显示为准。赠送Token用完可能自动扣现金余额（MaaS页规则），用完前停用；若要求绑卡/付费则放弃。另两款任选应用为付费（TRAE教育版1元/赤鸟9.9元）不要选。",
+      "official_url": "https://www.scnet.cn/help/docs/mainsite/sclaw/index.html",
+      "realname_required": "需要实名+人脸（B站实测口径）",
+      "source": "B站 http://www.bilibili.com/video/av117728543310234 + 中关村在线 https://pad.zol.com.cn/1278/12785908.html + 超算官网MaaS页核对 2026-12-14",
+      "status": "待核实"
+    },
+    {
       "benefit": "厂商NodeLoc帖称目前每天可免费领取100积分，在LunaWork里体验GPT等模型；另帖内放6张代金券（云手机3张+浏览器3张）先到先得，面额/有效期以客户端显示为准",
       "card_required": "未确认（官网页未写绑卡/自动续费，官网只列付费积分包）",
       "category": "AI云电脑/Agent",
