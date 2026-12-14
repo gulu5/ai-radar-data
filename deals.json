@@ -1,6 +1,38 @@
 {
   "deals": [
     {
+      "benefit": "上海AI实验室科研平台：官方Token Plan页有墨点余额与限时福利（墨点消耗50倍优惠）；第三方口径测试期每月10免费墨点、自研模型Intern-S2/Atria-Dawn/Agents-A1等0墨点限时免费，OpenAI兼容API",
+      "card_required": "未确认（官网页未写绑卡）",
+      "category": "免费模型/API",
+      "deadline": "测试期/限时免费，官网未写截止；墨点月度重置口径待核实",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T18:01:00+08:00",
+      "id": 55,
+      "name": "书生·端砚 Intern InkStone 墨点计划（待核实每月免费墨点）",
+      "note": "待核实：官网未登录页只确认墨点机制与限时福利，未写每月免费墨点数/0墨点模型名单/绑卡实名；10墨点与5000算力点为第三方口径，登录后以控制台为准。若要求绑卡/付费则放弃。",
+      "official_url": "https://discovery.intern-ai.org.cn/token-plan/home",
+      "realname_required": "未确认（第三方称微信/手机号注册）",
+      "source": "聚合线索+官网Token Plan页核对 2026-12-14",
+      "status": "待核实",
+      "updated_at": "2026-12-14T10:01:00.000Z"
+    },
+    {
+      "benefit": "官方文档：匿名（无API Key）2次/分钟/IP/模型，OpenAI兼容；带Key为400次/分钟但需Public Cloud项目（第三方称需支付方式，不要绑）",
+      "card_required": "否（匿名免Key免绑卡；带Key路径不要走）",
+      "category": "免费模型/API",
+      "deadline": "免费档持续，官网未写截止",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T18:01:00+08:00",
+      "id": 56,
+      "name": "OVHcloud AI Endpoints 匿名免费调用（待核实免费模型范围）",
+      "note": "待核实：官方文档确认匿名限速，但哪些模型匿名免费、付费模型匿名调用计费口径第三方实测冲突（有称仅Olala等免费标模型可用）；只用标Free模型小量测试，勿绑支付方式。",
+      "official_url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+      "realname_required": "否（匿名）",
+      "source": "聚合线索+OVHcloud官方文档核实 2026-12-14",
+      "status": "待核实",
+      "updated_at": "2026-12-14T10:01:00.000Z"
+    },
+    {
       "benefit": "B站实测+中关村在线2026-11-30报道：新用户注册、下载超算互联网智能体客户端登录，在「新人专享」领1亿Tokens量包；新用户3款AI应用任选1款含光影智创每日免费生成3个10秒视频。与已推MaaS新客1000万为两个入口、称可叠加",
       "card_required": "未确认（官方MaaS页未写此1亿包绑卡口径）",
       "category": "免费模型/API",
