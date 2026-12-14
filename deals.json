@@ -1,6 +1,22 @@
 {
   "deals": [
     {
+      "benefit": "FreeDNS用户9,999,999 coins，Apex Atlas即DeepSeek V4.1 Flash，OpenAI兼容；每Key并发上限2",
+      "card_required": "不绑卡（NodeLoc/FreeDNS登录，官网未见绑卡/付费要求）",
+      "category": "免费模型API",
+      "deadline": "运营帖与官网均未写截止；额度以登录后面板为准",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T19:29:13+08:00",
+      "id": 69,
+      "name": "nun.loc.cc 免费中转 FreeDNS用户9,999,999 coins（Apex Atlas=DeepSeek V4.1 Flash）",
+      "note": "第三方公益中转，上游与日志留存不明，勿发敏感内容；官网确认Apex Atlas可用、NodeLoc或FreeDNS登录，9,999,999 coins为运营帖口径且帖内用户确认已兑换成本0；未自动注册领取",
+      "official_url": "https://nun.loc.cc",
+      "realname_required": "未确认（官网未写实名）",
+      "source": "NodeLoc运营帖121952+官网nun.loc.cc核实 2026-12-14",
+      "status": "新发现",
+      "updated_at": "2026-12-14T11:30:45.207Z"
+    },
+    {
       "benefit": "s3-pro-free同模型$0/M UTF-8 bytes，$0余额可用，公平使用限额",
       "card_required": "不绑卡（官方写明$0余额可用）",
       "category": "免费模型API",
