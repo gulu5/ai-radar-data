@@ -1,1 +1,1 @@
-{"version": "2.3.6", "versionCode": 24, "notes": ["本机扫描新增 InfoQ中文、博客园，共13源", "过滤收紧真羊毛标准，教程评测合集推广等排除"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T19:36:48.251245+08:00"}
+{"version": "2.3.7", "versionCode": 25, "notes": ["设置新增监控平台三级菜单", "13个平台逐个列明网址、扫描方式与过滤规则", "网址可复制、可打开"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T19:43:49.100341+08:00"}
