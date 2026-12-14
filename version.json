@@ -1,1 +1,1 @@
-{"version": "2.2.0", "versionCode": 16, "notes": ["扫描来源扩到 42 个：新增 HackerNews、GitHub、B站、Cursor/OpenAI 社区等", "官方博客扩到 24 家：Claude、Mistral、DeepSeek、Modal、Daytona 等"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T16:54:17.919509+08:00"}
+{"version": "2.2.1", "versionCode": 17, "notes": ["去掉全部英文来源，只留 11 个中文源"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T17:05:09.122734+08:00"}
