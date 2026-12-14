@@ -1,1 +1,1 @@
-{"version": "2.0", "versionCode": 11, "notes": ["界面全面重写：Material 3 Expressive 设计，动态取色跟随壁纸", "浮动胶囊导航、折叠大标题、下拉刷新、入场动画", "设置新增外观选项：浅色/深色/纯黑"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T16:18:48.355097+08:00"}
+{"version": "2.0.1", "versionCode": 12, "notes": ["修复 v2.0 启动闪退"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T16:25:47.318302+08:00"}
