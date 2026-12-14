@@ -1,1 +1,1 @@
-{"version": "2.6.2", "versionCode": 31, "notes": ["修复推送设置页开关点不动，点击即时切换并持久化，整行可点", "同步与监控常驻开关、同步间隔同样修复"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T21:11:06.421984+08:00"}
+{"version": "2.6.3", "versionCode": 32, "notes": ["修复云清单拉取：raw直链优先防API限流，失败退避重试", "同步与监控显示真实状态与失败原因", "加发送测试通知与推送诊断，夜间压住的新条目早上补弹"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T21:52:31.368367+08:00"}
