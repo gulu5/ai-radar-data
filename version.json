@@ -1,1 +1,1 @@
-{"version": "1.7", "versionCode": 8, "notes": ["新增检查更新入口：设置关于组里点开看更新说明", "有新版亮红点，弹窗列更新内容，一键下载覆盖安装"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T15:42:40.098339+08:00"}
+{"version": "1.8", "versionCode": 9, "notes": ["新增条目详情页：点卡片看完整标题、额度、截止、备注", "详情页底部一键打开原网址、标记已领取、复制链接"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T15:45:57.935446+08:00"}
