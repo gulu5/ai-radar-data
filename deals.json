@@ -1,6 +1,25 @@
 {
  "deals": [
   {
+   "id": 76,
+   "name": "火山方舟新用户免费推理额度（每模型约50万Token，待核实额度数）",
+   "category": "免费模型/API",
+   "benefit": "官方文档：注册火山引擎即获新用户免费推理试用额度，按模型分别计算、主账号共享，仅抵扣按token后付费在线推理；第三方口径文本模型每模型约50万Token、Seedream图像各50-200张、联网每月2万次，实际以开通管理显示为准",
+   "deadline": "官网未写截止/有效期",
+   "deadline_at": null,
+   "card_required": "未确认（官方文档未写绑卡；额度耗尽后继续用需实名并手动开通，勿开通按量付费）",
+   "realname_required": "注册即可获额度（官方口径）；耗尽后继续使用需实名",
+   "official_url": "https://ark.volcengine.com/region:cn-beijing/docs/free-inference-quota",
+   "source": "NodeLoc汇总帖122254线索+火山方舟官方文档核实 2026-12-14",
+   "discovered_at": "2026-12-14T20:05:00+08:00",
+   "status": "待核实",
+   "note": "待核实每模型具体额度数：官方页只写一定额度、示例500k token，未列各模型赠额表。坑：安心体验模式默认关闭，已开通模型额度用完继续调用会按量计费，首次开通前先开启安心体验模式；插件/知识库/批量推理不抵扣。只记录不自动注册。",
+   "claim_difficulty": "中",
+   "source_type": "社区",
+   "value_score": 60,
+   "verified_at": ""
+  },
+  {
    "id": 75,
    "name": "讯飞星辰 MaaS Spark-X2.6 限时免费10亿Token（待核实截止口径）",
    "category": "免费模型/API",
