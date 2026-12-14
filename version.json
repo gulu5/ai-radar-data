@@ -1,1 +1,1 @@
-{"version": "2.2.1", "versionCode": 17, "notes": ["去掉全部英文来源，只留 11 个中文源"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T17:05:09.122734+08:00"}
+{"version": "2.3.0", "versionCode": 18, "notes": ["过滤重做：强信号才命中，讨论/合集/抽奖推广全排除", "存量垃圾自动清理，本机条目上限30条7天过期", "云端核实条目排前面"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T17:11:17.568252+08:00"}
