@@ -1,6 +1,38 @@
 {
   "deals": [
     {
+      "benefit": "新账号 $10 credit，可用于 API/SDK/Playground；官方文档称3个月有效，定价页口径7天，以短者规划",
+      "card_required": "不绑卡（定价页口径；额度用完/过期后继续用需填账单信息，勿绑）",
+      "category": "trial",
+      "deadline": "活动截止官方未写；额度有效期文档3个月/定价页7天口径冲突",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T18:31:00+08:00",
+      "id": 64,
+      "name": "AI21 Studio 新账号 $10 免费试用额度（Jamba API）",
+      "note": "Jamba Mini $0.20/$0.40每百万Token。只记录不自动注册。",
+      "official_url": "https://docs.ai21.com/docs/usage-cost",
+      "realname_required": "未确认",
+      "source": "AI21官方文档2026-12-14核实",
+      "status": "新发现",
+      "updated_at": "2026-12-14T10:32:32.576Z"
+    },
+    {
+      "benefit": "国际版内选 DeepSeek-V4.1-Flash 不扣 credits（0.00x）；其他模型/联网/沙箱仍扣积分，官方未公布每日上限",
+      "card_required": "不绑卡",
+      "category": "free_model",
+      "deadline": "2026-12-14 截止（官方未写时区，今天最后一天）",
+      "deadline_at": "2026-12-14T23:59:59+08:00",
+      "discovered_at": "2026-12-14T18:31:00+08:00",
+      "id": 63,
+      "name": "腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash 限时免费（今日截止）",
+      "note": "仅国际版 workbuddy.ai，国内版是混元Hy4 flash限免至12-31（已记录）。只记录不自动领取。",
+      "official_url": "https://x.com/WorkBuddy_AI",
+      "realname_required": "未确认（国际版账号登录）",
+      "source": "官方X公告+腾讯新闻转述，2026-12-14核实",
+      "status": "新发现",
+      "updated_at": "2026-12-14T10:32:32.546Z"
+    },
+    {
       "benefit": "官方定价/文档：Free每月含Vibe与Studio试用用量额度（聊天/搜索/编码会话受限）；B站称豪送300刀、社区称$300 Vibe池，官方公开页未写$300金额",
       "card_required": "不绑卡（官方文档称Free mode无需信用卡；API调用不含免费额度，需预付按量或Pro/Team，勿绑卡充值）",
       "category": "免费模型/AI编程工具",
