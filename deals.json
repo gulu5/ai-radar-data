@@ -1,6 +1,22 @@
 {
   "deals": [
     {
+      "benefit": "免费车道免登录免Key直连OpenCode/Kilo公共网关，不限量但有速率限制；EAC渠道需GitHub登录+Star",
+      "card_required": "不绑卡",
+      "category": "免费模型",
+      "deadline": "官方未写截止；上游免费额度随时可限流/收费/下线",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T18:05:55+08:00",
+      "id": 57,
+      "name": "dsh-our-free-model 免费模型聚合插件（DeepSeek V4.1 Flash/Kimi K3等）",
+      "note": "B站原帖2026-10-16发布，仓库README核实。Kilo池prompt可能被上游记录用于改进服务，EAC运营方可见请求正文，勿发密码/密钥/敏感内容。未安装运行。",
+      "official_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "realname_required": "不实名（EAC需GitHub登录）",
+      "source": "B站",
+      "status": "新发现",
+      "updated_at": "2026-12-14T10:06:48.776Z"
+    },
+    {
       "benefit": "上海AI实验室科研平台：官方Token Plan页有墨点余额与限时福利（墨点消耗50倍优惠）；第三方口径测试期每月10免费墨点、自研模型Intern-S2/Atria-Dawn/Agents-A1等0墨点限时免费，OpenAI兼容API",
       "card_required": "未确认（官网页未写绑卡）",
       "category": "免费模型/API",
