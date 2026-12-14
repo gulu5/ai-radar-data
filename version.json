@@ -1,1 +1,1 @@
-{"version": "2.3.1", "versionCode": 19, "notes": ["修复滑动卡死：界面不再等后台扫描锁，清单解析移后台线程", "去掉逐项动画，降低阴影，滑动更顺"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T17:17:32.386635+08:00"}
+{"version": "2.3.2", "versionCode": 20, "notes": ["新增推送设置：手机推送总开关、六大分类开关（免费模型/API、AI云电脑、免费GPU、免费VPS、积分活动、会员试用）", "仅推送高价值：只弹额度大或3天内截止的条目", "App内弹窗提醒、震动、夜间免打扰开关，全部真实生效", "设置页排版优化，行高统一不遮挡"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-14T17:57:25.869870+08:00"}
