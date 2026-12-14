@@ -926,6 +926,44 @@
    "value_score": 45,
    "claim_difficulty": "易",
    "source_type": "媒体"
+  },
+  {
+   "id": 96,
+   "name": "Today AI 新用户注册3亿Tokens+3个月Pro（基础版永久免费，平台内额度无对外API）",
+   "category": "免费模型/API",
+   "benefit": "官网首页确认新用户注册即领3亿Tokens、畅享3个月Pro权益、基础版永久免费；额度按模型倍率消耗，不提供对外API Key，国内站与国际站账号不互通",
+   "deadline": "活动截止官网未写；3个月Pro自注册起算，3亿Tokens有效期官网未写",
+   "deadline_at": null,
+   "card_required": "未确认（官网首页未写绑卡，基础版永久免费）",
+   "realname_required": "未确认（第三方口径手机号或邮箱注册）",
+   "official_url": "https://todayai.cn/",
+   "source": "媒体线索+Today AI官网首页核实 2026-12-14",
+   "discovered_at": "2026-12-14T22:31:00+08:00",
+   "status": "新发现",
+   "note": "只记录不自动注册。平台内额度，不能接入第三方工具。",
+   "verified_at": "2026-12-14T22:31:00+08:00",
+   "value_score": 85,
+   "claim_difficulty": "中",
+   "source_type": "媒体"
+  },
+  {
+   "id": 95,
+   "name": "Vikasit Nova 每日200万免费Token（GitHub登录，不绑卡，OpenAI兼容）",
+   "category": "免费模型/API",
+   "benefit": "官网确认每个登录开发者每日200万Token免费（Vikasit Nova模型），no card required，GitHub登录秒得Key，OpenAI兼容接口；免费额度可随时调整或取消，公平使用限制",
+   "deadline": "免费档持续，官网未写截止；额度可随时调整",
+   "deadline_at": null,
+   "card_required": "不绑卡（官网明示no card required）",
+   "realname_required": "不实名（GitHub登录）",
+   "official_url": "https://vikasit.ai/inference",
+   "source": "媒体线索+Vikasit官网核实 2026-12-14",
+   "discovered_at": "2026-12-14T22:31:00+08:00",
+   "status": "新发现",
+   "note": "只记录不自动注册。仅Nova模型免费，其他模型按量付费勿调用。",
+   "verified_at": "2026-12-14T22:31:00+08:00",
+   "value_score": 70,
+   "claim_difficulty": "易",
+   "source_type": "媒体"
   }
  ]
 }
