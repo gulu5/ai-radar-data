@@ -1,6 +1,36 @@
 {
   "deals": [
     {
+      "benefit": "30天试用，每日1M tokens，全Core模型（含GLM-5.3/Qwen3.8-27B/DeepSeek V4.1 Flash等），更严限速+公平使用节流；模型有用量倍率，旗舰模型消耗更快",
+      "card_required": "否（官网明示No credit card required）",
+      "category": "免费模型/API",
+      "deadline": "试用30天，活动截止官方未写；试用后需选付费计划",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T16:01:00+08:00",
+      "id": 40,
+      "name": "Regolo.ai 30天免费试用每日100万Token（不绑卡）",
+      "note": "官网2026-12-14核实：30-day free trial, 1M tokens/day, all Core Models, no credit card, no commitment。短期限时试用，非长期免费档。",
+      "official_url": "https://regolo.ai/pricing/",
+      "realname_required": "未确认",
+      "source": "官网定价页核实 2026-12-14",
+      "status": "新发现"
+    },
+    {
+      "benefit": "免费档至多3GB RAM（基础2.5GB，boost至3GB）、200% CPU、5GB存储、1备份/1数据库/1端口；Bot/应用512MB每周签到保持在线。非通用VPS/root，游戏/Bot托管形态",
+      "card_required": "否（官网明示No credit card required）",
+      "category": "免费VPS/云服务器",
+      "deadline": "免费档持续官方未写截止；新免费服需排队等容量，Minecraft闲置15分钟休眠、玩家加入唤醒",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T16:01:00+08:00",
+      "id": 41,
+      "name": "Enzonic 免费档服务器（至多3GB，需排队）",
+      "note": "官网2026-12-14核实。不符合长期常开Linux VPS偏好：会休眠、需排队、无root口径，仅作免费Bot/游戏服备选；勿伪装用途绕过其规则。",
+      "official_url": "https://enzonic.com/pricing",
+      "realname_required": "未确认",
+      "source": "NodeLoc线索+官网定价页核实 2026-12-14",
+      "status": "新发现"
+    },
+    {
       "name": "You.com API 新账号 $100 免费额度（不绑卡）",
       "category": "免费模型/API",
       "benefit": "新账号注册送$10、验证账号（GitHub或工作邮箱）再送$90，合计$100，约20,000次 Web Search 调用；另有免key MCP 每日100次查询",
@@ -546,6 +576,5 @@
       "source": "已推清单导入",
       "status": "已推送"
     }
-  ],
-  "updated": "2026-12-14T15:31:00+08:00"
+  ]
 }
