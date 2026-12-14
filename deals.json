@@ -1,6 +1,22 @@
 {
   "deals": [
     {
+      "benefit": "邮箱注册一次性100,000,000 Token（官网现口径为once，非每日；5次/分钟、5并发，OpenAI兼容）",
+      "card_required": "不绑卡",
+      "category": "免费模型/API",
+      "deadline": "官网未写截止；免费注册按小时分批开放",
+      "deadline_at": null,
+      "discovered_at": "2026-12-14T18:14:11+08:00",
+      "id": 59,
+      "name": "100milionseek 注册送1亿Token（deepseek-v4.1-flash-free）",
+      "note": "官网核实：Free档100M once，付费Pass才有每日额度勿买；一人一号，勿用一次性邮箱。",
+      "official_url": "https://100milionseek.top/",
+      "realname_required": "不实名（邮箱+人机验证）",
+      "source": "B站实时雷达",
+      "status": "新发现",
+      "updated_at": "2026-12-14T10:14:54.296Z"
+    },
+    {
       "benefit": "官方定价页：免费Free每月500积分、2个云端任务并发；官方社区2026-12-03/12-05确认免费用户PC端每日签到100积分（31个自然日有效）。新人注册积分口径冲突（计费文档1500/下载页1000/有人未到账），以客户端实际到账为准，不计入保证额度",
       "card_required": "未确认（免费档无需付费；会员连续包月自动续费，勿订）",
       "category": "AI编程工具/积分活动",
