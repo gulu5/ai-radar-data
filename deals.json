@@ -115,7 +115,7 @@
    "usage": "免费模型API额度（第三方网关）",
    "featured": false,
    "pinned": false,
-   "tip": "每日登录签到领$25，勿发敏感内容，勿充值（在线充值未开启）"
+   "tip": "每日登录签到领$25，勿发敏感内容，勿充值（在线充值未开启）（返利链接/推广）"
   },
   {
    "id": 201,
@@ -492,7 +492,7 @@
    "value_score": 30,
    "claim_difficulty": "易",
    "source_type": "社区首发",
-   "tip": "邀请制，用此链接注册后评论收款ID",
+   "tip": "邀请制，用此链接注册后评论收款ID（返利链接/推广）",
    "pinned": false,
    "featured": false,
    "has_referral": true,
