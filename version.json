@@ -1,1 +1,1 @@
-{"version": "2.7.7", "versionCode": 44, "notes": ["热门/最新切换：热门按点击率排序", "状态筛选重构整合一行"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T13:37:12.725839+08:00"}
+{"version": "2.7.8", "versionCode": 45, "notes": ["首页排版重构：搜索置顶，同步状态精简一行", "推荐并入热门：核心精选置顶带推荐标，去掉横滑小卡片", "状态行等宽不截断"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T13:46:38.120148+08:00"}
