@@ -1,1 +1,1 @@
-{"version": "2.7.3", "versionCode": 40, "notes": ["详情页精简：只留额度、技巧、绑卡/实名一行、截止与去领取", "修重复矛盾文案，结论只写一次"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T11:02:51.810616+08:00"}
+{"version": "2.7.4", "versionCode": 41, "notes": ["每条写明推送时间：卡片显示推送 HH:mm，跨天带日期", "重磅推荐卡与详情页也有推送时间"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T12:00:06.621591+08:00"}
