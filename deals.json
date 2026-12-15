@@ -59,7 +59,7 @@
    "status": "新发现",
    "note": "已按授权用GitHub登录并Authorize，回调反复Authentication Error/Failed to fetch，未进控制台、$200是否到账未确认；未绑卡未付费。Google登录不可用，稍后重试GitHub。",
    "tip": "GitHub登录回调报错时稍后重试，勿改绑卡；进控制台先确认$200额度再用",
-   "featured": true,
+   "featured": false,
    "pinned": false,
    "verified_at": "2026-12-15T13:31:00+08:00",
    "value_score": 82,
@@ -799,7 +799,7 @@
    "benefit": "官网称新账号$100 credit，可跑Ray分布式CPU/GPU工作负载（第三方口径约T4 176小时/A100约20小时）；无持续免费档，额度用完需付费勿绑",
    "deadline": "待核实，官网未写活动截止/额度有效期",
    "deadline_at": null,
-   "card_required": "绑卡未确认（官网平台页未写绑卡，第三方称开始不绑卡、超额才需支付方式；注册若要求绑卡则放弃）",
+   "card_required": "需绑卡（绑卡未确认（官网平台页未写绑卡，第三方称开始不绑卡、超额才需支付方式；注册若要求绑卡则放弃））",
    "realname_required": "未确认",
    "official_url": "https://www.anyscale.com/platform",
    "source": "媒体线索，Anyscale官方平台页核实$100口径 2026-12-15",
@@ -2277,7 +2277,7 @@
    "verified_at": "2026-12-13T09:00:00+08:00",
    "tip": "每日登录领120积分，12-15截止别断签",
    "pinned": false,
-   "featured": true
+   "featured": false
   }
  ]
 }
