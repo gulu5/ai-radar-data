@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "benefit": "DeepSeek-V4.1-Flash-NVFP4、MiniMax-M3.1-Flash、Qwen2.5-1.5B 输入输出Token全$0，OpenAI兼容 api.packet.ai/v1",
+   "card_required": "不绑卡",
+   "category": "免费模型/API",
+   "deadline": "Until Dec 16, 2026",
+   "deadline_at": "2026-12-16T23:59:59Z",
+   "discovered_at": "2026-12-16T07:02:44+08:00",
+   "id": 48,
+   "name": "Packet.ai Token Factory 限时免费模型",
+   "note": "活动延期：截止由 2026-12-16T00:00:00Z 延至 2026-12-16T23:59:59Z（官方页复查）",
+   "official_url": "https://packet.ai/token-factory-free",
+   "realname_required": "需短信验证码（每账号一次）",
+   "source": "V2EX线索+官网核实 2026-12-14",
+   "status": "新发现",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 68,
+   "verified_at": "2026-12-16T07:02:44+08:00",
+   "tip": "12-16后转按量计费，届时停用删Key",
+   "pinned": false,
+   "featured": false,
+   "quota": {
+    "amount": null,
+    "unit": "",
+    "period": "",
+    "raw": "DeepSeek-V4.1-Flash-NVFP4、MiniMax-M3.1-Flash、Qwen2.5-1.5B 输入输出Token全$0，OpenAI兼容 "
+   }
+  },
+  {
+   "name": "QuiverAI Arrow 2.5 和 Arrow 2.5 Telos AI Gateway 免费使用",
+   "category": "免费模型/API",
+   "benefit": "Arrow 2.5 与 Arrow 2.5 Telos 可在 Vercel AI Gateway 使用；Arrow 2.5 免费至 2026-12-18，均为预览版 SVG 生成模型，支持文本/图片/现有 SVG 输入，返回可编辑矢量图形。",
+   "deadline": "Friday, December 18, 2026",
+   "deadline_at": "2026-12-18T23:59:59Z",
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+官方页未说明是否需实名",
+   "auto_renewal": "未确认+官方页未说明",
+   "eligibility": "未确认+官方页未说明地区/资格限制",
+   "official_url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+   "source": "Vercel官方线索+官方页核实 2026-12-16",
+   "discovered_at": "2026-12-16T07:02:07+08:00",
+   "status": "新发现",
+   "note": "免费期明确，但官方页未写是否有账号/绑卡门槛。",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 82,
+   "verified_at": "2026-12-16T07:02:28+08:00",
+   "quota": {
+    "amount": null,
+    "unit": "",
+    "period": "",
+    "raw": "Arrow 2.5 与 Arrow 2.5 Telos 可在 Vercel AI Gateway 使用；Arrow 2.5 免费至 2026-12-18，均为预"
+   },
+   "cross_checked": "deepseek/deepseek-v4.1-flash-1017",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 229,
+   "featured": false
+  },
+  {
    "benefit": "Neon 官网原文：Databricks Startup Program，Launch faster with up to $200K in credits；The Databricks Startup Program supports both self-funded and VC-backed startups. Self-funded startups should have less than $1M in funding and be in early-stage product development. VC-backed startups should have raised at least $1M or be participating in a recognized startup accelerator；Fill out an application and we’ll get back to you within a few business days",
    "card_required": "绑卡未确认（官网申请页未写绑卡要求）",
    "category": "积分活动",
@@ -3878,34 +3940,6 @@
    }
   },
   {
-   "benefit": "DeepSeek-V4.1-Flash-NVFP4、MiniMax-M3.1-Flash、Qwen2.5-1.5B 输入输出Token全$0，OpenAI兼容 api.packet.ai/v1",
-   "card_required": "不绑卡",
-   "category": "免费模型/API",
-   "deadline": "2026-12-16 00:00 UTC起按量收费（北京时间12-16 08:00）",
-   "deadline_at": "2026-12-16T00:00:00Z",
-   "discovered_at": "2026-12-14T17:31:00+08:00",
-   "id": 48,
-   "name": "Packet.ai Token Factory 限时免费模型",
-   "note": "非云电脑/服务器类，只记录推送不自动领取；12-16后自动转按量计费，届时停用/删key",
-   "official_url": "https://packet.ai/token-factory-free",
-   "realname_required": "需短信验证码（每账号一次）",
-   "source": "V2EX线索+官网核实 2026-12-14",
-   "status": "新发现",
-   "claim_difficulty": "中",
-   "source_type": "社区首发",
-   "value_score": 68,
-   "verified_at": "2026-12-14T17:31:00+08:00",
-   "tip": "12-16后转按量计费，届时停用删Key",
-   "pinned": false,
-   "featured": false,
-   "quota": {
-    "amount": null,
-    "unit": "",
-    "period": "",
-    "raw": "DeepSeek-V4.1-Flash-NVFP4、MiniMax-M3.1-Flash、Qwen2.5-1.5B 输入输出Token全$0，OpenAI兼容 "
-   }
-  },
-  {
    "benefit": "Free $0：1台CPU Basic Studio（4vCPU/16GB，每4小时重启/休眠）、50GB持久存储；GPU按量付费不领",
    "card_required": "不绑卡",
    "category": "免费GPU",
@@ -4095,33 +4129,6 @@
     "unit": "GB",
     "period": "",
     "raw": "免费档至多3GB RAM（基础2.5GB，boost至3GB）、200% CPU、5GB存储、1备份/1数据库/1端口；Bot/应用512MB每周签到保持在线。"
-   }
-  },
-  {
-   "benefit": "每日登录 120 积分",
-   "card_required": "绑卡未确认",
-   "category": "积分活动",
-   "deadline": "2026-12-15 24:00",
-   "deadline_at": "2026-12-16T00:00:00+08:00",
-   "discovered_at": "2026-12-13T09:00:00+08:00",
-   "name": "扣子/TRAE 轻量版每日登录 120 积分",
-   "note": "",
-   "official_url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
-   "realname_required": "未确认",
-   "source": "已推清单导入",
-   "status": "已推送",
-   "claim_difficulty": "易",
-   "source_type": "媒体",
-   "value_score": 73,
-   "verified_at": "2026-12-13T09:00:00+08:00",
-   "tip": "每日登录领120积分，12-15截止别断签",
-   "pinned": false,
-   "featured": false,
-   "quota": {
-    "amount": 120.0,
-    "unit": "积分",
-    "period": "每日",
-    "raw": "每日登录 120 积分"
    }
   }
  ]
