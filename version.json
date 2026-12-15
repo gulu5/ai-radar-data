@@ -1,1 +1,1 @@
-{"version": "2.7.5", "versionCode": 42, "notes": ["推荐改名扩围", "卡片缩小", "页面过渡动画"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T12:40:20.656481+08:00"}
+{"version": "2.7.6", "versionCode": 43, "notes": ["详情页返回停在原位置，不再刷新回置顶", "过期活动自动删除，云端同步清理"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T12:49:45.687065+08:00"}
