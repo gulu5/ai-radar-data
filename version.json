@@ -1,1 +1,1 @@
-{"version": "2.8.1", "versionCode": 48, "notes": ["推送提速：同步默认1分钟，周期扣除同步耗时", "实时同步长连接：清单一变立即拉取弹窗，断线重连+轮询兜底", "回前台立即同步，拉取无缓存，失败更快重试"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T15:12:28.298848+08:00"}
+{"version": "2.8.2", "versionCode": 49, "notes": ["设置精简：通知与权限、同步与监控删冗长说明", "绑卡类推送开关移到推送设置"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T15:31:04.315896+08:00"}
