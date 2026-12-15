@@ -1,40 +1,6 @@
 {
  "deals": [
   {
-   "name": "HOST-C Burst Hour 10:47–11:47 UTC：€25/€50 gift card + 等额coupon + NVMe VPS €7.41/mo",
-   "category": "免费VPS",
-   "benefit": "Burst Hour：10:47–11:47 UTC；€25 card=€25 account credit + separate €25 coupon；€50 card=€50 account credit + separate €50 coupon；信用可支付任意账单/续费；coupon仅支付新月付或季付服务的首张账单一次（有效6个月，按首张账单封顶）；NVMe VPS：1 vCPU Xeon Scalable Gen 2（KVM）、2GB DDR4、60GB NVMe、2TB traffic、1Gbps端口、1 IPv4 + /64 IPv6、1 free backup slot（罗马尼亚 Oradea，AS211462），€7.41/mo 或 €22.22/qtr 递归；€25 Burst卡的coupon覆盖首个季度；另需视情况加VAT。",
-   "deadline": "未在该条目文本中明确（仅给出 Burst Hour 时间窗 10:47–11:47 UTC）",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明（未在文本中给出地区/实名/名额之外的资格限制；提到每轮10 cards per value、一人一邮箱）",
-   "official_url": "https://host-c.com/gift-card/",
-   "source": "LowEndTalk线索+官方页核实 2026-12-15",
-   "discovered_at": "2026-12-15T23:06:02+08:00",
-   "status": "新发现",
-   "note": "注意 Burst Hour 仅1小时且未公布具体抓取时间、coupon仅覆盖首张账单一次（非永久优惠），并可能有VAT。",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "社区首发",
-   "value_score": 42,
-   "verified_at": "2026-12-15T23:06:09+08:00",
-   "quota": {
-    "amount": 6.0,
-    "unit": "个月",
-    "period": "",
-    "raw": "Burst Hour：10:47–11:47 UTC；€25 card=€25 account credit + separate €25 coupon；€50"
-   },
-   "cross_checked": "",
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "id": 227,
-   "featured": false
-  },
-  {
    "benefit": "Neon 官网原文：Databricks Startup Program，Launch faster with up to $200K in credits；The Databricks Startup Program supports both self-funded and VC-backed startups. Self-funded startups should have less than $1M in funding and be in early-stage product development. VC-backed startups should have raised at least $1M or be participating in a recognized startup accelerator；Fill out an application and we’ll get back to you within a few business days",
    "card_required": "绑卡未确认（官网申请页未写绑卡要求）",
    "category": "积分活动",
