@@ -1210,6 +1210,27 @@
       "source_type": "媒体",
       "tip": "MoMA控制台模型广场右上角入口；限流3000/分钟，只覆盖部分自营模型",
       "pinned": false
+    },
+    {
+      "id": 114,
+      "name": "Altare Always Free 免费应用/游戏服托管（规格以控制台为准）",
+      "category": "免费VPS/云服务器",
+      "benefit": "Always Free资源池：官网首页6GB内存/150% CPU/10GB磁盘/至多4台，官方帮助页新团队4GB/125% CPU/40GB/2槽，LowEndTalk厂商帖4GiB/125%/15GiB；含10GB U3对象存储+1GB KV，Linux沙箱/Node/Python/Docker/游戏服，不闲置休眠",
+      "deadline": "免费档持续，官方称无试用无到期；规格口径冲突以新账号控制台实际分配为准，容量满可能开不出",
+      "deadline_at": null,
+      "card_required": "不绑卡（官网明示无需支付信息，Plus可选勿订）",
+      "realname_required": "无需实名（邮箱注册；bolts/奖励/商店需绑Discord）",
+      "official_url": "https://altare.gg/en/help/getting-started/free-package",
+      "source": "LowEndTalk厂商帖2026-12-14+官网首页/帮助页核实2026-12-15",
+      "discovered_at": "2026-12-15T07:57:56+08:00",
+      "status": "新发现",
+      "note": "只记录不自动领取。容器/托管形态非完整VM、无systemd口径第三方实测；新加坡/洛杉矶/达拉斯/阿姆斯特丹等标准区以容量为准；勿订Plus/Business，勿开auto top-up绑卡",
+      "verified_at": "2026-12-15T07:57:56+08:00",
+      "value_score": 65,
+      "claim_difficulty": "中",
+      "source_type": "社区首发",
+      "tip": "邮箱注册不绑卡；规格三处口径不一先看控制台分配，bolts需绑Discord，第三方实测称启动可能还要手机号",
+      "pinned": false
     }
   ]
 }
