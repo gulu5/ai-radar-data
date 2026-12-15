@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "HOST-C Burst Hour 10:47–11:47 UTC 礼品卡€25/€50（NVMe VPS约€7.41/月）",
+   "category": "免费VPS",
+   "benefit": "Burst Hour（10 cards per value, one per email）：€25卡=€25账号信用+单独€25优惠券；€50卡=€50账号信用+单独€50优惠券。信用用于支付任何账单/续费；优惠券仅支付新月付或季付服务的首笔账单一次，有效6个月，上限为该首笔账单；方案：NVMe VPS 1 vCPU Xeon、2GB DDR4、60GB NVMe、2TB流量、1Gbps、IPv4+ /64 IPv6、1个免费备份槽（罗马尼亚Oradea），€7.41/mo（或€22.22/qtr）递归；优惠券可覆盖该方案首季；另计适用VAT。",
+   "deadline": "10:47–11:47 UTC（Burst Hour当日时段）",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明（帖子仅给出Burst Hour与优惠券适用范围，未在此处给出地区/实名/是否仅新用户等完整资格）",
+   "official_url": "https://host-c.com/gift-card/",
+   "source": "LowEndTalk线索+官方页核实 2026-12-15",
+   "discovered_at": "2026-12-15T22:10:47+08:00",
+   "status": "新发现",
+   "note": "需在指定Burst Hour内以邮箱领取礼品卡/优惠券；优惠券仅用于首季一次且有上限，可能不等同于长期免费。",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 68,
+   "verified_at": "2026-12-15T22:11:42+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 220,
+   "featured": false
+  },
+  {
    "name": "模思智能 MOSS-Live 1.1 API 12月14日至20日限时免费（Demo征集报名可获2000点 MOSS API积分）",
    "category": "免费模型/API",
    "benefit": "原文：12月14日至20日，MOSS-Live 1.1 API 面向开发者限时免费开放；开发者可免费调用 MOSS-Live 1.1 API；MOSS-Live Demo 征集计划将持续至 2027 年 1 月 1 日，报名可获 2000 点 MOSS API 积分；可在 MOSS API 平台的 Playground 体验实时对话，也可创建 API Key，在服务端通过 WebSocket 接口指定模型 moss-live-1.1",
