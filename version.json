@@ -1,1 +1,1 @@
-{"version": "2.7.2", "versionCode": 39, "notes": ["配色统一：中性底色加单一低饱和强调色，不再五颜六色", "分类/徽标/状态同类同色，全页统一，保持精简卡片"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T10:50:45.377260+08:00"}
+{"version": "2.7.3", "versionCode": 40, "notes": ["详情页精简：只留额度、技巧、绑卡/实名一行、截止与去领取", "修重复矛盾文案，结论只写一次"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-15T10:58:22.148857+08:00"}
