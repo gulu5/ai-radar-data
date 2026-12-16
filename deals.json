@@ -1,6 +1,40 @@
 {
  "deals": [
   {
+   "name": "Amp Free Agent 免费 Hobby 层（自带模型 key，无 Amp 代币费用）",
+   "category": "会员试用",
+   "benefit": "Hobby 层免费：全部产品功能、公有/私有仓库；用自己电脑上的 runner 跑 Amp agent 免费；自带模型订阅/key（BYOK）无 Amp 代币费用与限制（Enterprise 层除外）；无需月度订阅即可用 ChatGPT 订阅；Orbs（Amp 托管远程电脑）按量付费；Megawatt $20/mo 含 45,000 分钟/月 Orbs（付费层）",
+   "deadline": "官网未写截止时间（长期免费层）",
+   "deadline_at": null,
+   "card_required": "不绑卡（官网未提及绑卡，Hobby 免费层无需月费）",
+   "realname_required": "未确认（官网未说明注册是否需实名）",
+   "auto_renewal": "否（免费层无订阅，付费层需自行购买）",
+   "eligibility": "未确认（官网未写地区限制；Teams 层任意规模团队免额外费用，SSO 需至少一名成员在付费层）",
+   "official_url": "https://ampcode.com/news/free-agent",
+   "source": "Amp官方线索+官方页核实 2026-12-16",
+   "discovered_at": "2026-12-16T08:01:26+08:00",
+   "status": "新发现",
+   "note": "免费仅限自托管 runner + 自带模型 key，Amp 托管 Orbs 与 Amp 推理额度仍需付费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 50,
+   "verified_at": "2026-12-16T08:01:33+08:00",
+   "quota": {
+    "amount": null,
+    "unit": "",
+    "period": "",
+    "raw": "Hobby 层免费：全部产品功能、公有/私有仓库；用自己电脑上的 runner 跑 Amp agent 免费；自带模型订阅/key（BYOK）无 Amp 代币费"
+   },
+   "cross_checked": "",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 231,
+   "featured": false
+  },
+  {
    "benefit": "DeepSeek-V4.1-Flash-NVFP4、MiniMax-M3.1-Flash、Qwen2.5-1.5B 输入输出Token全$0，OpenAI兼容 api.packet.ai/v1",
    "card_required": "不绑卡",
    "category": "免费模型/API",
