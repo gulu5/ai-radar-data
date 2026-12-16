@@ -1,1 +1,1 @@
-{"version": "3.1.4", "versionCode": 74, "notes": ["本地缓存兜底", "推送/翻译修复"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "sha256": "2c5f70dd005c54eaf2c0242f512858fe71064b5f80e2d7c612ca5ef8f12bc989", "published_at": "2026-12-16T16:38:00+08:00"}
+{"version": "3.1.6", "versionCode": 76, "notes": ["推送三级分流", "obtain分级精选"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "sha256": "0f49e64a04a857a399318054355ac3cd1e03d897e38a4dc07d47234368ce6efc", "published_at": "2026-12-16T17:16:00+08:00"}
