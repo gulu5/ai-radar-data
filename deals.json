@@ -1,6 +1,40 @@
 {
  "deals": [
   {
+   "name": "10x-ing our Free Plan: Everyone Gets Ten Projects",
+   "category": "免费模型/API",
+   "benefit": "10x-ing our Free Plan: Everyone Gets Ten Projects（1 GB）",
+   "deadline": "官网未写截止",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认",
+   "auto_renewal": "未确认",
+   "eligibility": "未确认",
+   "official_url": "https://neon.com/blog/10x-projects-on-free-plan",
+   "source": "Neon官方线索+官方页核实 2026-12-16",
+   "discovered_at": "2026-12-16T10:08:33+08:00",
+   "status": "新发现",
+   "note": "规则直发,绑卡/截止未确认,领取前看官网",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 88,
+   "verified_at": "2026-12-16T11:05:27+08:00",
+   "quota": {
+    "amount": 1.0,
+    "unit": "GB",
+    "period": "",
+    "raw": "10x-ing our Free Plan: Everyone Gets Ten Projects（1 GB）"
+   },
+   "cross_checked": "",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 232,
+   "featured": false
+  },
+  {
    "name": "Amp Free Agent 免费 Hobby 层（自带模型 key，无 Amp 代币费用）",
    "category": "会员试用",
    "benefit": "Hobby 层免费：全部产品功能、公有/私有仓库；用自己电脑上的 runner 跑 Amp agent 免费；自带模型订阅/key（BYOK）无 Amp 代币费用与限制（Enterprise 层除外）；无需月度订阅即可用 ChatGPT 订阅；Orbs（Amp 托管远程电脑）按量付费；Megawatt $20/mo 含 45,000 分钟/月 Orbs（付费层）",
