@@ -1,4 +1,22 @@
 {
- "queue": [],
+ "queue": [
+  {
+   "title": "Muse注册送10亿token，免费专属VM",
+   "url": "https://www.nodeloc.com/t/110644",
+   "domain": "nodeloc.com",
+   "benefit": "注册送10亿token，免费专属VM",
+   "category": "免费模型/API",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（试用期后自动续费，领完关续费）",
+   "referral_note": "邀请奖励：双方各得10亿token",
+   "source": "NodeLoc",
+   "status": "pending_registration",
+   "invite_url": "",
+   "login_method": "",
+   "discovered_at": "2026-12-16T12:04:38+08:00",
+   "updated_at": "2026-12-16T12:12:44+08:00"
+  }
+ ],
  "registry": {}
 }
