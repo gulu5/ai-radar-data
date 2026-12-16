@@ -1,6 +1,40 @@
 {
  "deals": [
   {
+   "name": "藕片 API Claude 试用",
+   "category": "免费模型/API",
+   "benefit": "新用户首充活动，相当于免费赠送¥20 的额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://eopt.ai/",
+   "source": "V2EX线索+官方页核实 2026-12-16",
+   "discovered_at": "2026-12-16T11:03:16+08:00",
+   "status": "新发现",
+   "note": "额度较高，需绑卡",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-16T11:05:37+08:00",
+   "quota": {
+    "amount": null,
+    "unit": "",
+    "period": "",
+    "raw": "新用户首充活动，相当于免费赠送¥20 的额度"
+   },
+   "cross_checked": "",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 233,
+   "featured": false
+  },
+  {
    "name": "10x-ing our Free Plan: Everyone Gets Ten Projects",
    "category": "免费模型/API",
    "benefit": "10x-ing our Free Plan: Everyone Gets Ten Projects（1 GB）",
