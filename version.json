@@ -1,1 +1,1 @@
-{"version": "3.0.2", "versionCode": 62, "notes": ["清单/公告/更新切服务器接口", "热门改精选", "仓库改私有准备"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "published_at": "2026-12-16T11:58:00+08:00"}
+{"version": "3.1.2", "versionCode": 72, "notes": ["推送/翻译/质量闸修复", "精选可变动", "防白嫖令牌签名"], "apk_url": "https://raw.githubusercontent.com/gulu5/ai-radar-data/main/ai-radar.apk", "sha256": "0696e5f72b69d425764d38702cd224a510c50c08412f6078cd8ce52331e628f9", "published_at": "2026-12-16T14:37:00+08:00"}
