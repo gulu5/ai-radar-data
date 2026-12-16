@@ -63,9 +63,9 @@
    }
   },
   {
-   "name": "QuiverAI Arrow 2.5 和 Arrow 2.5 Telos AI Gateway 免费使用",
+   "name": "QuiverAI Arrow 2.5 免费使用至2026-12-18（Telos未确认免费）",
    "category": "免费模型/API",
-   "benefit": "Arrow 2.5 与 Arrow 2.5 Telos 可在 Vercel AI Gateway 使用；Arrow 2.5 免费至 2026-12-18，均为预览版 SVG 生成模型，支持文本/图片/现有 SVG 输入，返回可编辑矢量图形",
+   "benefit": "Arrow 2.5 在 Vercel AI Gateway 免费至 2026-12-18；Arrow 2.5 Telos 同步上线但官网未称免费。预览版 SVG 生成模型，支持文本/图片/现有 SVG 输入，返回可编辑矢量图形",
    "deadline": "Friday, December 18, 2026",
    "deadline_at": "2026-12-18T23:59:59Z",
    "card_required": "绑卡未确认",
