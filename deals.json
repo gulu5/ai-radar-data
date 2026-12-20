@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "OpenAI每月最高500美元API额度",
+   "category": "免费模型/API",
+   "benefit": "每月最高500美元API额度，适用于ChatGPT Pro和Business订阅用户",
+   "deadline": "未提及具体截止日期",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "ChatGPT Pro和符合条件的Business订阅用户",
+   "official_url": "https://help.openai.com/zh-hans-cn/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T20:21:11+08:00",
+   "status": "新发现",
+   "note": "额度较高，但需注意有效期和限制",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "verified_at": "2026-12-20T20:21:22+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 290,
+   "featured": false
+  },
+  {
    "name": "最新免费VPS又来了！GoLXC 永久免费 NAT VPS，免信用卡，邮箱即可申请！",
    "category": "免费VPS",
    "benefit": "永久免费 NAT VPS，免信用卡，邮箱即可申请",
