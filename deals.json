@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Teach Coding Remotely - free for public schools and 80% discount for everyone else",
+   "category": "免费模型/API",
+   "benefit": "免费对公立学校，其他用户80%折扣",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "公立学校和所有其他教育工作者",
+   "official_url": "https://replit.com/blog/remote",
+   "source": "Replit官方线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T16:28:02+08:00",
+   "status": "新发现",
+   "note": "官方活动，额度高，截止时间短",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 90,
+   "verified_at": "2026-12-20T16:28:15+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 231,
+   "featured": true
+  },
+  {
    "name": "WPPlugins/wilderwoods-alttext Bulk AI alt text generator",
    "category": "免费模型/API",
    "benefit": "40 free credits, no API keys, no subscriptions",
@@ -3033,7 +3060,7 @@
    "verified_at": "2026-12-14T18:14:11+08:00",
    "tip": "邮箱注册一次性1亿，一人一号勿用一次性邮箱",
    "pinned": false,
-   "featured": true
+   "featured": false
   },
   {
    "benefit": "官方定价页：免费Free每月500积分、2个云端任务并发；官方社区2026-12-03/12-05确认免费用户PC端每日签到100积分（31个自然日有效）。新人注册积分口径冲突（计费文档1500/下载页1000/有人未到账），以客户端实际到账为准，不计入保证额度",
