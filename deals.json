@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Poixe AI free LLM API credits",
+   "category": "免费模型/API",
+   "benefit": "免费LLM API额度",
+   "deadline": "官网未写截止",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://poixe.com/",
+   "source": "free-llm目录线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T17:07:50+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "verified_at": "2026-12-20T17:08:47+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 277,
+   "featured": false
+  },
+  {
    "name": "Microsoft Office 2024 Professional Plus + Project 2024 + Visio 2024 Lifetime Bundle",
    "category": "免费模型/API",
    "benefit": "包含 Microsoft Office 2024 Professional Plus, Project 2024 和 Visio 2024，终身激活，价格 $17，数字交付",
