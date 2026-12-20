@@ -28,6 +28,33 @@
    "featured": false
   },
   {
+   "name": "Vaaya free LLM API credits",
+   "category": "免费模型/API",
+   "benefit": "Free up to 200,000 tokens a day, with embeddings, speech and transcription on the same key",
+   "deadline": "No deadline specified",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "No",
+   "auto_renewal": "No",
+   "eligibility": "One free key per GitHub account. The account must be at least 90 days old",
+   "official_url": "https://vaaya.ai/free-llm-api",
+   "source": "free-llm目录线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T17:07:50+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 90,
+   "verified_at": "2026-12-20T17:10:05+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 281,
+   "featured": true
+  },
+  {
    "name": "Microsoft Office 2024 Professional Plus + Project 2024 + Visio 2024 Lifetime Bundle",
    "category": "免费模型/API",
    "benefit": "包含 Microsoft Office 2024 Professional Plus, Project 2024 和 Visio 2024，终身激活，价格 $17，数字交付",
@@ -268,7 +295,7 @@
    "invite_url": "",
    "referral_link": false,
    "id": 268,
-   "featured": true
+   "featured": false
   },
   {
    "name": "Requesty free LLM API credits",
