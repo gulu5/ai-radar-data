@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Artifacts Workers - Artifacts is now generally available and on the Workers Free tier",
+   "category": "免费模型/API",
+   "benefit": "Artifacts is now generally available to all Cloudflare customers on the Workers Free plan with included storage and operations",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未提及",
+   "official_url": "https://developers.cloudflare.com/changelog/post/2026-12-10-artifacts-ga/",
+   "source": "Cloudflare更新日志线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T16:31:09+08:00",
+   "status": "新发现",
+   "note": "官方更新日志确认活动真实存在，提供免费模型/API资源",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 80,
+   "verified_at": "2026-12-20T16:31:22+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 237,
+   "featured": false
+  },
+  {
    "name": "Teach Coding Remotely - free for public schools and 80% discount for everyone else",
    "category": "免费模型/API",
    "benefit": "免费对公立学校，其他用户80%折扣",
