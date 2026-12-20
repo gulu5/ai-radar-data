@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
+   "category": "免费VPS",
+   "benefit": "VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，Mac mini 租用",
+   "deadline": "截至 2026 年 12 月 26 日 23:59（北京时间）",
+   "deadline_at": "2026-12-26T23:59:00+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.v2ex.com/t/1266137",
+   "source": "V2EX线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T07:14:03+08:00",
+   "status": "新发现",
+   "note": "需绑卡，自动续费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T07:16:47+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 308,
+   "featured": false
+  },
+  {
    "name": "LiveTerminal.ai - 12 months FREE-TRIAL 2vCPU + 4GB | NEW YEAR OFFER",
    "category": "免费VPS",
    "benefit": "2vCPU + 4GB RAM, FREE for the first 12 months, then $4.99/month",
