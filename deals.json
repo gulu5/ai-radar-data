@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
+   "category": "免费模型/API",
+   "benefit": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset",
+   "deadline": "22 December",
+   "deadline_at": "2026-12-22T23:59:59+08:00",
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.ozbargain.com.au/node/989758",
+   "source": "OzBargain线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T23:00:55+08:00",
+   "status": "新发现",
+   "note": "活动额度较高，截止时间较短",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-20T23:01:08+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 298,
+   "featured": false
+  },
+  {
    "name": "华为云AI编程工具免费体验",
    "category": "免费模型/API",
    "benefit": "码道（CodeArts）代码智能体公测版",
