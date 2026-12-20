@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "免费赠送Muse AI账号",
+   "category": "会员试用",
+   "benefit": "免费Muse AI账号",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.nodeloc.com/t/123291",
+   "source": "NodeLoc线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T22:02:58+08:00",
+   "status": "新发现",
+   "note": "活动真实性待确认，需自行验证账号有效性",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "verified_at": "2026-12-20T22:03:09+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 295,
+   "featured": false
+  },
+  {
    "name": "Google AI Ultra 20x 家庭组",
    "category": "免费模型/API",
    "benefit": "三人共享 20x，人均约 6x 反重力额度；按月付，满 30 天质保，掉订阅按天退",
