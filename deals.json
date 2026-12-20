@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "华为云AI编程工具免费体验",
+   "category": "免费模型/API",
+   "benefit": "码道（CodeArts）代码智能体公测版",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+未提供",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27ecf04448439fbcc997f7ca6034cc&url=https%3a%2f%2ftech.ifeng.com%2fc%2f8r3tSjsrDrx&c=5504843008510340890&mkt=en-ww",
+   "source": "Bing新闻 华为云免费线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T22:58:12+08:00",
+   "status": "新发现",
+   "note": "提供多种AI编码技术，支持多种开发环境",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "verified_at": "2026-12-20T22:58:28+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 297,
+   "featured": false
+  },
+  {
    "name": "月之暗面启动科研支持 入选者可获Kimi API额度",
    "category": "免费模型/API",
    "benefit": "Kimi API额度",
