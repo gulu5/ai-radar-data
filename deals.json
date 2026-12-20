@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "月之暗面启动科研支持 入选者可获Kimi API额度",
+   "category": "免费模型/API",
+   "benefit": "Kimi API额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27e46bfdb64c5f871a16167fcbebfd&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2f%25E6%259C%2588%25E4%25B9%258B%25E6%259A%2597%25E9%259D%25A2%25E5%2590%25AF%25E5%258A%25A8%25E7%25A7%2591%25E7%25A0%2594%25E6%2594%25AF%25E6%258C%2581-%25E5%2585%25A5%25E9%2580%2589%25E8%2580%2585%25E5%258F%25AF%25E8%258E%25B7kimi-api%25E9%25A2%259D%25E5%25BA%25A6%2far-AA2il0lY&c=15841294311875392650&mkt=en-ww",
+   "source": "Bing新闻 月之暗面线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T22:21:52+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "verified_at": "2026-12-20T22:22:14+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 296,
+   "featured": false
+  },
+  {
    "name": "免费赠送Muse AI账号",
    "category": "会员试用",
    "benefit": "免费Muse AI账号",
