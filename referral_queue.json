@@ -1,4 +1,22 @@
 {
- "queue": [],
+ "queue": [
+  {
+   "title": "Free \"WExpress\" Express Shipping on Orders over $49 @ Wild Earth",
+   "url": "https://www.ozbargain.com.au/node/989727",
+   "domain": "com.au",
+   "benefit": "订单满$49即可免费WExpress快递",
+   "category": "免费模型/API|AI云电脑|免费GPU|免费VPS|积分活动|会员试用",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "referral_note": "使用代码FREEEXPRESS可享受免费WExpress快递",
+   "source": "OzBargain",
+   "status": "pending_registration",
+   "invite_url": "",
+   "login_method": "",
+   "discovered_at": "2026-12-20T17:02:53+08:00",
+   "updated_at": "2026-12-20T17:13:43+08:00"
+  }
+ ],
  "registry": {}
 }
