@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Google AI Ultra 20x 家庭组",
+   "category": "免费模型/API",
+   "benefit": "三人共享 20x，人均约 6x 反重力额度；按月付，满 30 天质保，掉订阅按天退",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.nodeloc.com/t/118769",
+   "source": "NodeLoc线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T21:54:22+08:00",
+   "status": "新发现",
+   "note": "需绑卡，额度分配需注意",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-20T21:55:52+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 294,
+   "featured": false
+  },
+  {
    "name": "ChatGPT FREE!",
    "category": "免费模型/API",
    "benefit": "免费升级到OpenAI提供的最佳模型",
