@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Enterprise AI agents",
+   "category": "免费模型/API",
+   "benefit": "按动作计费，而非按座位计费",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://defcon.social/@ai/117821340335991571",
+   "source": "Mastodon AI线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T07:58:11+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 50,
+   "verified_at": "2026-12-21T07:58:20+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 311,
+   "featured": false
+  },
+  {
    "name": "月之暗面开源Kimi K3模型权重",
    "category": "免费模型/API",
    "benefit": "2.8万亿参数，100万个Token上下文窗口",
