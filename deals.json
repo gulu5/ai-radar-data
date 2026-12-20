@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "PM-Long-Term 10G SSD Seedbox (0.5TB+bonus)",
+   "category": "免费VPS",
+   "benefit": "10G SSD Seedbox, 0.5TB+bonus, Paid to 15 Nov 2029, $75 (renews at $3.35/mo or 36.48/y)",
+   "deadline": "Paid to 15 Nov 2029",
+   "deadline_at": "2029-11-15T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://lowendtalk.com/discussion/225252/pm-long-term-10g-ssd-seedbox-0-5tb-bonus-paid-to-15-nov-2029-75-renews-at-3-35-mo-or-36-48-y",
+   "source": "LowEndTalk线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T20:46:12+08:00",
+   "status": "新发现",
+   "note": "额度较高，需绑卡续费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-20T20:46:26+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 292,
+   "featured": false
+  },
+  {
    "name": "Google AI Ultra 20x 反重力",
    "category": "免费模型/API",
    "benefit": "2500 CU 计算单元，一人独享，支持 colab cli / vscode oauth 授权码交付",
