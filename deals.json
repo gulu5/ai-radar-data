@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "最新免费VPS又来了！GoLXC 永久免费 NAT VPS，免信用卡，邮箱即可申请！",
+   "category": "免费VPS",
+   "benefit": "永久免费 NAT VPS，免信用卡，邮箱即可申请",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认（免信用卡）",
+   "realname_required": "未要求实名认证",
+   "auto_renewal": "未提供",
+   "eligibility": "未提供",
+   "official_url": "https://www.nodeloc.com/t/121588",
+   "source": "NodeLoc线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T19:45:31+08:00",
+   "status": "新发现",
+   "note": "官方确认，额度高，易申请",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-20T19:45:49+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 289,
+   "featured": false
+  },
+  {
    "name": "分享我的免费AI模型源（自建+免费聚合商）",
    "category": "免费模型/API",
    "benefit": "提供自建AI模型源和免费聚合商链接",
