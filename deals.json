@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "ikashana/magpie-dtmaas-auth",
+   "category": "免费模型/API",
+   "benefit": "API key chat, filtered model catalog with free tags, Ling SSE [DONE] fix, and cached Credits balance",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://github.com/ikashana/magpie-dtmaas-auth",
+   "source": "GitHub线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T19:33:13+08:00",
+   "status": "新发现",
+   "note": "坑点一句话；核实差异：核实与原文差异单独标注，无差异填空，不覆盖原文口径",
+   "verify_discrepancy": "核实与原文差异单独标注，无差异填空，不覆盖原文口径",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "verified_at": "2026-12-20T19:36:48+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 287,
+   "featured": false
+  },
+  {
    "name": "feat(deals): deal hunt 2026-12-20 s2 (9 deals) (#967)",
    "category": "免费模型/API",
    "benefit": "9个免费AI信用额度提供，包括FrameMux, SVG Genie, Vois, MusicWave, Venice, Sistava, Qoder, xTiles My Planner AI和Appy Pie AI Vibe Coding等",
