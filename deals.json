@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "ChatGPT FREE!",
+   "category": "免费模型/API",
+   "benefit": "免费升级到OpenAI提供的最佳模型",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+全球",
+   "official_url": "https://community.openai.com/t/introducing-chatgpt-free-upgrade-now-to-the-best-model-openai-has-to-offer/1443215",
+   "source": "OpenAI社区线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T21:43:19+08:00",
+   "status": "新发现",
+   "note": "免费升级，可能需要注册和实名认证",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-20T21:43:30+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 293,
+   "featured": false
+  },
+  {
    "name": "PM-Long-Term 10G SSD Seedbox (0.5TB+bonus)",
    "category": "免费VPS",
    "benefit": "10G SSD Seedbox, 0.5TB+bonus, Paid to 15 Nov 2029, $75 (renews at $3.35/mo or 36.48/y)",
