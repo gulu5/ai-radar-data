@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Google AI Ultra 20x 反重力",
+   "category": "免费模型/API",
+   "benefit": "2500 CU 计算单元，一人独享，支持 colab cli / vscode oauth 授权码交付",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.nodeloc.com/t/122263",
+   "source": "NodeLoc线索+官方页核实 2026-12-20",
+   "discovered_at": "2026-12-20T20:43:31+08:00",
+   "status": "新发现",
+   "note": "活动真实，但需绑卡且存在续费机制",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-20T20:43:43+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 291,
+   "featured": false
+  },
+  {
    "name": "OpenAI每月最高500美元API额度",
    "category": "免费模型/API",
    "benefit": "每月最高500美元API额度，适用于ChatGPT Pro和Business订阅用户",
