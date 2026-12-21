@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Starlink Mini Portable Satellite Internet Kit $150 Delivered",
+   "category": "免费模型/API",
+   "benefit": "$150 delivered",
+   "deadline": "until tomorrow",
+   "deadline_at": "2026-12-22T23:59:59+08:00",
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.ozbargain.com.au/node/989836",
+   "source": "OzBargain线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T09:45:44+08:00",
+   "status": "新发现",
+   "note": "需绑卡，可能需实名认证，自动续费情况未确认",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T09:45:54+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 335,
+   "featured": false
+  },
+  {
    "name": "HOSTODO BLACK FRIDAY | Tampa NVMe VPS from $129 for 3 Years | Capacity Pools | $150 Credit Giveaway",
    "category": "免费VPS",
    "benefit": "Tampa NVMe VPS from $129 for 3 Years, Capacity Pools, $150 Credit Giveaway",
