@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "[NSW, ACT, VIC, SA] Buy 1 Whole Chicken Get Another Free @ El Jannah via App",
+   "category": "免费模型/API",
+   "benefit": "Buy 1 Whole Chicken Get Another Free",
+   "deadline": "Today",
+   "deadline_at": "2026-12-21T10:41:00Z",
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.ozbargain.com.au/node/989826",
+   "source": "OzBargain线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T08:09:42+08:00",
+   "status": "新发现",
+   "note": "官方确认活动真实，额度较大，截止时间紧迫",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T08:09:54+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 313,
+   "featured": false
+  },
+  {
    "name": "AI Avatar v32 (Anki Flashcards, Voxel Avatar, Image Generation, Avatar Run)",
    "category": "免费模型/API",
    "benefit": "免费应用，集成Anki闪卡功能，支持Voxel Avatar，图像生成，Avatar Run雪模式",
