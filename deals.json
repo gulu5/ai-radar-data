@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "中国大模型价格战：字节阿里死磕0.0003元，百度直接宣布免费",
+   "category": "免费模型/API",
+   "benefit": "大模型免费使用",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b287cffd2dc4918b612c696d2451c34&url=https%3a%2f%2fwww.36kr.com%2fp%2f2785713415603072&c=12156904884946381768&mkt=en-ww",
+   "source": "Bing新闻 通义千问线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T09:12:41+08:00",
+   "status": "新发现",
+   "note": "大模型免费使用，但需注意实名认证等可能存在的限制",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "verified_at": "2026-12-21T09:12:54+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 321,
+   "featured": false
+  },
+  {
    "name": "$300 in free credits",
    "category": "免费模型/API",
    "benefit": "免费 credits",
