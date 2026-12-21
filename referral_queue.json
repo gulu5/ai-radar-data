@@ -67,6 +67,23 @@
    "login_method": "",
    "discovered_at": "2026-12-21T16:40:55+08:00",
    "updated_at": "2026-12-21T16:42:03+08:00"
+  },
+  {
+   "title": "美国WORKBUDDY——Hey·momo内测",
+   "url": "https://www.nodeseek.com/post-1145222-1",
+   "domain": "nodeseek.com",
+   "benefit": "Heymomo登录送5000万token，Claude Opus 5.5模型",
+   "category": "免费模型/API",
+   "deadline": "内测期间",
+   "deadline_at": null,
+   "card_required": "需绑卡（试用期后自动续费，领完关续费）",
+   "referral_note": "邀请链接：https://hey-momo.com/join/KrofTxYtbM82diyBpO6alOzwKjsTXzsWCOgEwJVqZwU",
+   "source": "自动发现:nodeseek.com",
+   "status": "pending_registration",
+   "invite_url": "",
+   "login_method": "",
+   "discovered_at": "2026-12-21T16:41:31+08:00",
+   "updated_at": "2026-12-21T16:45:09+08:00"
   }
  ],
  "registry": {}
