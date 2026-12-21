@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "GPU ClustersGPUs clustered together for large-scale tasks",
+   "category": "免费GPU",
+   "benefit": "High-Performance GPU Clusters for AI & ML",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.digitalocean.com/solutions/gpu-clusters",
+   "source": "RSSHubDigitalOcean线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T10:15:27+08:00",
+   "status": "新发现",
+   "note": "提供高性能GPU集群服务",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 70,
+   "verified_at": "2026-12-21T10:15:44+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 345,
+   "featured": false
+  },
+  {
    "name": "Neon AI Gateway 预付信用额度",
    "category": "免费模型/API",
    "benefit": "购买预付信用额度，用于Neon AI Gateway的使用，1信用点=1美元，最低购买5美元，最低余额2美元，信用额度12个月后过期",
