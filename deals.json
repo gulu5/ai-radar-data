@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "HOSTODO BLACK FRIDAY | Tampa NVMe VPS from $129 for 3 Years | Capacity Pools | $150 Credit Giveaway",
+   "category": "免费VPS",
+   "benefit": "Tampa NVMe VPS from $129 for 3 Years, Capacity Pools, $150 Credit Giveaway",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://lowendtalk.com/discussion/223883/hostodo-black-friday-tampa-nvme-vps-from-129-for-3-years-capacity-pools-150-credit-giveaway",
+   "source": "LowEndTalk线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T09:33:31+08:00",
+   "status": "新发现",
+   "note": "需绑卡且自动续费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T09:33:42+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 334,
+   "featured": false
+  },
+  {
    "name": "重庆电信天翼云电脑免费体验 2 个月，后续每月 9.9 元",
    "category": "AI云电脑",
    "benefit": "免费体验 2 个月，后续每月 9.9 元，4 核 CPU、8G 内存、80G 硬盘、下行带宽 50M 上行带宽 4M",
