@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Getting started Create your free AWS account Gain instant access to the AWS Free Tier. Create an AWS account",
+   "category": "免费模型/API",
+   "benefit": "Up to USD $200 in credits for most new customers, free trial up to 6 months for select AWS services",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "需实名",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://signin.aws.amazon.com/signup?request_type=builderId&p=free&c=hp2&z=6",
+   "source": "RSSHubAWS免费层线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T10:05:55+08:00",
+   "status": "新发现",
+   "note": "额度较高，需实名认证，有一定难度",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 80,
+   "verified_at": "2026-12-21T10:06:08+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 343,
+   "featured": false
+  },
+  {
    "name": "5 free-tier traps I hit verifying AI APIs this month (expiring credits, dead plans, surprise cards)",
    "category": "免费模型/API",
    "benefit": "提供关于AI API试用额度的陷阱和注意事项",
