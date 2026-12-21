@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "5 free-tier traps I hit verifying AI APIs this month (expiring credits, dead plans, surprise cards)",
+   "category": "免费模型/API",
+   "benefit": "提供关于AI API试用额度的陷阱和注意事项",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://dev.to/cheng-ka-tw/5-free-tier-traps-i-hit-verifying-ai-apis-this-month-expiring-credits-dead-plans-surprise-cards-5en9",
+   "source": "Dev.to线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T10:02:47+08:00",
+   "status": "新发现",
+   "note": "提供有价值的信息，但需注意截止日期和资源限制",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "verified_at": "2026-12-21T10:02:58+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 342,
+   "featured": false
+  },
+  {
    "name": "Migration Credits",
    "category": "免费模型/API",
    "benefit": "up to $10K in enterprise migration credits",
