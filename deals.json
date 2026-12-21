@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "开源免费的AI工具Agent-Reach",
+   "category": "免费模型/API",
+   "benefit": "访问全网15+主流平台数据，无需API费用",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.cnblogs.com/jinjiangongzuoshi/p/24031727",
+   "source": "博客园线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T09:20:08+08:00",
+   "status": "新发现",
+   "note": "功能强大，但需注意平台反爬和账号安全",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T09:21:50+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 325,
+   "featured": false
+  },
+  {
    "name": "开源免费的AI工具，让AI Agent 能访问全网 15+主流平台的数据！",
    "category": "免费模型/API",
    "benefit": "访问全网15+主流平台的数据，无需API费用，支持多种渠道和平台",
