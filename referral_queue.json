@@ -33,6 +33,23 @@
    "login_method": "",
    "discovered_at": "2026-12-21T15:35:55+08:00",
    "updated_at": "2026-12-21T15:36:27+08:00"
+  },
+  {
+   "title": "蚂蚁数科 DTMaaS 邀请，新用户合计 3000 Credits",
+   "url": "https://www.v2ex.com/t/1266332",
+   "domain": "v2ex.com",
+   "benefit": "新用户注册有免费版 1000 Credits，走邀请链接注册再多 2000，合计 3000 Credits",
+   "category": "免费模型/API",
+   "deadline": "活动到 12 月 31 日",
+   "deadline_at": "2026-12-31T00:00:00Z",
+   "card_required": "需绑卡（试用期后自动续费，领完关续费）",
+   "referral_note": "邀请链接注册再多 2000 Credits",
+   "source": "V2EX",
+   "status": "pending_registration",
+   "invite_url": "",
+   "login_method": "",
+   "discovered_at": "2026-12-21T15:51:05+08:00",
+   "updated_at": "2026-12-21T15:55:02+08:00"
   }
  ],
  "registry": {}
