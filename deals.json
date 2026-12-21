@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "【抽5台香港云服务器】2核2G免费用一个季度，回复即可参与，慈云数据送福利！",
+   "category": "免费VPS",
+   "benefit": "2核2G，免费使用1个季度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.nodeseek.com/post-1144412-1",
+   "source": "RSSHubNodeSeek线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T10:34:29+08:00",
+   "status": "新发现",
+   "note": "活动真实，但具体细节未确认",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T10:34:53+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 347,
+   "featured": false
+  },
+  {
    "name": "LinkAGI GPT-6.3 Astra API 体验",
    "category": "免费模型/API",
    "benefit": "新用户可领 5 元 API 体验额度",
