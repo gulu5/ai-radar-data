@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "AI Avatar v32 (Anki Flashcards, Voxel Avatar, Image Generation, Avatar Run)",
+   "category": "免费模型/API",
+   "benefit": "免费应用，集成Anki闪卡功能，支持Voxel Avatar，图像生成，Avatar Run雪模式",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://dev.to/webdeveloperhyper/ai-avatar-v32-anki-flashcards-voxel-avatar-image-generation-avatar-run-m7o",
+   "source": "Dev.to线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T08:03:58+08:00",
+   "status": "新发现",
+   "note": "功能丰富，集成多种AI技术",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T08:04:09+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 312,
+   "featured": false
+  },
+  {
    "name": "Enterprise AI agents",
    "category": "免费模型/API",
    "benefit": "按动作计费，而非按座位计费",
