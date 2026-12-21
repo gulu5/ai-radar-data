@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Cloudflare 免费博客项目 Rin v1",
+   "category": "免费模型/API",
+   "benefit": "免费博客服务，支持Markdown编辑，多语言内容与界面，RSS/Atom/JSON Feed，AI摘要与批量翻译等",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.v2ex.com/t/1266124",
+   "source": "V2EX线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T09:04:24+08:00",
+   "status": "新发现",
+   "note": "功能丰富，但具体额度未提及",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "verified_at": "2026-12-21T09:05:00+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 318,
+   "featured": false
+  },
+  {
    "name": "免费试用 Gemini Enterprise Plus 版",
    "category": "免费模型/API",
    "benefit": "免费试用",
