@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "feat(deals): deal hunt 2026-12-21 (6 deals) (#971)",
+   "category": "免费模型/API",
+   "benefit": "Fasteer Base prepaid (Christmas), Hubitos Pro/Max annual, GetGenie AI plans, fal FLUX 3 Max video, fal Meta Muse Video 2, and Baidu Qianfan Token Plan Mini",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://github.com/luongnv89/freetokens/commit/1f4d0998c261aa56e54ae15a9302e1a19cd8ad8e",
+   "source": "freetokens清单线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T10:47:07+08:00",
+   "status": "新发现",
+   "note": "未提供",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "verified_at": "2026-12-21T10:47:24+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 348,
+   "featured": false
+  },
+  {
    "name": "【抽5台香港云服务器】2核2G免费用一个季度，回复即可参与，慈云数据送福利！",
    "category": "免费VPS",
    "benefit": "2核2G，免费使用1个季度",
