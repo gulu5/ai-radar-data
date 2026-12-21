@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "name": "Migration Credits",
+   "category": "免费模型/API",
+   "benefit": "up to $10K in enterprise migration credits",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://render.com/migration-credits",
+   "source": "RSSHubRender定价线索+官方页核实 2026-12-21",
+   "discovered_at": "2026-12-21T09:55:22+08:00",
+   "status": "新发现",
+   "note": "额度亿级，需绑卡",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 80,
+   "verified_at": "2026-12-21T09:55:32+08:00",
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "id": 341,
+   "featured": false
+  },
+  {
    "name": "usage credits",
    "category": "免费模型/API",
    "benefit": "Paid Claude plans (Pro, Max, or Ultra) with usage credits to continue using Claude after reaching plan limits",
