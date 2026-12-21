@@ -28,7 +28,8 @@
    "domain": "积分活动",
    "method": "试用",
    "id": 359,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "token自由，千问会员一个月免费领，额度用不完，错过等明年",
@@ -58,7 +59,8 @@
    "domain": "会员试用",
    "method": "试用",
    "id": 358,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "Hackrouter free LLM API credits",
@@ -88,7 +90,8 @@
    "domain": "AI额度",
    "method": "有条件",
    "id": 356,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "高校免费发放AI Token",
@@ -118,7 +121,8 @@
    "domain": "AI额度",
    "method": "有条件",
    "id": 357,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "阿里云服务器采购成本全解析：500元至1000元价位活动机型与券后价格汇总",
@@ -148,7 +152,8 @@
    "domain": "AI额度",
    "method": "有条件",
    "id": 354,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "阿里云百炼 Token Plan 多模态模型矩阵与 Credits 跨模态折算",
@@ -178,7 +183,8 @@
    "domain": "AI额度",
    "method": "有条件",
    "id": 355,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "阿里云140亿参数开源模型免费商用",
@@ -208,7 +214,8 @@
    "domain": "AI额度",
    "method": "有条件",
    "id": 353,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "Seedance 2.6 & Flash API guide with Python, JavaScript and cURL examples",
@@ -238,7 +245,8 @@
    "domain": "AI额度",
    "method": "试用",
    "id": 351,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "阿里云万镜一刻创作者计划",
@@ -268,7 +276,8 @@
    "domain": "AI额度",
    "method": "试用",
    "id": 352,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "Ghost: Free Open-Source Publishing",
@@ -298,7 +307,8 @@
    "domain": "AI额度",
    "method": "有条件",
    "id": 350,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "OpenRouter模型目录定价变化：新增无 移除$22",
@@ -328,7 +338,8 @@
    "domain": "AI额度",
    "method": "有条件",
    "id": 349,
-   "featured": false
+   "featured": false,
+   "pipeline": "ai"
   },
   {
    "name": "feat(deals): deal hunt 2026-12-21 (6 deals) (#971)",
@@ -358,7 +369,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "【抽5台香港云服务器】2核2G免费用一个季度，回复即可参与，慈云数据送福利！",
@@ -388,7 +400,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "LinkAGI GPT-6.3 Astra API 体验",
@@ -418,7 +431,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "GPU ClustersGPUs clustered together for large-scale tasks",
@@ -448,7 +462,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "GPU算力",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Neon AI Gateway 预付信用额度",
@@ -478,7 +493,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Getting started Create your free AWS account Gain instant access to the AWS Free Tier. Create an AWS account",
@@ -508,7 +524,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "5 free-tier traps I hit verifying AI APIs this month (expiring credits, dead plans, surprise cards)",
@@ -538,7 +555,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "Migration Credits",
@@ -568,7 +586,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "usage credits",
@@ -598,7 +617,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Netlify定价",
@@ -628,7 +648,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Try Cloud free",
@@ -658,7 +679,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "灵境 AI 创作平台 智能创作，内容一键成片 一键智能成片出稿，海量行业模板深度沉淀，AI 模型灵活自由切换，支持图文生成、视频创作、音频制作、数字人实景演绎全链路创作 免费体验",
@@ -688,7 +710,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "OPC（含Token服务）",
@@ -718,7 +741,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Starlink Mini Portable Satellite Internet Kit $150 Delivered",
@@ -748,7 +772,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "HOSTODO BLACK FRIDAY | Tampa NVMe VPS from $129 for 3 Years | Capacity Pools | $150 Credit Giveaway",
@@ -778,7 +803,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "重庆电信天翼云电脑免费体验 2 个月，后续每月 9.9 元",
@@ -808,7 +834,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "AWS Free Credits Program",
@@ -838,7 +865,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Kimi for Science API免费额度",
@@ -868,7 +896,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "乐子Domain 与 Zerexa Domains 合作",
@@ -898,7 +927,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Photoshop AI Credits 2025",
@@ -928,7 +958,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "腾讯云免费部署Deepseek每月1万分钟！",
@@ -958,7 +989,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "豆包工作接入Kimi、GLM和DeepSeek模型，不同模型按倍率消耗额度",
@@ -988,7 +1020,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "阿里云免费SSL证书申请",
@@ -1018,7 +1051,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "开源免费的AI工具Agent-Reach",
@@ -1048,7 +1082,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "开源免费的AI工具，让AI Agent 能访问全网 15+主流平台的数据！",
@@ -1078,7 +1113,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "免费中转服务",
@@ -1108,7 +1144,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "HP Omnipad Tablet + Keyboard, 12",
@@ -1138,7 +1175,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "中国大模型价格战：字节阿里死磕0.0003元，百度直接宣布免费",
@@ -1168,7 +1206,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "$300 in free credits",
@@ -1198,7 +1237,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Cloud SQL Free Trial Instance",
@@ -1228,7 +1268,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "Cloudflare 免费博客项目 Rin v1",
@@ -1258,7 +1299,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "免费试用 Gemini Enterprise Plus 版",
@@ -1288,7 +1330,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "云耀云服务器L实例",
@@ -1318,7 +1361,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "数据分析迁移服务AI 赋能的云原生数据迁移服务，可免费使用",
@@ -1348,7 +1392,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Workflows在 Google Cloud 以及任何 HTTP API 中运行一系列全托管式服务调用。每月 5,000 个免费内部步骤",
@@ -1378,7 +1423,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "[NSW, ACT, VIC, SA] Buy 1 Whole Chicken Get Another Free @ El Jannah via App",
@@ -1408,7 +1454,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "AI Avatar v32 (Anki Flashcards, Voxel Avatar, Image Generation, Avatar Run)",
@@ -1438,7 +1485,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Enterprise AI agents",
@@ -1468,7 +1516,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "月之暗面开源Kimi K3模型权重",
@@ -1498,7 +1547,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Oracle Free Tier Limits 2026: The A1 Halving",
@@ -1528,7 +1578,8 @@
    "featured": true,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用",
@@ -1558,7 +1609,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "LiveTerminal.ai - 12 months FREE-TRIAL 2vCPU + 4GB | NEW YEAR OFFER",
@@ -1588,7 +1640,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "prepaid.eu | Game servers from €3/mo (~$3.21) | Minecraft, Terraria, CS2 | 20% top-up bonus",
@@ -1618,7 +1671,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "OVH KS-1-B Vint Hill $20.40/month",
@@ -1648,7 +1702,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "免费muse.ai自动注册机+免费刷token词元工具",
@@ -1678,7 +1733,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "The Hundred-Page Language Models Book by Andriy Burkov",
@@ -1708,7 +1764,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "ivskrace/awesome-free-ai-credits 免费 AI 额度与试用福利导航（国内向）",
@@ -1738,7 +1795,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "satsforge-l402-api",
@@ -1768,7 +1826,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
@@ -1798,7 +1857,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "免包月、免费无水印的在线 AI 视频去背景工具",
@@ -1828,7 +1888,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
@@ -1858,7 +1919,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "华为云AI编程工具免费体验",
@@ -1888,7 +1950,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "月之暗面启动科研支持 入选者可获Kimi API额度",
@@ -1918,7 +1981,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "免费赠送Muse AI账号",
@@ -1948,7 +2012,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "会员试用",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "Google AI Ultra 20x 家庭组",
@@ -1978,7 +2043,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "ChatGPT FREE!",
@@ -2008,7 +2074,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "PM-Long-Term 10G SSD Seedbox (0.5TB+bonus)",
@@ -2038,7 +2105,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Google AI Ultra 20x 反重力",
@@ -2068,7 +2136,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "OpenAI每月最高500美元API额度",
@@ -2098,7 +2167,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "最新免费VPS又来了！GoLXC 永久免费 NAT VPS，免信用卡，邮箱即可申请！",
@@ -2128,7 +2198,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "分享我的免费AI模型源（自建+免费聚合商）",
@@ -2158,7 +2229,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "ikashana/magpie-dtmaas-auth",
@@ -2188,7 +2260,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "New Free VPS Location! Alexhost, Chisinau, Moldova via FOSSVPS!",
@@ -2218,7 +2291,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "请为付费ChatGPT订阅者免除基本音频语音配额",
@@ -2248,7 +2322,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Vaaya free LLM API credits",
@@ -2278,7 +2353,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Poixe AI free LLM API credits",
@@ -2308,7 +2384,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Microsoft Office 2024 Professional Plus + Project 2024 + Visio 2024 Lifetime Bundle",
@@ -2338,7 +2415,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "BazaarLink free LLM API credits",
@@ -2368,7 +2446,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Aion Labs free LLM API credits",
@@ -2398,7 +2477,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "CheapLLM free LLM API credits",
@@ -2428,7 +2508,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Australia vs New Zealand Test Day 5 $10 Tickets",
@@ -2458,7 +2539,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Requesty free LLM API credits",
@@ -2488,7 +2570,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Bytez free LLM API credits",
@@ -2518,7 +2601,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "AxForge free LLM API credits",
@@ -2548,7 +2632,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "BF16 free LLM API credits",
@@ -2578,7 +2663,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Hanzo AI free LLM API credits",
@@ -2608,7 +2694,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Volcengine Ark (ByteDance Doubao) free LLM API credits",
@@ -2638,7 +2725,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "AIHubMix (free models) free LLM API credits",
@@ -2668,7 +2756,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Free \"WExpress\" Express Shipping on Orders over $49 @ Wild Earth",
@@ -2698,7 +2787,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Baichuan AI free LLM API credits",
@@ -2728,7 +2818,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "LM Studio free LLM API credits",
@@ -2758,7 +2849,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Qwen (Alibaba) free LLM API credits",
@@ -2788,7 +2880,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Agnes AI free LLM API credits",
@@ -2818,7 +2911,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Text Generation WebUI free LLM API credits",
@@ -2848,7 +2942,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Zhipu BigModel (China) free LLM API credits",
@@ -2878,7 +2973,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Hyperbolic free LLM API credits",
@@ -2908,7 +3004,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "The Frontier Is Now Free",
@@ -2938,7 +3035,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Free ChatGPT for transitioning U.S. servicemembers and veterans",
@@ -2968,7 +3066,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Introducing GPT-4o and more tools to ChatGPT free users",
@@ -2998,7 +3097,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Improving GPT-5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
@@ -3028,7 +3128,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Use Amp Free at Work",
@@ -3058,7 +3159,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "DALL·E now available in beta",
@@ -3088,7 +3190,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "A free version of ChatGPT built for teachers",
@@ -3118,7 +3221,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Block-sparse GPU kernels",
@@ -3148,7 +3252,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Artifacts Workers - Artifacts is now generally available and on the Workers Free tier",
@@ -3178,7 +3283,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Amp Free Is Ad-Free",
@@ -3208,7 +3314,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Amp Free Is Full (For Now)",
@@ -3238,7 +3345,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Free Agent",
@@ -3268,7 +3376,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "The Lenfest Institute grows landmark program with expanded OpenAI support",
@@ -3298,7 +3407,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Qoder 免费 Qwen3.7-Max 上手：TaoToken 统一 Key 接入与验证",
@@ -3328,7 +3438,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
@@ -3358,7 +3469,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Teach Coding Remotely - free for public schools and 80% discount for everyone else",
@@ -3388,7 +3500,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Railway for Everyone: Deploy for free without a Railway account",
@@ -3418,7 +3531,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "raven-1 now available on AI Gateway for free",
@@ -3448,7 +3562,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Generate Apps Locally for Free: App.build Now Supports Open Source Models",
@@ -3478,7 +3593,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Flexible Credits and Usage-Based Billing",
@@ -3508,7 +3624,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Railway Websites: host static sites for free",
@@ -3538,7 +3655,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Use your AI Gateway credits in Factory",
@@ -3568,7 +3686,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Tinsel Alpha AI Gateway免费试用",
@@ -3598,7 +3717,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "10x-ing our Free Plan: Everyone Gets Ten Projects",
@@ -3628,7 +3748,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Create Read Replicas in The Free Plan",
@@ -3658,7 +3779,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Replit Free Mode",
@@ -3688,7 +3810,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "New Free Tier",
@@ -3718,7 +3841,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Fish Audio S3 Pro and Transcribe 2 Pro",
@@ -3748,7 +3872,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "WPPlugins/wilderwoods-alttext Bulk AI alt text generator",
@@ -3778,7 +3903,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Cormak Image to 3D API for C# 3D模型生成",
@@ -3808,7 +3934,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Free Z-Image – A Fast, High-Quality AI Image Generator for Creators",
@@ -3838,7 +3965,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "steadyscrape/call402-framework-pack",
@@ -3868,7 +3996,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Up to 300 S’pore firms stand to get cloud credits, grants to spur AI trials under new programme",
@@ -3898,7 +4027,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "name": "炸裂！6月最全免费Token渠道来了！讯飞大厂Token免费用，真爽！！",
@@ -3928,7 +4058,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "We’re lowering credit costs: The same credits get you 40% more Deep Search and 3.5X as many Code Finder calls",
@@ -3958,7 +4089,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Reflection's Beam免费使用",
@@ -3988,7 +4120,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Provisioned Throughput gives you reserved inference capacity for frontier open models like MiniMax M3 and GLM-5.2. Token",
@@ -4018,7 +4151,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
@@ -4048,7 +4182,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Rotate a leaked GitLab token and let GitLab Duo fix the code",
@@ -4078,7 +4213,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "name": "Announcing our $800M Series C to accelerate the shift to open-source AI",
@@ -4108,7 +4244,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "ST-Hosting | Frankfurt KVM | 8 GB RAM, 50 GB NVMe | €49/yr recurring excl. VAT | 10× 1-year giveaway",
@@ -4138,7 +4275,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "OiiOii 模型竞技场上线，视频模型届的大众点评来了",
@@ -4168,7 +4306,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "Greatly increased Third-Party Auth MAU quota for Free and Paid Plans",
@@ -4198,7 +4337,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "白嫖20,000+积分！支付宝GLM、Telnyx、百度搭子三家免费AI额度实测，峰值500+ token/秒",
@@ -4228,7 +4368,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "积分活动",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "name": "字节跳动火山方舟大模型平台免费推理额度",
@@ -4258,7 +4399,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 214,
@@ -4283,7 +4425,8 @@
    "tip": "一次性$150，勿充值",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 182,
@@ -4308,7 +4451,8 @@
    "tip": "GitHub邮箱被拒，需换被允许的账户",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 157,
@@ -4333,7 +4477,8 @@
    "tip": "需Google登录后开通",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 213,
@@ -4358,7 +4503,8 @@
    "tip": "需Google登录后开通，含沙箱/浏览器额度",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 212,
@@ -4384,7 +4530,8 @@
    "tip": "已有Business工作区先点Accept再装插件，7天内完成真实任务",
    "form": "白嫖福利",
    "domain": "积分活动",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 210,
@@ -4409,7 +4556,8 @@
    "tip": "需Google登录后开通",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 209,
@@ -4434,7 +4582,8 @@
    "tip": "登录卡人机验证，换环境再试",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 211,
@@ -4459,7 +4608,8 @@
    "tip": "30天后暂停不自动收费",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "id": 206,
@@ -4485,7 +4635,8 @@
    "tip": "每月400 credits不滚存，勿订Pro/Scale",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 205,
@@ -4511,7 +4662,8 @@
    "tip": "$30用完暂停，勿充值勿订计划",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 207,
@@ -4537,7 +4689,8 @@
    "tip": "现口径USD 100，勿按$250预期",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 201,
@@ -4562,7 +4715,8 @@
    "tip": "每日0点抢库存，领取确认应付0元，1个月到期勿自动续费",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 200,
@@ -4591,7 +4745,8 @@
    "tip": "每日登录签到领$25，勿发敏感内容，勿充值（在线充值未开启）（返利链接/推广）",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "推广"
+   "method": "推广",
+   "pipeline": "ai"
   },
   {
    "id": 202,
@@ -4616,7 +4771,8 @@
    "tip": "勿开Personal/Pro与自动充值，Free硬上限用完暂停不收费",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 203,
@@ -4641,7 +4797,8 @@
    "tip": "本人手动注册，90天内至少登录面板/SSH一次保活，禁代理/VPN",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 199,
@@ -4666,7 +4823,8 @@
    "note": "已按授权GitHub登录尝试，Hoplite提示账号已暂停，未进入控制台，未绑卡未付费未充值。",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 196,
@@ -4691,7 +4849,8 @@
    "note": "官网确认Free账号不绑卡，450一次性+每日至多50、上限450。",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 197,
@@ -4716,7 +4875,8 @@
    "note": "官网确认新账号$8 Wallet funds及Search/Fetch免费限额。",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 2,
@@ -4742,7 +4902,8 @@
    "verify_discrepancy": "核实差异：第三方实测称无卡先到$100、绑卡再+$100，官网只写$200 in free compute included",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "id": 193,
@@ -4767,7 +4928,8 @@
    "note": "已按授权尝试加入，表单必填个人信息无法确认未编造未提交，额度未领取。",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 194,
@@ -4792,7 +4954,8 @@
    "note": "Free产出CC BY 4.0需署名；勿订Pro。",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 195,
@@ -4818,7 +4981,8 @@
    "verify_discrepancy": "核实差异：60 credits数字为第三方引用官网口径、本轮官网文本提取未直接显示",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 187,
@@ -4843,7 +5007,8 @@
    "note": "已按授权尝试开通，注册页只有Continue with Google和邮箱、无GitHub入口，无可用Google保存登录，未开通未绑卡；需用户提供Google保存登录后重试，$200到账未确认。",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 190,
@@ -4868,7 +5033,8 @@
    "note": "默认模型训练opt-in可随时opt-out；勿开auto top-up，credits用完不充值。",
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 189,
@@ -4893,7 +5059,8 @@
    "note": "已按授权GitHub登录尝试开通，Vercel注册进入Verification要求手机号短信验证码，已停下未输入、未绑卡未开Pro；需用户本人完成短信验证后确认Hobby。",
    "form": "开源项目",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 178,
@@ -4918,7 +5085,8 @@
    "source_type": "媒体",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 177,
@@ -4943,7 +5111,8 @@
    "source_type": "媒体",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 179,
@@ -4968,7 +5137,8 @@
    "source_type": "媒体",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 180,
@@ -4994,7 +5164,8 @@
    "usage": "沙箱跑代码",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 170,
@@ -5019,7 +5190,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 163,
@@ -5044,7 +5216,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 169,
@@ -5069,7 +5242,8 @@
    "source_type": "媒体",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 167,
@@ -5094,7 +5268,8 @@
    "source_type": "媒体",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 168,
@@ -5120,7 +5295,8 @@
    "usage": "Agent沙箱/追踪",
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 161,
@@ -5146,7 +5322,8 @@
    "usage": "部署小应用/API",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 108,
@@ -5172,7 +5349,8 @@
    "usage": "临时云电脑环境",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 156,
@@ -5197,7 +5375,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "id": 153,
@@ -5223,7 +5402,8 @@
    "usage": "托管小应用",
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 154,
@@ -5248,7 +5428,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 147,
@@ -5273,7 +5454,8 @@
    "featured": true,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "需付费"
+   "method": "需付费",
+   "pipeline": "ai"
   },
   {
    "id": 148,
@@ -5298,7 +5480,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "需付费"
+   "method": "需付费",
+   "pipeline": "ai"
   },
   {
    "id": 140,
@@ -5323,7 +5506,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 141,
@@ -5348,7 +5532,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 142,
@@ -5373,7 +5558,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 139,
@@ -5398,7 +5584,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 135,
@@ -5423,7 +5610,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 134,
@@ -5448,7 +5636,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 137,
@@ -5473,7 +5662,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 136,
@@ -5498,7 +5688,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "需付费"
+   "method": "需付费",
+   "pipeline": "ai"
   },
   {
    "id": 127,
@@ -5523,7 +5714,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 125,
@@ -5548,7 +5740,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 133,
@@ -5573,7 +5766,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 94,
@@ -5598,7 +5792,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "id": 123,
@@ -5623,7 +5818,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 122,
@@ -5648,7 +5844,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 120,
@@ -5673,7 +5870,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 119,
@@ -5698,7 +5896,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 93,
@@ -5723,7 +5922,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 117,
@@ -5748,7 +5948,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 101,
@@ -5773,7 +5974,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "需付费"
+   "method": "需付费",
+   "pipeline": "ai"
   },
   {
    "id": 115,
@@ -5798,7 +6000,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "积分活动",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 103,
@@ -5823,7 +6026,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 114,
@@ -5848,7 +6052,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "VPS主机",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 109,
@@ -5873,7 +6078,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 110,
@@ -5898,7 +6104,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 99,
@@ -5923,7 +6130,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 96,
@@ -5948,7 +6156,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 95,
@@ -5973,7 +6182,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 90,
@@ -5998,7 +6208,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 82,
@@ -6023,7 +6234,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "id": 83,
@@ -6048,7 +6260,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "官网：免Key免注册免付费，OpenAI兼容端点api.apisfreellm.com/v1，模型free-ai（约35B），每IP每日10,000次或10,000,000 Token先到为准，UTC 00:00重置，32k上下文，1次/秒、2并发",
@@ -6073,7 +6286,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "官方条款Free Plan：每日最高100,000 anyTokens（平台计费单位，非模型Token数），UTC午夜重置不滚存，免费/基础模型可用；第三方口径约1 anyToken≈1000模型Token以官网模型定价为准",
@@ -6098,7 +6312,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "官网现口径：免费浏览器应用（Chat等）每账号每日100次请求+3,000,000 Token共享免费车道（:free模型），UTC 00:00重置，不绑卡免API Key；$10注册额度仅限付费Verified Go会员的PAYG、API访问需$5/月Verified Go，均不领",
@@ -6123,7 +6338,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "需付费"
+   "method": "需付费",
+   "pipeline": "ai"
   },
   {
    "id": 74,
@@ -6148,7 +6364,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 73,
@@ -6173,7 +6390,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 72,
@@ -6198,7 +6416,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "id": 70,
@@ -6223,7 +6442,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "新账号一次性1亿Token，全模型共享池，不需支付信息",
@@ -6249,7 +6469,8 @@
    "featured": true,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "benefit": "s3-pro-free同模型$0/M UTF-8 bytes，$0余额可用，公平使用限额",
@@ -6275,7 +6496,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "注册400 one-time AI credits，不刷新；API keys含Free可用",
@@ -6301,7 +6523,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "注册一次性1000 credits，每日bonus 300 credits，Chat模式开放",
@@ -6327,7 +6550,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "云服务",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "新账号 $10 credit，可用于 API/SDK/Playground；官方文档称3个月有效，定价页口径7天，以短者规划",
@@ -6353,7 +6577,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "会员试用",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "benefit": "官方定价/文档：Free每月含Vibe与Studio试用用量额度（聊天/搜索/编码会话受限）；B站称豪送300刀、社区称$300 Vibe池，官方公开页未写$300金额",
@@ -6379,7 +6604,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "benefit": "在读学生最高$200 Wiro额度，1000+图像/视频/音频/3D/语言模型，OpenAI兼容接口llm.wiro.ai/v1，入账后12个月有效",
@@ -6405,7 +6631,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "邮箱注册一次性100,000,000 Token（官网现口径为once，非每日；5次/分钟、5并发，OpenAI兼容）",
@@ -6431,7 +6658,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "benefit": "免费车道免登录免Key直连OpenCode/Kilo公共网关，不限量但有速率限制；EAC渠道需GitHub登录+Star",
@@ -6457,7 +6685,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "benefit": "官网首页明示 First 100 million tokens free，OpenAI兼容API（inference.dahl.global/v1），示例模型MiniMax-M2.7等开源模型",
@@ -6482,7 +6711,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "官网定价页Free档：部分模型免费输入/输出Token+AI Studio访问，如Gemini 4 Hydrogen标准档输入输出Free of charge（1M上下文）；Carbon/Neon不在免费档",
@@ -6507,7 +6737,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "有条件"
+   "method": "有条件",
+   "pipeline": "ai"
   },
   {
    "benefit": "官网定价页：agnes-3.0-flash 输入/输出/缓存Token当前$0；agnes-image-2.0/2.1/2.5-flash各分辨率生图$0；agnes-video-2.5-flash 720P $0/秒。仅限default试用用户，Agent Plan按标价计费不享限免",
@@ -6532,7 +6763,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   },
   {
    "benefit": "官方称所有用户每日免费使用额度，首个提示起24小时刷新；免费档前沿模型可在Battle和Agent Mode使用，Direct/Side by Side免费为较旧或低成本模型",
@@ -6557,7 +6789,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "benefit": "Free $0：1台CPU Basic Studio（4vCPU/16GB，每4小时重启/休眠）、50GB持久存储；GPU按量付费不领",
@@ -6582,7 +6815,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "GPU算力",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "benefit": "官网称9款开源聊天模型免费、无需钱包/Key/注册，OpenAI兼容端点 https://blockrun.ai/api/v1，示例模型 nvidia/nemotron-3.5-bolt（131K上下文）；免费请求体上限128KB",
@@ -6607,7 +6841,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "benefit": "标 :free 的模型零费用，匿名与登录均可调用，免费模型按IP限速200次/小时；模型名单轮换，以官方目录为准",
@@ -6633,7 +6868,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "benefit": "未绑定支付方式即Free Tier：每模型20次/分钟、20次/天、20万Token/天；当前文档列 gpt-oss-120b、gemma-4-31B-it 等Preview模型",
@@ -6659,7 +6895,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "直接白嫖"
+   "method": "直接白嫖",
+   "pipeline": "ai"
   },
   {
    "benefit": "30天试用，每日1M tokens，全Core模型（含GLM-5.3/Qwen3.8-27B/DeepSeek V4.1 Flash等），更严限速+公平使用节流；模型有用量倍率，旗舰模型消耗更快",
@@ -6684,7 +6921,8 @@
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
-   "method": "试用"
+   "method": "试用",
+   "pipeline": "ai"
   }
  ]
 }
