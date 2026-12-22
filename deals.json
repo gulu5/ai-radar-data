@@ -36,6 +36,68 @@
    "featured": false
   },
   {
+   "name": "feat(deals): deal hunt 2026-12-22 (17 deals) (#978)",
+   "category": "免费模型/API",
+   "benefit": "Vidu API credit packs, Whizi annual, Singify Pro annual, Videosly, HumanPal, SketchGenius, VideoExpress, ClickSites.ai, Picsart extended to 28 Dec, new Christmas sales at AI Toolbox, Apper and BeMusic, HitPaw to 7 Jan, plus Atlas Cloud, Crisp Video, Outlier and Off Grid AI",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://github.com/luongnv89/freetokens/commit/98a02d113d85766a17c19af1b0d1da442ee764dc",
+   "source": "freetokens清单线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:54:25+08:00",
+   "status": "新发现",
+   "note": "坑点一句话；核实差异：核实与原文差异单独标注，无差异填空，不覆盖原文口径",
+   "verify_discrepancy": "核实与原文差异单独标注，无差异填空，不覆盖原文口径",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "60 %",
+     "evidence": "(\" Black Friday sale60 % off Lifetime and All Access through November 30.\" / \" Code",
+     "source": "https://github.com/luongnv89/freetokens/commit/98a02d113d85766a17c19af1b0d1da442ee764dc",
+     "magnitude": 60.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/luongnv89/freetokens/commit/98a02d113d85766a17c19af1b0d1da442ee764dc"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/luongnv89/freetokens/commit/98a02d113d85766a17c19af1b0d1da442ee764dc"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/luongnv89/freetokens/commit/98a02d113d85766a17c19af1b0d1da442ee764dc"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/luongnv89/freetokens/commit/98a02d113d85766a17c19af1b0d1da442ee764dc"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:55:03+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "返利规则，无则空",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 666,
+   "featured": false
+  },
+  {
    "name": "DeepSeek付费功能",
    "category": "免费模型/API",
    "benefit": "基础免费保留，超额使用按量计费",
