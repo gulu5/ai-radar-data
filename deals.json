@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "Inferaft free LLM API credits",
+   "category": "免费模型/API",
+   "benefit": "5M tokens on DeepSeek V4.1 Flash",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未确认+说明",
+   "official_url": "https://inferaft.com/",
+   "source": "free-llm目录线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:12:07+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "96%",
+     "evidence": "erved, last 30 days 96% Input served from cache 157K Requests, last 30 days Works w",
+     "source": "https://inferaft.com/",
+     "magnitude": 96.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://inferaft.com/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://inferaft.com/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://inferaft.com/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://inferaft.com/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T14:12:26+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 689,
+   "featured": false
+  },
+  {
    "name": "双12阿里云新用户特惠",
    "category": "免费模型/API",
    "benefit": "云服务器、百炼大模型平台优惠",
