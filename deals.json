@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "Claude 双倍额度活动",
+   "category": "免费模型/API",
+   "benefit": "最高 2 倍的使用额度",
+   "deadline": "2027 年 1 月 4 日 08:00",
+   "deadline_at": "2027-01-04T08:00:00Z",
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.nodeloc.com/t/123557",
+   "source": "NodeLoc线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T08:43:20+08:00",
+   "status": "新发现",
+   "note": "额度亿级最高，截止3天内加分",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "2027 年",
+     "evidence": "Claude 开启双倍额度，截止 2027 年 1 月 4 日 08:00 - NodeLoc 搜索“ ” 最近搜索 清空 为你推荐 claude.ai/referr",
+     "source": "https://www.nodeloc.com/t/123557",
+     "magnitude": 2027.0
+    },
+    "deadline": {
+     "value": "2027-01-04",
+     "evidence": "Claude 开启双倍额度，截止 2027 年 1 月 4 日 08:00 - NodeLoc 搜索“ ” 最近搜索 清空 为你推荐 claude.ai/referral muse",
+     "source": "https://www.nodeloc.com/t/123557"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123557"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123557"
+    },
+    "claim_entry": {
+     "value": "https://www.nodeloc.com/t/122685",
+     "evidence": "链接锚文本:10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取",
+     "source": "https://www.nodeloc.com/t/123557"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-22T08:43:33+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 638,
+   "featured": false
+  },
+  {
    "name": "38 元一年的阿里云服务器",
    "category": "免费VPS",
    "benefit": "2核2G/40GB SSD/不限流量，每日10:00、15:00两场秒杀，需实名+无历史付费记录，首年低价，续费恢复原价",
