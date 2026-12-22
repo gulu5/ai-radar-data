@@ -3,68 +3,6 @@
   {
    "name": "DeepSeek免费API额度",
    "category": "免费模型/API",
-   "benefit": "网页和App端默认免费，超过免费额度后可付费使用，计费0.00018元/句",
-   "deadline": "未提供",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a24abcc8e4323b2fd8cb17a063a68&url=https%3a%2f%2ffeng.ifeng.com%2fc%2f8z3x3cg6RZo&c=16240045568079103547&mkt=en-ww",
-   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T15:20:41+08:00",
-   "status": "新发现",
-   "note": "已有用户反映使用额度受限，但官方暂无明确公告",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 70,
-   "detail_fields": {
-    "quota": {
-     "value": "2026年",
-     "evidence": "“Hi”，计费0.00018元 财经网 2026年12月22日 13:04:08 来自北京 22日，话题#DeepSeek将向普通用户收费#冲上热搜第一。 12月21日，",
-     "source": "https://feng.ifeng.com/c/8z3x3cg6RZo",
-     "magnitude": 2026.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://feng.ifeng.com/c/8z3x3cg6RZo"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://feng.ifeng.com/c/8z3x3cg6RZo"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://feng.ifeng.com/c/8z3x3cg6RZo"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://feng.ifeng.com/c/8z3x3cg6RZo"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T15:21:17+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 696,
-   "featured": false
-  },
-  {
-   "name": "DeepSeek免费API额度",
-   "category": "免费模型/API",
    "benefit": "DeepSeek计划在网页端与App端上线付费功能，保留一定免费额度，按量计费",
    "deadline": "未提及",
    "deadline_at": null,
