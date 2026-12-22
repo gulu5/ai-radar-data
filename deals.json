@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "Free Mathpix Alternatives (2026): Math Screenshots to LaTeX",
+   "category": "免费模型/API",
+   "benefit": "提供免费Mathpix替代方案，包括浏览器基于的BYOK AI Vision和本地开源Python模型",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://dev.to/blobxiaoyao/free-mathpix-alternatives-2026-math-screenshots-to-latex-4fec",
+   "source": "Dev.to线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T08:55:50+08:00",
+   "status": "新发现",
+   "note": "提供多种免费解决方案，但未提及具体额度",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "200%",
+     "evidence": "imits: Zoom to 150%–200% before screenshotting PDFs. Tiny superscripts, prime marks",
+     "source": "https://dev.to/blobxiaoyao/free-mathpix-alternatives-2026-math-screenshots-to-latex-4fec",
+     "magnitude": 200.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blobxiaoyao/free-mathpix-alternatives-2026-math-screenshots-to-latex-4fec"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blobxiaoyao/free-mathpix-alternatives-2026-math-screenshots-to-latex-4fec"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blobxiaoyao/free-mathpix-alternatives-2026-math-screenshots-to-latex-4fec"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blobxiaoyao/free-mathpix-alternatives-2026-math-screenshots-to-latex-4fec"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T08:56:05+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 639,
+   "featured": false
+  },
+  {
    "name": "Claude 双倍额度活动",
    "category": "免费模型/API",
    "benefit": "最高 2 倍的使用额度",
