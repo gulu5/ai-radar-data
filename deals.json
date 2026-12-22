@@ -98,6 +98,68 @@
    "featured": false
   },
   {
+   "name": "DeepSeek免费额度",
+   "category": "免费模型/API",
+   "benefit": "默认免费，用完可付费开启",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp",
+   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T11:29:26+08:00",
+   "status": "新发现",
+   "note": "已有用户反映使用额度受限，但官方暂无明确说明。",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "2027年",
+     "evidence": "科普徒步线路亮相 4 除夕见！红花郎成为2027年央视春晚主题独家合作伙伴 5 超大规模创新试验场里，眉山如何让科技成果“落地生金”？丨深壹度 6 川工聚年味 好物暖新春",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp",
+     "magnitude": 2027.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T11:30:00+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 669,
+   "featured": false
+  },
+  {
    "name": "北京多所高校提供免费“算力福利”，加速AI创新应用",
    "category": "免费模型/API",
    "benefit": "北京大学与阿里云合作，面向全校师生免费提供智能体服务，每个授权账号每月给予一定的算力使用额度，用完后还可再次申请。清华大学联合企业启动“清华专属算力券2.0”计划，为全体在校师生提供总计3000万元专属算力支持。北京邮电大学为约1万名本科和研究生新生开通免费的AI算力账户。",
