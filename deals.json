@@ -3,6 +3,68 @@
   {
    "name": "DeepSeek免费API额度",
    "category": "免费模型/API",
+   "benefit": "DeepSeek近期调整面向普通用户的服务规则，计划在网页端和App端首次向普通用户推出付费服务，同时保留免费使用额度，用户在免费额度耗尽后，可自主选择是否付费继续使用。",
+   "deadline": "未提及具体截止日期",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+官网写清才填，未确认写未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a22b0b27f422a9e0a648ff8fd5a66&url=https%3a%2f%2fwww.yicai.com%2fnews%2f103501156.html&c=16007913832019356265&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T15:12:08+08:00",
+   "status": "新发现",
+   "note": "免费额度耗尽后需付费继续使用",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "detail_fields": {
+    "quota": {
+     "value": "2023年",
+     "evidence": "扩张期，全面进入商业化落地的成熟期。 自2023年大模型技术规模化落地以来，国内外主流厂商普遍采取基础功能免费开放的策略。这一阶段的行业核心目标，是快速积累用户规模、收集",
+     "source": "https://www.yicai.com/news/103501156.html",
+     "magnitude": 2023.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.yicai.com/news/103501156.html"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.yicai.com/news/103501156.html"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.yicai.com/news/103501156.html"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.yicai.com/news/103501156.html"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T15:12:36+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "需付费",
+   "pipeline": "ai",
+   "id": 696,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
    "benefit": "DeepSeek计划在网页端与App端上线付费功能，保留一定免费额度，按量计费",
    "deadline": "未提及",
    "deadline_at": null,
