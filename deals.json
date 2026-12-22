@@ -98,68 +98,6 @@
    "featured": false
   },
   {
-   "name": "DeepSeek免费额度",
-   "category": "免费模型/API",
-   "benefit": "用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换",
-   "deadline": "未提供",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+需实名说明",
-   "auto_renewal": "未确认+是说明",
-   "eligibility": "未确认+说明",
-   "official_url": "https://www.bilibili.com/video/BV1MASKzuEGD/",
-   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T12:13:11+08:00",
-   "status": "新发现",
-   "note": "需绑卡，可能存在自动续费",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "社区首发",
-   "value_score": 70,
-   "detail_fields": {
-    "quota": {
-     "value": "82Tb",
-     "evidence": "\u0018/ RD郫dB\u0007t*m\u000fxE>/$N\u001b82Tb#y xh$T'N \u00180\u0002\u001bix`%[U.\u000f*0RY\u0004& Jy\u0006V\u0011W` #ȧ/\u001bMp)\\:|L_\\_y5\u000fq ☄r\u0006\u0014",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/",
-     "magnitude": 82.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T12:14:05+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 677,
-   "featured": false
-  },
-  {
    "name": "2026 年阿里云双 12 优惠搭配指南：试用权益 + 云服务器 + 大模型福利",
    "category": "免费模型/API",
    "benefit": "试用权益 + 云服务器 + 大模型福利",
@@ -219,6 +157,68 @@
    "method": "试用",
    "pipeline": "ai",
    "id": 678,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek免费额度",
+   "category": "免费模型/API",
+   "benefit": "用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名说明",
+   "auto_renewal": "未确认+是说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.bilibili.com/video/BV1MASKzuEGD/",
+   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T12:13:11+08:00",
+   "status": "新发现",
+   "note": "需绑卡，可能存在自动续费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 70,
+   "detail_fields": {
+    "quota": {
+     "value": "82Tb",
+     "evidence": "\u0018/ RD郫dB\u0007t*m\u000fxE>/$N\u001b82Tb#y xh$T'N \u00180\u0002\u001bix`%[U.\u000f*0RY\u0004& Jy\u0006V\u0011W` #ȧ/\u001bMp)\\:|L_\\_y5\u000fq ☄r\u0006\u0014",
+     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/",
+     "magnitude": 82.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T12:14:05+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 677,
    "featured": false
   },
   {
@@ -510,54 +510,53 @@
    "featured": false
   },
   {
-   "name": "DeepSeek免费额度",
-   "category": "免费模型/API",
-   "benefit": "默认免费，用完可付费开启",
+   "name": "阿里Token自由岛AI会员免费申领",
+   "category": "会员试用",
+   "benefit": "一年AI会员",
    "deadline": "未提及",
    "deadline_at": null,
    "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp",
-   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T11:29:26+08:00",
+   "realname_required": "未确认",
+   "auto_renewal": "未确认",
+   "eligibility": "未确认+浙江舟山嵊泗县黄龙岛",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f8c3ce9e42d39ec9d317234f3bb9&url=https%3a%2f%2ffield.10jqka.com.cn%2f20261222%2fc683132084.shtml&c=3567395769169611648&mkt=ja-jp",
+   "source": "Bing新闻 阿里云免费线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T12:13:11+08:00",
    "status": "新发现",
-   "note": "已有用户反映使用额度受限，但官方暂无明确说明。",
+   "note": "额度高，需实名认证",
    "verify_discrepancy": "",
    "claim_difficulty": "中",
    "source_type": "媒体",
-   "value_score": 50,
+   "value_score": 80,
    "detail_fields": {
     "quota": {
-     "value": "2027年",
-     "evidence": "科普徒步线路亮相 4 除夕见！红花郎成为2027年央视春晚主题独家合作伙伴 5 超大规模创新试验场里，眉山如何让科技成果“落地生金”？丨深壹度 6 川工聚年味 好物暖新春",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp",
-     "magnitude": 2027.0
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://field.10jqka.com.cn/20261222/c683132084.shtml"
     },
     "deadline": {
      "value": "未确认",
      "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+     "source": "https://field.10jqka.com.cn/20261222/c683132084.shtml"
     },
     "card": {
      "value": "未确认",
      "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+     "source": "https://field.10jqka.com.cn/20261222/c683132084.shtml"
     },
     "realname": {
      "value": "未确认",
      "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+     "source": "https://field.10jqka.com.cn/20261222/c683132084.shtml"
     },
     "claim_entry": {
      "value": "未确认",
      "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ee7f47a54df2bbb3831be3cb2c86&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8245530&c=11225524668312592154&mkt=ja-jp"
+     "source": "https://field.10jqka.com.cn/20261222/c683132084.shtml"
     }
    },
    "detail_delta": 0,
-   "verified_at": "2026-12-22T11:30:00+08:00",
+   "verified_at": "2026-12-22T12:14:21+08:00",
    "repost_count": 0,
    "repost_sources": [],
    "has_referral": false,
@@ -565,10 +564,10 @@
    "invite_url": "",
    "referral_link": false,
    "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 669,
+   "domain": "会员试用",
+   "method": "试用",
+   "pipeline": "wool",
+   "id": 679,
    "featured": false
   },
   {
