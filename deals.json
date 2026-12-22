@@ -1,68 +1,6 @@
 {
  "deals": [
   {
-   "name": "DeepSeek付费功能",
-   "category": "免费模型/API",
-   "benefit": "按量计费，保留免费额度，支持免费与付费模式切换",
-   "deadline": "未提及",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a20b3be3d4a2a82199a22af24f4ed&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612223961204576.html&c=8420112064640554627&mkt=en-ww",
-   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T15:03:40+08:00",
-   "status": "新发现",
-   "note": "按量计费模式，具体规则待定",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 50,
-   "detail_fields": {
-    "quota": {
-     "value": "2026年",
-     "evidence": "DeepSeek开始向普通用户收钱了？ 2026年12月22日 13:54 来源： 南方都市报 小 中 大 收藏 --> 分享到： 分享到： 12月21日晚，据报道， D",
-     "source": "https://finance.eastmoney.com/a/202612223961204576.html",
-     "magnitude": 2026.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://finance.eastmoney.com/a/202612223961204576.html"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://finance.eastmoney.com/a/202612223961204576.html"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://finance.eastmoney.com/a/202612223961204576.html"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://finance.eastmoney.com/a/202612223961204576.html"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T15:04:05+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 694,
-   "featured": false
-  },
-  {
    "name": "黄龙岛长期旅居免费AI Token额度",
    "category": "免费模型/API",
    "benefit": "基础权益：千问办公一年会员，专项权益：约10亿千问办公Token，额外增量额度",
