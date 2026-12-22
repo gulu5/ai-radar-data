@@ -1,6 +1,73 @@
 {
  "deals": [
   {
+   "name": "黄龙岛长期旅居免费AI Token额度",
+   "category": "免费模型/API",
+   "benefit": "基础权益：千问办公一年会员，专项权益：约10亿千问办公Token，额外增量额度",
+   "deadline": "2026年12月22日",
+   "deadline_at": "2026-12-22T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp",
+   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:58:29+08:00",
+   "status": "新发现",
+   "note": "额度高，需实名认证，有自动续费机制",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 88,
+   "detail_fields": {
+    "quota": {
+     "value": "74亿美元",
+     "evidence": "大家还拍手叫好 09 反转！日本拿下印尼74亿美元铁路合同，发现亏大了 10 56岁创业，年利是华为1.5倍，他是让对手发抖的人！ 新浪财经头条意见反馈留言板 40011",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp",
+     "magnitude": 7400000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 8,
+   "verified_at": "2026-12-22T14:58:57+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 693,
+   "featured": false,
+   "claim_link": {
+    "verdict": "blocked_card",
+    "reason": "card_required=需绑卡（（试用期后自动续费，领完关续费））",
+    "ts": 1797922760
+   }
+  },
+  {
    "name": "Claude5.6的API定价和免费版变化",
    "category": "免费模型/API",
    "benefit": "免费版默认模型升级为Sonnet 5.6，新增3D Builds功能，Pro、Max、Ultra、Team及企业版用户活动期间享受最高两倍使用额度",
