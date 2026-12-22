@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "网页和App端默认免费，用完免费额度后可开启付费功能，收费标准参考DeepSeek API的价格",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a05766c6d42749c29b7dd93fb58da&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118194624_121119269&c=7972043166941009335&mkt=ja-jp",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T13:07:51+08:00",
+   "status": "新发现",
+   "note": "已有类似收费先例，但官方暂无明确公告",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "2026年",
+     "evidence": "产 旅游 教育 时尚 科技 财经 娱乐 2026年12月22日 IT频道最新文章 IT频道最新文章 “DeepSeek将向普通用户收费”，热搜第一 市井人有话说 文章 总",
+     "source": "https://www.sohu.com/a/1118194624_121119269",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118194624_121119269"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118194624_121119269"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118194624_121119269"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118194624_121119269"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T13:08:16+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 684,
+   "featured": false
+  },
+  {
    "name": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
    "category": "免费模型/API",
    "benefit": "最多可领10亿千问办公Token",
@@ -281,6 +343,68 @@
    "method": "试用",
    "pipeline": "ai",
    "id": 678,
+   "featured": false
+  },
+  {
+   "name": "支付宝token市场新用户得1000积分，可用国模",
+   "category": "积分活动",
+   "benefit": "新用户得1000积分，可用国模",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://maas.antdigital.com/",
+   "source": "NodeLoc线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T13:07:51+08:00",
+   "status": "新发现",
+   "note": "积分可用于国模",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 82,
+   "detail_fields": {
+    "quota": {
+     "value": "2000 Credits",
+     "evidence": "天前 填写： 8Y2EA2W3 多得 2000 Credits 1 分享 分享 复制文本 u/lioil 黄金 · 3 天前 · 谢谢分享，已用你的推荐码 6YRDF3G4 1 分享",
+     "source": "https://www.nodeloc.com/t/122858",
+     "magnitude": 2000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/122858"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/122858"
+    },
+    "realname": {
+     "value": "无需实名",
+     "evidence": "评论 薅 折腾记录：实测 2 个免信用卡免实名的免费域名（支持直接托管 Cloudflare 改 NS）附避坑踩雷点 n/haoyihao · sanfeng · 2",
+     "source": "https://www.nodeloc.com/t/122858"
+    },
+    "claim_entry": {
+     "value": "https://www.nodeloc.com/t/122685",
+     "evidence": "链接锚文本:10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取",
+     "source": "https://www.nodeloc.com/t/122858"
+    }
+   },
+   "detail_delta": 2,
+   "verified_at": "2026-12-22T13:08:13+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "行业资讯",
+   "domain": "积分活动",
+   "method": "有条件",
+   "pipeline": "wool",
+   "id": 683,
    "featured": false
   },
   {
