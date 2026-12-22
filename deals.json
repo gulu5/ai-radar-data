@@ -351,6 +351,73 @@
    }
   },
   {
+   "name": "Token 自由岛 AI 会员",
+   "category": "会员试用",
+   "benefit": "一年AI会员",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+浙江黄龙岛",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0181d8df45edbef7d7de4c275be4&url=https%3a%2f%2fwww.ithome.com%2f1%2f045%2f545.htm&c=9377076937633467049&mkt=ja-jp",
+   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T12:50:20+08:00",
+   "status": "新发现",
+   "note": "提供免费AI会员服务",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 88,
+   "detail_fields": {
+    "quota": {
+     "value": "300 亿元",
+     "evidence": "I 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标 阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0181d8df45edbef7d7de4c275be4&url=https%3a%2f%2fwww.ithome.com%2f1%2f045%2f545.htm&c=9377076937633467049&mkt=ja-jp",
+     "magnitude": 30000000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0181d8df45edbef7d7de4c275be4&url=https%3a%2f%2fwww.ithome.com%2f1%2f045%2f545.htm&c=9377076937633467049&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0181d8df45edbef7d7de4c275be4&url=https%3a%2f%2fwww.ithome.com%2f1%2f045%2f545.htm&c=9377076937633467049&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0181d8df45edbef7d7de4c275be4&url=https%3a%2f%2fwww.ithome.com%2f1%2f045%2f545.htm&c=9377076937633467049&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0181d8df45edbef7d7de4c275be4&url=https%3a%2f%2fwww.ithome.com%2f1%2f045%2f545.htm&c=9377076937633467049&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 8,
+   "verified_at": "2026-12-22T12:50:51+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "会员试用",
+   "method": "试用",
+   "pipeline": "wool",
+   "id": 681,
+   "featured": false,
+   "claim_link": {
+    "verdict": "queued",
+    "reason": "page reachable, no wall signal",
+    "ts": 1797915090
+   }
+  },
+  {
    "name": "SolidCanvas AI 参数化 CAD 工具",
    "category": "免费模型/API",
    "benefit": "用自然语言生成可 3D 打印的水密 STL，游客每天免费 2 次 AI 生成，注册送 10 积分",
