@@ -1,6 +1,130 @@
 {
  "deals": [
   {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "网页和App端默认免费，用完免费额度后可开启付费功能，收费标准参考DeepSeek API的价格。",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a12687bb34514a8e60487e3051d62&url=https%3a%2f%2ffeng.ifeng.com%2fc%2f8z3sJs1sJTy&c=7870553668757200268&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:02:29+08:00",
+   "status": "新发现",
+   "note": "已有用户反映使用额度受限，但官方暂无付费公告和免费限额说明。",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "detail_fields": {
+    "quota": {
+     "value": "2026年",
+     "evidence": "k将向普通用户收费”冲上热搜 城市速递 2026年12月22日 12:08:30 来自北京市 22日，话题#DeepSeek将向普通用户收费#冲上热搜第一。 12月21日",
+     "source": "https://feng.ifeng.com/c/8z3sJs1sJTy",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3sJs1sJTy"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3sJs1sJTy"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3sJs1sJTy"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3sJs1sJTy"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T14:03:06+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 689,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "网页和App端默认免费，用完免费额度后可开启付费功能，收费标准参考DeepSeek API的价格",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a12687bb34514a8e60487e3051d62&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118217343_121123758&c=15095210758424642641&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:02:29+08:00",
+   "status": "新发现",
+   "note": "已有类似收费先例，但官方暂无明确公告",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "detail_fields": {
+    "quota": {
+     "value": "99元",
+     "evidence": "用额度收费的方式。 另以Kimi连续包月99元的Plus套餐为例，其官方帮助中心显示， 生成一份简单的PPT可能消耗约1%至2%的额度， 进行一次深度研究则可能消耗约",
+     "source": "https://www.sohu.com/a/1118217343_121123758",
+     "magnitude": 99.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118217343_121123758"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118217343_121123758"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118217343_121123758"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1118217343_121123758"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T14:03:10+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 690,
+   "featured": false
+  },
+  {
    "name": "双12阿里云新用户特惠",
    "category": "免费模型/API",
    "benefit": "云服务器、百炼大模型平台优惠",
