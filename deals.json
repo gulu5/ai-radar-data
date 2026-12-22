@@ -1,6 +1,192 @@
 {
  "deals": [
   {
+   "name": "2026 年阿里云双 12 算力省钱指南：免费试用 + GPU 服务器 + 大模型权益",
+   "category": "免费模型/API",
+   "benefit": "免费试用 + GPU 服务器 + 大模型权益",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1803557",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T13:20:31+08:00",
+   "status": "新发现",
+   "note": "未提及坑点；核实差异：未提及差异",
+   "verify_discrepancy": "未提及差异",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 48,
+   "detail_fields": {
+    "quota": {
+     "value": "2026 年",
+     "evidence": "2026 年阿里云双 12 算力省钱指南：免费试用 + GPU 服务器 + 大模型权益-阿里云开发者社区 大模型 产品 解决方案 权",
+     "source": "https://developer.aliyun.com/article/1803557",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803557"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803557"
+    },
+    "realname": {
+     "value": "需实名",
+     "evidence": "续费优惠、节省计划叠加福利。企业用户完成企业实名认证后，还可以解锁批量采购阶梯满减，适合业务长期稳定运行的场景。对于需要跑AI推理、模型训练、视频渲染的项目，GPU云服",
+     "source": "https://developer.aliyun.com/article/1803557"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803557"
+    }
+   },
+   "detail_delta": -2,
+   "verified_at": "2026-12-22T13:21:11+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "试用",
+   "pipeline": "ai",
+   "id": 685,
+   "featured": false
+  },
+  {
+   "name": "双12阿里云新用户特惠",
+   "category": "免费模型/API",
+   "benefit": "云服务器、百炼大模型平台优惠",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "需实名",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1803558",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T13:20:31+08:00",
+   "status": "新发现",
+   "note": "活动覆盖全场景，适合个人开发者",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 78,
+   "detail_fields": {
+    "quota": {
+     "value": "78%",
+     "evidence": "模型订阅服务，Credits 大幅提升 78%，覆盖20+旗舰模型，最新支持 Qwen4-Max 调用，Harness 权益每月免费送。 • 云产品免费试用： htt",
+     "source": "https://developer.aliyun.com/article/1803558",
+     "magnitude": 78.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803558"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803558"
+    },
+    "realname": {
+     "value": "需实名",
+     "evidence": "型服务平台 都有对应的试用额度，开通账号完成实名后即可申领。试用不会消耗新人首购资格，适合用来验证服务器性能、网络连通性，以及测试百炼API调用效果。 这里提供一段简单",
+     "source": "https://developer.aliyun.com/article/1803558"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803558"
+    }
+   },
+   "detail_delta": -2,
+   "verified_at": "2026-12-22T13:21:12+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 686,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "网页和App端默认免费，用完免费额度后可开启付费功能，收费标准参考DeepSeek API的价格。",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a088ee38c438bad2d99f0166bc040&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118201857_122014422&c=640976847131747420&mkt=ja-jp",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T13:20:31+08:00",
+   "status": "新发现",
+   "note": "已有用户反映使用额度受限，但官方暂无明确公告。",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "2026年",
+     "evidence": "产 旅游 教育 时尚 科技 财经 娱乐 2026年12月22日 IT频道最新文章 IT频道最新文章 “DeepSeek将向普通用户收费”，热搜第一 新浪财经 文章 总阅读",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a088ee38c438bad2d99f0166bc040&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118201857_122014422&c=640976847131747420&mkt=ja-jp",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a088ee38c438bad2d99f0166bc040&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118201857_122014422&c=640976847131747420&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a088ee38c438bad2d99f0166bc040&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118201857_122014422&c=640976847131747420&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a088ee38c438bad2d99f0166bc040&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118201857_122014422&c=640976847131747420&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a088ee38c438bad2d99f0166bc040&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118201857_122014422&c=640976847131747420&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T13:21:14+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 687,
+   "featured": false
+  },
+  {
    "name": "DeepSeek付费活动",
    "category": "免费模型/API",
    "benefit": "未提供额度/规格详情",
