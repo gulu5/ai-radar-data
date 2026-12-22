@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "Seedance 3.0 API",
+   "category": "免费模型/API",
+   "benefit": "200免费额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://github.com/gracech0322-cmd/seedance-3-0-api",
+   "source": "GitHub线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T15:07:10+08:00",
+   "status": "新发现",
+   "note": "活动真实存在，但具体信息未确认",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "320 credits",
+     "evidence": "xt only Unconfirmed 320 credits 130 credits These are SeeGen’s rates on the date above. Add",
+     "source": "https://github.com/gracech0322-cmd/seedance-3-0-api",
+     "magnitude": 320.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/gracech0322-cmd/seedance-3-0-api"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/gracech0322-cmd/seedance-3-0-api"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/gracech0322-cmd/seedance-3-0-api"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/gracech0322-cmd/seedance-3-0-api"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T15:07:29+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 694,
+   "featured": false
+  },
+  {
    "name": "黄龙岛长期旅居免费AI Token额度",
    "category": "免费模型/API",
    "benefit": "基础权益：千问办公一年会员，专项权益：约10亿千问办公Token，额外增量额度",
