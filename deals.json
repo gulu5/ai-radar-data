@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "DeepSeek付费活动",
+   "category": "免费模型/API",
+   "benefit": "未提供额度/规格详情",
+   "deadline": "未提供截止日期",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a06588c23401ebfad59bb5ee30809&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612223961166327.html&c=17726241689091124214&mkt=ja-jp",
+   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T13:10:55+08:00",
+   "status": "新发现",
+   "note": "未提供坑点信息；核实差异：未提供核实与原文差异",
+   "verify_discrepancy": "未提供核实与原文差异",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 58,
+   "detail_fields": {
+    "quota": {
+     "value": "1亿美元",
+     "evidence": "已经上线自助广告平台，试点期年化收入突破1亿美元；豆包也在探索渠道服务费分成模式。此外，生态捆绑和收入分成、用模型生产可售卖商品等盈利方式都有待进一步探索。 从拼免费到",
+     "source": "https://finance.eastmoney.com/a/202612223961166327.html",
+     "magnitude": 100000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.eastmoney.com/a/202612223961166327.html"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.eastmoney.com/a/202612223961166327.html"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.eastmoney.com/a/202612223961166327.html"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.eastmoney.com/a/202612223961166327.html"
+    }
+   },
+   "detail_delta": 8,
+   "verified_at": "2026-12-22T13:11:16+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 684,
+   "featured": false
+  },
+  {
    "name": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
    "category": "免费模型/API",
    "benefit": "最多可领10亿千问办公Token",
