@@ -187,6 +187,68 @@
    "featured": false
   },
   {
+   "name": "获取完全免费的 Muse AI 账号！",
+   "category": "会员试用",
+   "benefit": "完全免费",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.nodeloc.com/t/123563",
+   "source": "NodeLoc线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:30:41+08:00",
+   "status": "新发现",
+   "note": "完全免费获取",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "1210 Token",
+     "evidence": "DeepSeek-V4.1-Flash-1210 Token 免费领取及反代方法 n/baipiao · Nightelf · 4 天前 76 赞同 26 条评论 【小白福音】VP",
+     "source": "https://www.nodeloc.com/t/123563",
+     "magnitude": 1210.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123563"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123563"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123563"
+    },
+    "claim_entry": {
+     "value": "https://www.nodeloc.com/t/122685",
+     "evidence": "链接锚文本:10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取",
+     "source": "https://www.nodeloc.com/t/123563"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-22T10:31:33+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "会员试用",
+   "method": "试用",
+   "pipeline": "wool",
+   "id": 655,
+   "featured": false
+  },
+  {
    "name": "DeepSeek免费API额度",
    "category": "免费模型/API",
    "benefit": "DeepSeek将首次向普通用户收费，采用按量计费非包月，收费标准参考DeepSeek API价格",
