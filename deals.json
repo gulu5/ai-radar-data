@@ -1,6 +1,232 @@
 {
  "deals": [
   {
+   "name": "零成本玩转阿里云千问大模型，网页端使用与 API 免费额度调用完整步骤",
+   "category": "免费模型/API",
+   "benefit": "网页端和API免费额度，适用于文档解析、问答创作、AI原型验证等",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "需实名",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1803368",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:34:52+08:00",
+   "status": "新发现",
+   "note": "提供详细的使用步骤和代码示例",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 90,
+   "detail_fields": {},
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:35:20+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 656,
+   "featured": false,
+   "claim_link": {
+    "verdict": "blocked_card",
+    "reason": "card_required=需绑卡（（试用期后自动续费，领完关续费））",
+    "ts": 1797906938
+   }
+  },
+  {
+   "name": "阿里云免费云服务器完整上手手册，零基础领取，命令行实操、告警配置、避坑总结",
+   "category": "免费模型/API",
+   "benefit": "免费云服务器，零基础领取，命令行实操，告警配置，避坑总结",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "需实名",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1803369",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:34:52+08:00",
+   "status": "新发现",
+   "note": "教程、评测、合集、排行榜、求推荐、抽奖转发、卖号代充拼车、纯新闻、聚合搬运无官方链接；核实差异：无差异",
+   "verify_discrepancy": "无差异",
+   "claim_difficulty": "难",
+   "source_type": "官方",
+   "value_score": 43,
+   "detail_fields": {
+    "quota": {
+     "value": "100%",
+     "evidence": "%额度的时候发送短信、邮件告警，消耗达到100%开启自动停服功能，开启用完即停，一旦免费额度耗尽，相关服务直接停止，阻断继续产生账单的可能性，这是新手必做的防护配置。",
+     "source": "https://developer.aliyun.com/article/1803369",
+     "magnitude": 100.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803369"
+    },
+    "card": {
+     "value": "需绑卡",
+     "evidence": "要满足什么条件、如何正确操作，同时还会踩到期自动扣费、资源超量产生账单等各类问题。 产品入口： • 阿里云百炼大模型服务平台入口： https://www.aliyun.c",
+     "source": "https://developer.aliyun.com/article/1803369"
+    },
+    "realname": {
+     "value": "需实名",
+     "evidence": "却提示无法使用的核心原因。第一，账号必须完成实名认证，个人开发者做个人实名认证，企业使用场景需要完成企业实名认证，未完成认证的账号完全无法解锁任何免费试用权益。第二，产",
+     "source": "https://developer.aliyun.com/article/1803369"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803369"
+    }
+   },
+   "detail_delta": -7,
+   "verified_at": "2026-12-22T10:35:24+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "抽奖",
+   "pipeline": "ai",
+   "id": 657,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "网页和App端默认免费，用完免费额度后可开启付费功能，收费标准参考DeepSeek API的价格",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29e1b8537f4e1aa7326725cf2b2931&url=https%3a%2f%2ffinance.sina.cn%2f2026-12-22%2fdetail-inkeyiae1954686.d.html&c=6178698336775581022&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:34:52+08:00",
+   "status": "新发现",
+   "note": "已有用户反映使用额度受限，但官方暂无公告",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "detail_fields": {
+    "quota": {
+     "value": "500元",
+     "evidence": "付费方案，推出连续包月68元、200元和500元三档套餐；8月10日，阿里巴巴旗下千问App推出办公助理专业会员订阅服务，连续包月价格为19元至128元，付费场景主要集",
+     "source": "https://finance.sina.cn/2026-12-22/detail-inkeyiae1954686.d.html",
+     "magnitude": 500.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.cn/2026-12-22/detail-inkeyiae1954686.d.html"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.cn/2026-12-22/detail-inkeyiae1954686.d.html"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.cn/2026-12-22/detail-inkeyiae1954686.d.html"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.cn/2026-12-22/detail-inkeyiae1954686.d.html"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:35:24+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 658,
+   "featured": false
+  },
+  {
+   "name": "阿里云老用户看过来，ECS、轻量、GPU 及 AI 云产品限时优惠全梳理",
+   "category": "免费模型/API",
+   "benefit": "阿里云轻量应用服务器、阿里云ECS云服务器、阿里云GPU云服务器、阿里云大模型服务平台 限时大促，续费焕新折扣、老用户新购特惠、订单满减券、节省计划叠加权益",
+   "deadline": "2026-12-22 16",
+   "deadline_at": "2026-12-22T16:00:00Z",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "需实名",
+   "auto_renewal": "是",
+   "eligibility": "老客户",
+   "official_url": "https://developer.aliyun.com/article/1803385",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:34:52+08:00",
+   "status": "新发现",
+   "note": "活动针对老客户，优惠力度大，但需注意续费和库存限制",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "78%",
+     "evidence": "模型订阅服务，Credits 大幅提升 78%，覆盖20+旗舰模型，最新支持 Qwen4-Max 调用，Harness 权益每月免费送。 • 云产品免费试用： htt",
+     "source": "https://developer.aliyun.com/article/1803385",
+     "magnitude": 78.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803385"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803385"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803385"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803385"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:35:27+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 659,
+   "featured": false
+  },
+  {
    "name": "OpenAI语音操控电脑后台监听消耗额度",
    "category": "免费模型/API",
    "benefit": "会员使用额度，Skydive功能后台保持语音监听时消耗",
