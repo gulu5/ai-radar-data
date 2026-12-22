@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "网页和App端默认免费，用完免费额度后可开启付费功能，收费标准参考DeepSeek API的价格。",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a15d573f94c6b97841de61df483ee&url=https%3a%2f%2ffeng.ifeng.com%2fc%2f8z3g7nsz4ZM&c=12695090062360475688&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:17:15+08:00",
+   "status": "新发现",
+   "note": "已有用户反映使用额度受限，但官方暂无付费公告和免费限额说明。",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "2026年",
+     "evidence": "普通用户收费”，冲上热搜第一 城市速递 2026年12月22日 09:38:44 来自北京市 22日，话题#DeepSeek将向普通用户收费#冲上热搜第一。 12月21日",
+     "source": "https://feng.ifeng.com/c/8z3g7nsz4ZM",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3g7nsz4ZM"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3g7nsz4ZM"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3g7nsz4ZM"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://feng.ifeng.com/c/8z3g7nsz4ZM"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T14:17:47+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 690,
+   "featured": false
+  },
+  {
    "name": "Inferaft free LLM API credits",
    "category": "免费模型/API",
    "benefit": "5M tokens on DeepSeek V4.1 Flash",
