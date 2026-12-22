@@ -1,68 +1,6 @@
 {
  "deals": [
   {
-   "name": "DeepSeek付费服务",
-   "category": "免费模型/API",
-   "benefit": "DeepSeek将首次向普通用户收费，采用按量计费，网页和App端默认免费，用完免费额度后可开启付费功能",
-   "deadline": "未提及",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认",
-   "auto_renewal": "未确认+是",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c6220741432997025f7acbb38bea&url=https%3a%2f%2fwww.geekpark.net%2fnews%2f375738&c=5028309103010496134&mkt=en-ww",
-   "source": "Bing新闻 DeepSeek线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T08:37:06+08:00",
-   "status": "新发现",
-   "note": "未提及坑点；核实差异：未提及差异",
-   "verify_discrepancy": "未提及差异",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 52,
-   "detail_fields": {
-    "quota": {
-     "value": "35 万元",
-     "evidence": "IVA ME7 开启预订，预售价 25-35 万元 12 月 21 日消息，在今天进行的「AIVA 生命进化日」活动中，「纯血豆包车型」赛力斯赛豆科技 AIVA ME7",
-     "source": "https://www.geekpark.net/news/375738",
-     "magnitude": 350000.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.geekpark.net/news/375738"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.geekpark.net/news/375738"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.geekpark.net/news/375738"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.geekpark.net/news/375738"
-    }
-   },
-   "detail_delta": 2,
-   "verified_at": "2026-12-22T08:37:24+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 638,
-   "featured": false
-  },
-  {
    "name": "38 元一年的阿里云服务器",
    "category": "免费VPS",
    "benefit": "2核2G/40GB SSD/不限流量，每日10:00、15:00两场秒杀，需实名+无历史付费记录，首年低价，续费恢复原价",
