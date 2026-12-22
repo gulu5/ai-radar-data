@@ -6001,7 +6001,35 @@
    "method": "有条件",
    "pipeline": "ai",
    "id": 417,
-   "featured": false
+   "featured": false,
+   "detail_fields": {
+    "quota": {
+     "value": "1000次",
+     "evidence": "etch API 原本按次计费，标准为每1000次成功请求5元。但自11月18日起，联网工具本身不再单独收取工具调用费；搜索抓取返回内容拼入上下文，按模型token规则计",
+     "source": "https://news.qq.com/rain/a/20261222A07A8I00",
+     "magnitude": 1000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A07A8I00"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A07A8I00"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A07A8I00"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A07A8I00"
+    }
+   }
   },
   {
    "name": "Need 1 VM: 512MB RAM, 10GB disk, EUR 12 per year, EU location, EU registered provider",
