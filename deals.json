@@ -798,68 +798,6 @@
    "featured": false
   },
   {
-   "name": "DeepSeek免费额度",
-   "category": "免费模型/API",
-   "benefit": "默认免费，用完可付费",
-   "deadline": "未提及",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp",
-   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T10:19:37+08:00",
-   "status": "新发现",
-   "note": "",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 50,
-   "detail_fields": {
-    "quota": {
-     "value": "2027年",
-     "evidence": "0 / 农业银行：12月22日起预约兑换2027年贺岁普通纪念币、贺岁纪念钞 7X24小时 徐小明 凯恩斯 占豪 花荣 金鼎 wu2198 丁大卫 易宪容 叶荣添 沙黾农",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp",
-     "magnitude": 2027.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T10:20:13+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 651,
-   "featured": false
-  },
-  {
    "name": "获取完全免费的 Muse AI 账号！",
    "category": "会员试用",
    "benefit": "完全免费",
