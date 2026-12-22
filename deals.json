@@ -448,6 +448,73 @@
    "featured": false
   },
   {
+   "name": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+   "category": "会员试用",
+   "benefit": "免费领取一年的千问办公会员，长期旅居的创业者还可以申请额外的 AI 权益支持",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+全国",
+   "official_url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T11:35:36+08:00",
+   "status": "新发现",
+   "note": "活动涉及AI会员和公益任务池，有一定价值；核实差异：无差异",
+   "verify_discrepancy": "无差异",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 87,
+   "detail_fields": {
+    "quota": {
+     "value": "5000 万美元",
+     "evidence": "基金会与洛克菲勒基金会宣布了一项总额为 5000 万美元的合作计划，支持全球各地的城市利用 AI 改善公共卫生、就业机会、环境治理等公共服务。 这些探索都属于近年来全球逐渐兴起",
+     "source": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+     "magnitude": 50000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    "claim_entry": {
+     "value": "免费领取",
+     "evidence": "。按照项目规划， 每一位登岛游客都可以免费领取一年的千问办公会员，长期旅居的创业者还可以申请额外的 AI 权益支持。 哪怕你只在岛上度过了一个周末，回到北京、上海或者",
+     "source": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   },
+   "detail_delta": 7,
+   "verified_at": "2026-12-22T11:36:16+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "会员试用",
+   "method": "试用",
+   "pipeline": "wool",
+   "id": 670,
+   "featured": false,
+   "claim_link": {
+    "verdict": "queued",
+    "reason": "claim signals: 免费领取,领取,注册",
+    "ts": 1797910583
+   }
+  },
+  {
    "name": "零成本玩转阿里云千问大模型，网页端使用与 API 免费额度调用完整步骤",
    "category": "免费模型/API",
    "benefit": "网页端和API免费额度，适用于文档解析、问答创作、AI原型验证等",
