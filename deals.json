@@ -63,6 +63,68 @@
    "featured": false
   },
   {
+   "name": "阿里云免费云服务器怎么领？160余款产品试用入口与五步实操",
+   "category": "免费模型/API",
+   "benefit": "含ECS云服务器（300元/3个月额度）、轻量应用服务器（1个月）、GPU服务器、PolarDB、RDS、百炼大模型等",
+   "deadline": "2026-12-22",
+   "deadline_at": "2026-12-22T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "否",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1803498",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T11:38:14+08:00",
+   "status": "新发现",
+   "note": "含ECS云服务器等160余款产品试用",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "300元",
+     "evidence": "60+款产品免费试用，含ECS云服务器（300元/3个月额度）、轻量应用服务器（1个月）、GPU服务器、PolarDB、RDS、百炼大模型等。详解两类“免费”区别、领取",
+     "source": "https://developer.aliyun.com/article/1803498",
+     "magnitude": 300.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803498"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803498"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803498"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803498"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T11:38:45+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "试用",
+   "pipeline": "ai",
+   "id": 671,
+   "featured": false
+  },
+  {
    "name": "阿里云无影云电脑是什么？4核8G、6核12G、8核16G收费价格及使用场景",
    "category": "AI云电脑",
    "benefit": "4核8G、6核12G、8核16G",
