@@ -76,6 +76,68 @@
    }
   },
   {
+   "name": "阿里云大促攻略｜活动入口查询，老用户专属云服务器优惠详解",
+   "category": "免费模型/API",
+   "benefit": "老用户专属云服务器优惠，包括续费折扣、新购特惠、代金券、满返福利等",
+   "deadline": "2026-12-22 14",
+   "deadline_at": "2026-12-22T14:00:00Z",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "需实名",
+   "auto_renewal": "是",
+   "eligibility": "老用户",
+   "official_url": "https://developer.aliyun.com/article/1803386",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:34:52+08:00",
+   "status": "新发现",
+   "note": "活动针对老用户，提供续费折扣和新购特惠",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "2026年",
+     "evidence": "户低价套餐，老账号是否还有专属优惠，以及2026年阿里云 阿里云轻量应用服务器 、 阿里云ECS云服务器 、 阿里云GPU云服务器 、 阿里云大模型服务平台 大促的活动入",
+     "source": "https://developer.aliyun.com/article/1803386",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803386"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803386"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803386"
+    },
+    "claim_entry": {
+     "value": "活动入口",
+     "evidence": "阿里云大促攻略｜活动入口查询，老用户专属云服务器优惠详解-阿里云开发者社区 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解",
+     "source": "https://developer.aliyun.com/article/1803386"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-22T10:39:06+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 662,
+   "featured": false
+  },
+  {
    "name": "阿里云老用户看过来，ECS、轻量、GPU 及 AI 云产品限时优惠全梳理",
    "category": "免费模型/API",
    "benefit": "阿里云轻量应用服务器、阿里云ECS云服务器、阿里云GPU云服务器、阿里云大模型服务平台 限时大促，续费焕新折扣、老用户新购特惠、订单满减券、节省计划叠加权益",
@@ -197,68 +259,6 @@
    "method": "有条件",
    "pipeline": "ai",
    "id": 661,
-   "featured": false
-  },
-  {
-   "name": "阿里云大促攻略｜活动入口查询，老用户专属云服务器优惠详解",
-   "category": "免费模型/API",
-   "benefit": "老用户专属云服务器优惠，包括续费折扣、新购特惠、代金券、满返福利等",
-   "deadline": "2026-12-22 14",
-   "deadline_at": "2026-12-22T14:00:00Z",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "需实名",
-   "auto_renewal": "是",
-   "eligibility": "老用户",
-   "official_url": "https://developer.aliyun.com/article/1803386",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T10:34:52+08:00",
-   "status": "新发现",
-   "note": "活动针对老用户，提供续费折扣和新购特惠",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "官方",
-   "value_score": 81,
-   "detail_fields": {
-    "quota": {
-     "value": "2026年",
-     "evidence": "户低价套餐，老账号是否还有专属优惠，以及2026年阿里云 阿里云轻量应用服务器 、 阿里云ECS云服务器 、 阿里云GPU云服务器 、 阿里云大模型服务平台 大促的活动入",
-     "source": "https://developer.aliyun.com/article/1803386",
-     "magnitude": 2026.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803386"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803386"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803386"
-    },
-    "claim_entry": {
-     "value": "活动入口",
-     "evidence": "阿里云大促攻略｜活动入口查询，老用户专属云服务器优惠详解-阿里云开发者社区 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解",
-     "source": "https://developer.aliyun.com/article/1803386"
-    }
-   },
-   "detail_delta": 1,
-   "verified_at": "2026-12-22T10:39:06+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 662,
    "featured": false
   },
   {
