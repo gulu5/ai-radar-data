@@ -222,68 +222,6 @@
    "featured": false
   },
   {
-   "name": "DeepSeek免费额度",
-   "category": "免费模型/API",
-   "benefit": "用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换",
-   "deadline": "未提供",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+需实名说明",
-   "auto_renewal": "未确认+是说明",
-   "eligibility": "未确认+说明",
-   "official_url": "https://www.bilibili.com/video/BV1MASKzuEGD/",
-   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T12:13:11+08:00",
-   "status": "新发现",
-   "note": "需绑卡，可能存在自动续费",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "社区首发",
-   "value_score": 70,
-   "detail_fields": {
-    "quota": {
-     "value": "82Tb",
-     "evidence": "\u0018/ RD郫dB\u0007t*m\u000fxE>/$N\u001b82Tb#y xh$T'N \u00180\u0002\u001bix`%[U.\u000f*0RY\u0004& Jy\u0006V\u0011W` #ȧ/\u001bMp)\\:|L_\\_y5\u000fq ☄r\u0006\u0014",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/",
-     "magnitude": 82.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.bilibili.com/video/BV1MASKzuEGD/"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T12:14:05+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 677,
-   "featured": false
-  },
-  {
    "name": "联通云 免费领4核8G 80G硬盘 win10云电脑，再加6百万Tokens，支持 deepseek v4.1flash 1017，时长一个月",
    "category": "AI云电脑",
    "benefit": "4核8G 80G硬盘 win10云电脑，6百万Tokens",
