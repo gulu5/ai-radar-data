@@ -1091,6 +1091,68 @@
    "featured": false
   },
   {
+   "name": "DeepSeek 按量付费功能",
+   "category": "免费模型/API",
+   "benefit": "免费额度 + 超量付费模式，价格和 API 价格一致",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.bilibili.com/video/BV1N6SFzSEKk/",
+   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-21T22:44:57+08:00",
+   "status": "新发现",
+   "note": "官方确认，但未提供截止日期和资格地区信息",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "81%",
+     "evidence": "9\u0004M%., ~;\u001b&]Kc 9\u0002?4\u001781%9Enh:,)9\u0006xTs5Jf\u0015\u000e3eͤ\u0013b\u0003\u0001f%Hk FCp\u0015\\8\u0015r\u0000T\u0015$8.Yj\u0003\u001bMYI^\u0012K XР D0\u0010",
+     "source": "https://www.bilibili.com/video/BV1N6SFzSEKk/",
+     "magnitude": 81.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1N6SFzSEKk/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1N6SFzSEKk/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1N6SFzSEKk/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1N6SFzSEKk/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:28:52+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 654,
+   "featured": false
+  },
+  {
    "name": "栖图 Qitu：一个能自部署的图床，个人版免费开源，支持对象存储/AI 审核/多用户",
    "category": "免费模型/API",
    "benefit": "个人版免费开源，支持对象存储/AI 审核等功能",
