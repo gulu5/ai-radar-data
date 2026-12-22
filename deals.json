@@ -63,6 +63,73 @@
    "featured": false
   },
   {
+   "name": "华为云码力续航计划",
+   "category": "免费模型/API",
+   "benefit": "每日1000万免费Token，用于复杂算法编写、大项目解析、批量代码生成等高耗算力场景",
+   "deadline": "活动第一期总量价值100万元Token，采取先到先得机制，额度耗尽即结束",
+   "deadline_at": "null",
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f492edd54f6898bc5a62f5f96caa&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260820A04N5B00&c=2646894104216624986&mkt=ja-jp",
+   "source": "Bing新闻 华为云免费线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T11:55:13+08:00",
+   "status": "新发现",
+   "note": "额度亿级，活动真实，无隐藏条件",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 90,
+   "detail_fields": {
+    "quota": {
+     "value": "100万元",
+     "evidence": "注册领取即可直接使用。活动第一期总量价值100万元Token，采取先到先得机制，额度耗尽即结束。华为云表示，后续将规划多期活动接续上线。 领取Token后，开发者可自由切",
+     "source": "https://news.qq.com/rain/a/20260820A04N5B00",
+     "magnitude": 1000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20260820A04N5B00"
+    },
+    "card": {
+     "value": "需绑卡",
+     "evidence": "轮额度。 本次活动全程无隐藏条件——无需绑定银行卡、无需拉新裂变任务，注册领取即可直接使用。活动第一期总量价值100万元Token，采取先到先得机制，额度耗尽即结束。华为",
+     "source": "https://news.qq.com/rain/a/20260820A04N5B00"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20260820A04N5B00"
+    },
+    "claim_entry": {
+     "value": "免费开通",
+     "evidence": "过手机号或邮箱注册并登录华为云码道，一键免费开通码道CodeArts代码智能体体验版，下载安装IDE或JetBrains系列与VS Code系列插件后，千万Token自",
+     "source": "https://news.qq.com/rain/a/20260820A04N5B00"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T11:55:58+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 673,
+   "featured": false,
+   "claim_link": {
+    "verdict": "blocked_card",
+    "reason": "card wall signal: 绑定银行卡",
+    "ts": 1797911777
+   }
+  },
+  {
    "name": "SolidCanvas AI 参数化 CAD 工具",
    "category": "免费模型/API",
    "benefit": "用自然语言生成可 3D 打印的水密 STL，游客每天免费 2 次 AI 生成，注册送 10 积分",
