@@ -192,6 +192,67 @@
    "featured": false
   },
   {
+   "name": "阿里Token自由岛免费AI会员",
+   "category": "会员试用",
+   "benefit": "免费申领一年AI会员",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需预约登岛",
+   "auto_renewal": "未确认+需预约登岛",
+   "eligibility": "未确认+需预约登岛",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1b4cd7754aabbb1017911946bb37&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A08HR800&c=16718253649699509599&mkt=en-ww",
+   "source": "Bing新闻 阿里云免费线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:40:37+08:00",
+   "status": "新发现",
+   "note": "需预约登岛，有一定难度",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A08HR800"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A08HR800"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A08HR800"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A08HR800"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A08HR800"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T14:41:04+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "会员试用",
+   "method": "试用",
+   "pipeline": "wool",
+   "id": 692,
+   "featured": false
+  },
+  {
    "name": "双12阿里云新用户特惠",
    "category": "免费模型/API",
    "benefit": "云服务器、百炼大模型平台优惠",
