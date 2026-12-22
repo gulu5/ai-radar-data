@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "DeepSeek免费额度",
+   "category": "免费模型/API",
+   "benefit": "默认免费，用完可付费",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.sctv.com/news/2135250214585683970",
+   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:04:49+08:00",
+   "status": "新发现",
+   "note": "免费额度用完后需付费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "500元",
+     "evidence": "付费方案，推出连续包月68元、200元和500元三档套餐；8月10日，阿里巴巴旗下千问App推出办公助理专业会员订阅服务，连续包月价格为19元至128元，付费场景主要集",
+     "source": "https://www.sctv.com/news/2135250214585683970",
+     "magnitude": 500.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sctv.com/news/2135250214585683970"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sctv.com/news/2135250214585683970"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sctv.com/news/2135250214585683970"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sctv.com/news/2135250214585683970"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T14:05:11+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "需付费",
+   "pipeline": "ai",
+   "id": 689,
+   "featured": false
+  },
+  {
    "name": "双12阿里云新用户特惠",
    "category": "免费模型/API",
    "benefit": "云服务器、百炼大模型平台优惠",
