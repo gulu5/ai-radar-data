@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "OpenAI语音操控电脑后台监听消耗额度",
+   "category": "免费模型/API",
+   "benefit": "会员使用额度，Skydive功能后台保持语音监听时消耗",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+官网写清才填",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dff186a349acb342737efd723f66&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261215A05KQ300&c=13206303267158248635&mkt=ja-jp",
+   "source": "Bing新闻 AI credits线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:27:59+08:00",
+   "status": "新发现",
+   "note": "官方报道确认，但具体额度、规格、领取方式等信息未提及",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "500积分",
+     "evidence": "式每分钟消耗50积分， 极速模式 则达到500积分，是前者的10倍。以30秒的使用时间为例，两种模式分别消耗25积分和250积分。 目前，Mac版Skydive已向符合条",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dff186a349acb342737efd723f66&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261215A05KQ300&c=13206303267158248635&mkt=ja-jp",
+     "magnitude": 500.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dff186a349acb342737efd723f66&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261215A05KQ300&c=13206303267158248635&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dff186a349acb342737efd723f66&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261215A05KQ300&c=13206303267158248635&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dff186a349acb342737efd723f66&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261215A05KQ300&c=13206303267158248635&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dff186a349acb342737efd723f66&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261215A05KQ300&c=13206303267158248635&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:28:35+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 653,
+   "featured": false
+  },
+  {
    "name": "Murf AI API Pricing",
    "category": "免费模型/API",
    "benefit": "Falcon at $0.01 per 1,000 Characters, $10 Free Credit, Pay as you go",
