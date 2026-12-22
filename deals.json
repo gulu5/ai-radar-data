@@ -1,6 +1,73 @@
 {
  "deals": [
   {
+   "name": "Claude5.6的API定价和免费版变化",
+   "category": "免费模型/API",
+   "benefit": "免费版默认模型升级为Sonnet 5.6，新增3D Builds功能，Pro、Max、Ultra、Team及企业版用户活动期间享受最高两倍使用额度",
+   "deadline": "北京时间2027年1月4日8时",
+   "deadline_at": "2027-01-04T08:00:00Z",
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a183020834207a2db5e5781b867da&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f7879996046%2f1d5af328e06801jyom&c=10769789469501881277&mkt=ja-jp",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T14:27:19+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 88,
+   "detail_fields": {
+    "quota": {
+     "value": "74亿美元",
+     "evidence": "大家还拍手叫好 09 反转！日本拿下印尼74亿美元铁路合同，发现亏大了 10 56岁创业，年利是华为1.5倍，他是让对手发抖的人！ 新浪财经头条意见反馈留言板 40011",
+     "source": "https://cj.sina.com.cn/articles/view/7879996046/1d5af328e06801jyom",
+     "magnitude": 7400000000.0
+    },
+    "deadline": {
+     "value": "2027-01-04",
+     "evidence": "户，可在活动期间享受最高两倍的使用额度，截止时间为北京时间2027年1月4日8时，相关账户须在北京时间2026年12月22日2时前创建。 免费版的实际体验：有用户反馈免费版Claude的可用性已经",
+     "source": "https://cj.sina.com.cn/articles/view/7879996046/1d5af328e06801jyom"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://cj.sina.com.cn/articles/view/7879996046/1d5af328e06801jyom"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://cj.sina.com.cn/articles/view/7879996046/1d5af328e06801jyom"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://cj.sina.com.cn/articles/view/7879996046/1d5af328e06801jyom"
+    }
+   },
+   "detail_delta": 8,
+   "verified_at": "2026-12-22T14:27:41+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 691,
+   "featured": false,
+   "claim_link": {
+    "verdict": "queued",
+    "reason": "claim signals: 注册",
+    "ts": 1797920879
+   }
+  },
+  {
    "name": "DeepSeek 免费API额度",
    "category": "免费模型/API",
    "benefit": "DeepSeek转向收费，提供按量计费模式，保留一定免费额度",
