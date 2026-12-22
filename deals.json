@@ -36,6 +36,73 @@
    "featured": false
   },
   {
+   "name": "北京多所高校提供免费“算力福利”，加速AI创新应用",
+   "category": "免费模型/API",
+   "benefit": "北京大学与阿里云合作，面向全校师生免费提供智能体服务，每个授权账号每月给予一定的算力使用额度，用完后还可再次申请。清华大学联合企业启动“清华专属算力券2.0”计划，为全体在校师生提供总计3000万元专属算力支持。北京邮电大学为约1万名本科和研究生新生开通免费的AI算力账户。",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29e74be770466fb06d4ee85b5cfed3&url=https%3a%2f%2fk.sina.com.cn%2farticle_1893892941_70e2834d02002565o.html&c=671970322320670750&mkt=en-ww",
+   "source": "Bing新闻 Qoder线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:58:32+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 86,
+   "detail_fields": {
+    "quota": {
+     "value": "3000万元",
+     "evidence": "未来3年，该计划将为全体在校师生提供总计3000万元专属算力支持，每年释放1000万元算力额度，开放Token、容器云、GPU集群、大模型推理等全栈算力资源，助力师生潜心科",
+     "source": "https://k.sina.com.cn/article_1893892941_70e2834d02002565o.html",
+     "magnitude": 30000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://k.sina.com.cn/article_1893892941_70e2834d02002565o.html"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://k.sina.com.cn/article_1893892941_70e2834d02002565o.html"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://k.sina.com.cn/article_1893892941_70e2834d02002565o.html"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://k.sina.com.cn/article_1893892941_70e2834d02002565o.html"
+    }
+   },
+   "detail_delta": 6,
+   "verified_at": "2026-12-22T10:58:55+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 667,
+   "featured": false,
+   "claim_link": {
+    "verdict": "blocked_card",
+    "reason": "card_required=需绑卡（（试用期后自动续费，领完关续费））",
+    "ts": 1797908350
+   }
+  },
+  {
    "name": "feat(deals): deal hunt 2026-12-22 (17 deals) (#978)",
    "category": "免费模型/API",
    "benefit": "Vidu API credit packs, Whizi annual, Singify Pro annual, Videosly, HumanPal, SketchGenius, VideoExpress, ClickSites.ai, Picsart extended to 28 Dec, new Christmas sales at AI Toolbox, Apper and BeMusic, HitPaw to 7 Jan, plus Atlas Cloud, Crisp Video, Outlier and Off Grid AI",
