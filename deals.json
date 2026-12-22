@@ -1,6 +1,130 @@
 {
  "deals": [
   {
+   "name": "Murf AI API Pricing",
+   "category": "免费模型/API",
+   "benefit": "Falcon at $0.01 per 1,000 Characters, $10 Free Credit, Pay as you go",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未确认+说明",
+   "official_url": "https://github.com/sbbgr410/murf-api-pricing",
+   "source": "GitHub线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:19:37+08:00",
+   "status": "新发现",
+   "note": "额度亿级，免费信用额度",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 76,
+   "detail_fields": {
+    "quota": {
+     "value": "100 credits",
+     "evidence": "The free tier gives 100 credits, automated dubbing at 2 credits per minute per dub, standar",
+     "source": "https://github.com/sbbgr410/murf-api-pricing",
+     "magnitude": 100.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/sbbgr410/murf-api-pricing"
+    },
+    "card": {
+     "value": "需绑卡",
+     "evidence": "l $10 of credit, no card required 200+ voices in 35+ languages and accents, 24x7 chat support",
+     "source": "https://github.com/sbbgr410/murf-api-pricing"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/sbbgr410/murf-api-pricing"
+    },
+    "claim_entry": {
+     "value": "Get started",
+     "evidence": "currency and clones Get started Free Trial $10 of credit, no card required 200+ voices in 3",
+     "source": "https://github.com/sbbgr410/murf-api-pricing"
+    }
+   },
+   "detail_delta": -4,
+   "verified_at": "2026-12-22T10:20:10+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 648,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek免费额度",
+   "category": "免费模型/API",
+   "benefit": "默认免费，用完可付费",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp",
+   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T10:19:37+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "2027年",
+     "evidence": "0 / 农业银行：12月22日起预约兑换2027年贺岁普通纪念币、贺岁纪念钞 7X24小时 徐小明 凯恩斯 占豪 花荣 金鼎 wu2198 丁大卫 易宪容 叶荣添 沙黾农",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp",
+     "magnitude": 2027.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29de25709842d6957b7f35caab8f8c&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-12-21%2fdoc-inkexfqi7542623.shtml&c=11784732288337823840&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:20:13+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 651,
+   "featured": false
+  },
+  {
    "name": "DeepSeek免费API额度",
    "category": "免费模型/API",
    "benefit": "DeepSeek将首次向普通用户收费，采用按量计费非包月，收费标准参考DeepSeek API价格",
@@ -193,6 +317,68 @@
    "featured": false
   },
   {
+   "name": "AI 銀行對帳單轉換器 网站",
+   "category": "免费模型/API",
+   "benefit": "使用 AI 資料擷取和 OCR，將銀行對帳單 PDF 或圖片轉換為 Excel 或 CSV。",
+   "deadline": "目前刚上线，给新用户提供一部分免费额度，欢迎在评论区提意见，会赠送更多额度",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://bankstatementconverterai.org/tw/",
+   "source": "NodeLoc线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T08:13:09+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 51,
+   "detail_fields": {
+    "quota": {
+     "value": "1210 Token",
+     "evidence": "DeepSeek-V4.1-Flash-1210 Token 免费领取及反代方法 n/baipiao · Nightelf · 4 天前 76 赞同 26 条评论 【小白福音】VP",
+     "source": "https://www.nodeloc.com/t/122923",
+     "magnitude": 1210.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/122923"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/122923"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/122923"
+    },
+    "claim_entry": {
+     "value": "https://www.nodeloc.com/t/122685",
+     "evidence": "链接锚文本:10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取",
+     "source": "https://www.nodeloc.com/t/122923"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-22T10:20:11+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 649,
+   "featured": false
+  },
+  {
    "name": "免费API额度",
    "category": "免费模型/API",
    "benefit": "免费API额度",
@@ -225,6 +411,68 @@
    "method": "有条件",
    "pipeline": "ai",
    "id": 637,
+   "featured": false
+  },
+  {
+   "name": "免费用上 ChatGPT Codex 第1期：不绑卡不买会员，免费模型跑出编程 Agent 实操",
+   "category": "免费模型/API",
+   "benefit": "免费模型跑出编程 Agent 实操",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.bilibili.com/zh-Hans/video/BV17hC2zDEcY/",
+   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T07:55:48+08:00",
+   "status": "新发现",
+   "note": "官方确认，额度高，截止时间近",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "8%",
+     "evidence": "[~E[r\u0000\u0017sJ1K\u00168S Rq,/\u00158%7ɭywģuW+]`$\u0014 3 E\u0004 {;VcZpd\u0012 \b8b\u001b7u8\u00166; UN \u000e\u0017uH^=BR)k Gd{VmQ",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV17hC2zDEcY/",
+     "magnitude": 8.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV17hC2zDEcY/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV17hC2zDEcY/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV17hC2zDEcY/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV17hC2zDEcY/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T10:20:12+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 650,
    "featured": false
   },
   {
