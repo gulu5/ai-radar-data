@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "联通云 免费领4核8G 80G硬盘 win10云电脑，再加6百万Tokens，支持 deepseek v4.1flash 1017，时长一个月",
+   "category": "AI云电脑",
+   "benefit": "4核8G 80G硬盘 win10云电脑，6百万Tokens",
+   "deadline": "时长一个月",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bilibili.com/video/av117822579606012",
+   "source": "B站线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T11:00:37+08:00",
+   "status": "新发现",
+   "note": "官方页确认活动真实存在、额度/规格大体属实",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "84%",
+     "evidence": "d\u001bRtv,~i@\u0010\u0017 ]iV,\u0010\\84%x4vq HW.D2|(ӴzĶn2r\";E˲!'\u001a\u0017.+VܡG\"ճ\u0001bD\\0^[8\\\u0003OS EU/\"*M: _?owب",
+     "source": "https://www.bilibili.com/video/av117822579606012/",
+     "magnitude": 84.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/av117822579606012/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/av117822579606012/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/av117822579606012/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/av117822579606012/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T11:01:06+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "云服务",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 668,
+   "featured": false
+  },
+  {
    "name": "阿里云无影云电脑是什么？4核8G、6核12G、8核16G收费价格及使用场景",
    "category": "AI云电脑",
    "benefit": "4核8G、6核12G、8核16G",
