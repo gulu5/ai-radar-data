@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "DeepSeek计划在网页端与App端上线付费功能，保留一定免费额度，按量计费",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认",
+   "auto_renewal": "未确认",
+   "eligibility": "未确认+未提及",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a221673b14d30b5de74e824dabe2b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A09VB300&c=16676921525356152643&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
+   "discovered_at": "2026-12-22T15:09:35+08:00",
+   "status": "新发现",
+   "note": "按量计费，有一定免费额度",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "2026年",
+     "evidence": "Seek在官方开放平台宣布，将于北京时间2026年9月10日12:00起，调整 deepseek-v4-flash 系列模型的定价：空 闲时段 输入 缓存命中 单价0.0",
+     "source": "https://news.qq.com/rain/a/20261222A09VB300",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-22T15:10:20+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 695,
+   "featured": false
+  },
+  {
    "name": "Seedance 3.0 API",
    "category": "免费模型/API",
    "benefit": "200免费额度",
