@@ -1,6 +1,67 @@
 {
  "deals": [
   {
+   "name": "美团小美AI钱包：500元封顶、免密默认关，开通前先设这3道闸",
+   "category": "免费模型/API",
+   "benefit": "500元封顶、免密默认关",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://post.smzdm.com/p/aqrkom32/",
+   "source": "自动发现:smzdm.com线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T20:55:26+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/aqrkom32/"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/aqrkom32/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/aqrkom32/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/aqrkom32/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/aqrkom32/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T20:56:54+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 724,
+   "featured": false
+  },
+  {
    "name": "Epiture | Korea KVM $20/Yr (First 10 $12) | Downstream BGP VPS $4.40/Mo | $300 Giveaway | AS401450",
    "category": "免费VPS",
    "benefit": "KVM VPS $20/Yr (First 10 $12), BGP VPS $4.40/Mo, $300 Giveaway",
