@@ -1,6 +1,191 @@
 {
  "deals": [
   {
+   "name": "GenixNode | KVM NVMe VPS in 14 Locations | 4GB RAM from $2.99/mo | +1 Week Free for LET",
+   "category": "免费VPS",
+   "benefit": "4GB RAM from $2.99/mo, +1 Week Free",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://lowendtalk.com/discussion/223647/genixnode-kvm-nvme-vps-in-14-locations-4gb-ram-from-2-99-mo-1-week-free-for-let",
+   "source": "LowEndTalk线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T07:12:17+08:00",
+   "status": "新发现",
+   "note": "需绑卡，无实名和自动续费信息",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "330TB",
+     "evidence": "ned? Blast the port 330TB/month allowed on unmetered services? Bandwidth counted both",
+     "source": "https://lowendtalk.com/discussion/223647/genixnode-kvm-nvme-vps-in-14-locations-4gb-ram-from-2-99-mo-1-week-free-for-let",
+     "magnitude": 330.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://lowendtalk.com/discussion/223647/genixnode-kvm-nvme-vps-in-14-locations-4gb-ram-from-2-99-mo-1-week-free-for-let"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://lowendtalk.com/discussion/223647/genixnode-kvm-nvme-vps-in-14-locations-4gb-ram-from-2-99-mo-1-week-free-for-let"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://lowendtalk.com/discussion/223647/genixnode-kvm-nvme-vps-in-14-locations-4gb-ram-from-2-99-mo-1-week-free-for-let"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://lowendtalk.com/discussion/223647/genixnode-kvm-nvme-vps-in-14-locations-4gb-ram-from-2-99-mo-1-week-free-for-let"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T07:16:37+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "VPS主机",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 726,
+   "featured": false
+  },
+  {
+   "name": "g2770132077-star/freequota-tracker",
+   "category": "免费模型/API",
+   "benefit": "A free-quota tracker that helps developers track free API credits and expiry dates with countdowns and alerts.",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未确认+说明",
+   "official_url": "https://github.com/g2770132077-star/freequota-tracker",
+   "source": "GitHub线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T07:12:17+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/g2770132077-star/freequota-tracker"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/g2770132077-star/freequota-tracker"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/g2770132077-star/freequota-tracker"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/g2770132077-star/freequota-tracker"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://github.com/g2770132077-star/freequota-tracker"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T07:16:38+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 727,
+   "featured": false
+  },
+  {
+   "name": "【免费薅token】3款AI编程工具每天签到，一个月白拿4500积分，另有1亿免费GLM5.4模型可免费领取",
+   "category": "免费模型/API",
+   "benefit": "每天签到可拿4500积分，免费领取1亿GLM5.4模型",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.bilibili.com/video/BV1YpUxzPENp/",
+   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T07:12:17+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "238%",
+     "evidence": "\u0019@j8W喰QoG^\u0007N\u000e]pDyH $238%pDʖ \u0003ࢭ \u0012\u0012X3V }%ȡkrg*VP \u0004%0=,'e\u0002| 儸=T \u0010\u0007to}\u0007 \u0012~5A-\u0003\u000390 \u0001\u00034|gc",
+     "source": "https://www.bilibili.com/video/BV1YpUxzPENp/",
+     "magnitude": 238.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1YpUxzPENp/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1YpUxzPENp/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1YpUxzPENp/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/video/BV1YpUxzPENp/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T07:16:45+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 728,
+   "featured": false
+  },
+  {
    "name": "wy1040489623-tech/awesome-free-ai-api",
    "category": "免费模型/API",
    "benefit": "每日官方核验的免费 AI 额度与开发工具榜",
@@ -597,41 +782,6 @@
    "featured": false
   },
   {
-   "name": "阿里云服务器活动价格全景：新老用户特惠机型、配置与采购成本分析",
-   "category": "免费模型/API",
-   "benefit": "19元解锁13款云服务器实例免费试用，38元/年起购轻量服务器，99/199元入门款续费同价；新用户专享u2a实例2.5折首年（2核4G仅504.6元）；经济型e与AMD九代c9a/g9a/r9a新老同享，支持叠加7.5折券及专项补贴。",
-   "deadline": "2026-12-23",
-   "deadline_at": "2026-12-23T23:59:59+08:00",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "否",
-   "auto_renewal": "是",
-   "eligibility": "未确认+说明",
-   "official_url": "https://developer.aliyun.com/article/1804084",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-23",
-   "discovered_at": "2026-12-23T11:33:55+08:00",
-   "status": "新发现",
-   "note": "活动真实，价格优惠，适合长期使用",
-   "verify_discrepancy": "",
-   "claim_difficulty": "易",
-   "source_type": "官方",
-   "value_score": 80,
-   "detail_fields": {},
-   "detail_delta": 0,
-   "verified_at": "2026-12-23T11:34:20+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "试用",
-   "pipeline": "ai",
-   "id": 705,
-   "featured": false
-  },
-  {
    "name": "阿里云 Token Plan 个人版与团队版怎么区分：四档套餐、三档坐席、额度规则与两张价目对照",
    "category": "免费模型/API",
    "benefit": "四档套餐、三档坐席、额度规则、价目对照",
@@ -944,68 +1094,6 @@
    "method": "有条件",
    "pipeline": "ai",
    "id": 722,
-   "featured": false
-  },
-  {
-   "name": "阿里云服务器特惠采购指南：38元起多配置可选，4核8G年付898.20元",
-   "category": "免费模型/API",
-   "benefit": "2核2G配置年费低至38元，2核4G配置199元/年，4核8G配置898.20元/年",
-   "deadline": "2026-12-23",
-   "deadline_at": "2026-12-23T23:59:59+08:00",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "需实名",
-   "auto_renewal": "是",
-   "eligibility": "未确认+说明",
-   "official_url": "https://developer.aliyun.com/article/1804024",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-23",
-   "discovered_at": "2026-12-23T11:00:02+08:00",
-   "status": "新发现",
-   "note": "优惠活动，需注意续费规则",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "官方",
-   "value_score": 81,
-   "detail_fields": {
-    "quota": {
-     "value": "12500元",
-     "evidence": "受7.5折，实现折上折，优惠力度最高可达12500元。以两个典型配置为例： 经济型e实例4核8G：活动价1595.11元/1年，用券减免398.78元，券后价1196.33",
-     "source": "https://developer.aliyun.com/article/1804024",
-     "magnitude": 12500.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1804024"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1804024"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1804024"
-    },
-    "claim_entry": {
-     "value": "活动入口",
-     "evidence": "预算编制与选型评估参考。 👉 阿里云热门活动入口及主要权益解析： 活动项目 核心权益 活动入口 云服务器ECS相关活动 云服务器最新活动大全，覆盖各实例规格优惠，38/",
-     "source": "https://developer.aliyun.com/article/1804024"
-    }
-   },
-   "detail_delta": 1,
-   "verified_at": "2026-12-23T11:00:27+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 697,
    "featured": false
   },
   {
