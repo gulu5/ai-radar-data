@@ -1101,6 +1101,68 @@
    "featured": false
   },
   {
+   "name": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1",
+   "category": "免费模型/API",
+   "benefit": "额度翻倍，老用户重置卡 +1",
+   "deadline": "2027-01-04 08:00",
+   "deadline_at": "2027-01-04T08:00:00Z",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.ithome.com/1/045/706.htm",
+   "source": "IT之家线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-22T15:43:31+08:00",
+   "status": "新发现",
+   "note": "额度翻倍活动，需绑卡",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "2027 年",
+     "evidence": "年 12 月 22 日 03:00 到 2027 年 1 月 4 日 08:00， Claude Pro、Max、Ultra、Team 及按席位计费的 Enterprise",
+     "source": "https://www.ithome.com/1/045/706.htm",
+     "magnitude": 2027.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ithome.com/1/045/706.htm"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ithome.com/1/045/706.htm"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ithome.com/1/045/706.htm"
+    },
+    "claim_entry": {
+     "value": "免费领取",
+     "evidence": "x、Ultra 或 Team 订阅用户可免费领取一套贴纸，相关服务由第三方公司 Brilliant 提供，截至 2027 年 1 月 3 日，数量有限，送完即止。 投诉",
+     "source": "https://www.ithome.com/1/045/706.htm"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-23T18:13:49+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 719,
+   "featured": false
+  },
+  {
    "name": "Seedance 3.0 API",
    "category": "免费模型/API",
    "benefit": "200免费额度",
