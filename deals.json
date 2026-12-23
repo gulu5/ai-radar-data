@@ -3403,6 +3403,73 @@
    "featured": false
   },
   {
+   "name": "OpenAI限时向Plus用户开放Skydive 每周可免费1小时",
+   "category": "免费模型/API",
+   "benefit": "每周可免费1小时Skydive使用时长",
+   "deadline": "北京时间2027年1月3日凌晨2点",
+   "deadline_at": "2027-01-03T02:00:00+08:00",
+   "card_required": "需绑卡（（需为Plus用户））",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "Plus用户，暂不覆盖欧洲经济区、英国及瑞士",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29dff186a349acb342737efd723f66&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A08QJ700&c=13432491907526408209&mkt=ja-jp",
+   "source": "Bing新闻 AI credits线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-22T10:27:59+08:00",
+   "status": "新发现",
+   "note": "额度高，时间紧迫",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 90,
+   "detail_fields": {
+    "quota": {
+     "value": "2027年",
+     "evidence": "七天重置一次。 此次活动将持续至北京时间2027年1月3日凌晨2点。活动结束后，Plus用户如需继续使用Skydive，则需要升级至支持该功能的Pro订阅方案。 Skyd",
+     "source": "https://news.qq.com/rain/a/20261219A08QJ700",
+     "magnitude": 2027.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A08QJ700"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A08QJ700"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A08QJ700"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A08QJ700"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T07:29:40+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 731,
+   "featured": false,
+   "claim_link": {
+    "verdict": "blocked_card",
+    "reason": "card_required=需绑卡（（需为Plus用户））",
+    "ts": 1798068590
+   }
+  },
+  {
    "name": "Murf AI API Pricing",
    "category": "免费模型/API",
    "benefit": "Falcon at $0.01 per 1,000 Characters, $10 Free Credit, Pay as you go",
@@ -3462,6 +3529,68 @@
    "method": "直接白嫖",
    "pipeline": "ai",
    "id": 648,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek首次收费不包月",
+   "category": "免费模型/API",
+   "benefit": "普通聊天按量计费，空闲时段1元/百万token，高峰时段翻倍",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://post.smzdm.com/p/a3mrv48n/",
+   "source": "什么值得买社区线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-22T10:10:54+08:00",
+   "status": "新发现",
+   "note": "按量计费模式，需关注实际使用成本",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 52,
+   "detail_fields": {
+    "quota": {
+     "value": "10 万 token",
+     "evidence": "知乎 会把账单顶上去的是长文档 一份 10 万 token 的材料喂进去，光输入在空闲时段就是 0.1 元。每天来 30 份，一个月光\"读材料\"就 90 元，还没算它写回来的。",
+     "source": "https://post.smzdm.com/p/a3mrv48n/",
+     "magnitude": 100000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/a3mrv48n/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/a3mrv48n/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/a3mrv48n/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://post.smzdm.com/p/a3mrv48n/"
+    }
+   },
+   "detail_delta": 2,
+   "verified_at": "2026-12-24T07:29:36+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 730,
    "featured": false
   },
   {
