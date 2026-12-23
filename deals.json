@@ -1044,6 +1044,68 @@
    "featured": false
   },
   {
+   "name": "AI Agents for Small Business: Zeluka Support at Rs 1,749",
+   "category": "AI云电脑",
+   "benefit": "Rs 1,749.30 a month before GST, includes Support and Finance modules",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://dev.to/shamuddin/ai-agents-for-small-business-zeluka-support-at-rs-1749-3b1j",
+   "source": "Dev.to线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-22T12:47:59+08:00",
+   "status": "新发现",
+   "note": "需绑定卡并可能需要实名认证",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "30%",
+     "evidence": "ying businesses get 30% off for life, which brings the plan to Rs 1,749.30 a month",
+     "source": "https://dev.to/shamuddin/ai-agents-for-small-business-zeluka-support-at-rs-1749-3b1j",
+     "magnitude": 30.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/shamuddin/ai-agents-for-small-business-zeluka-support-at-rs-1749-3b1j"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/shamuddin/ai-agents-for-small-business-zeluka-support-at-rs-1749-3b1j"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/shamuddin/ai-agents-for-small-business-zeluka-support-at-rs-1749-3b1j"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/shamuddin/ai-agents-for-small-business-zeluka-support-at-rs-1749-3b1j"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T12:46:28+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "行业资讯",
+   "domain": "云服务",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 713,
+   "featured": false
+  },
+  {
    "name": "阿里Token自由岛免费AI会员",
    "category": "会员试用",
    "benefit": "免费申领一年AI会员",
