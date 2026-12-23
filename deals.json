@@ -571,6 +571,68 @@
    "featured": false
   },
   {
+   "name": "乐子Mail 上线：NodeLoc 账号一键登录，免费邮箱",
+   "category": "免费模型/API",
+   "benefit": "免费邮箱，NodeLoc 账号一键登录",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未提及",
+   "official_url": "https://www.nodeloc.com/t/123654",
+   "source": "NodeLoc线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:00:02+08:00",
+   "status": "新发现",
+   "note": "免费邮箱服务，适合日常使用",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "1210 Token",
+     "evidence": "DeepSeek-V4.1-Flash-1210 Token 免费领取及反代方法 n/baipiao · Nightelf · 5 天前 79 赞同 27 条评论 【小白福音】VP",
+     "source": "https://www.nodeloc.com/t/123654",
+     "magnitude": 1210.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123654"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123654"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123654"
+    },
+    "claim_entry": {
+     "value": "https://www.nodeloc.com/t/122685",
+     "evidence": "链接锚文本:10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取",
+     "source": "https://www.nodeloc.com/t/123654"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-23T12:41:15+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 712,
+   "featured": false
+  },
+  {
    "name": "GPT-5.6免费使用",
    "category": "免费模型/API",
    "benefit": "免费使用GPT-5.6模型",
@@ -664,68 +726,6 @@
    "method": "有条件",
    "pipeline": "ai",
    "id": 696,
-   "featured": false
-  },
-  {
-   "name": "乐子Mail 上线：NodeLoc 账号一键登录，免费邮箱",
-   "category": "免费模型/API",
-   "benefit": "免费邮箱，NodeLoc 账号一键登录",
-   "deadline": "未提及",
-   "deadline_at": null,
-   "card_required": "不绑卡",
-   "realname_required": "否",
-   "auto_renewal": "否",
-   "eligibility": "未提及",
-   "official_url": "https://www.nodeloc.com/t/123654",
-   "source": "NodeLoc线索+官方页核实 2026-12-23",
-   "discovered_at": "2026-12-23T11:00:02+08:00",
-   "status": "新发现",
-   "note": "免费邮箱服务，适合日常使用",
-   "verify_discrepancy": "",
-   "claim_difficulty": "易",
-   "source_type": "官方",
-   "value_score": 81,
-   "detail_fields": {
-    "quota": {
-     "value": "1210 Token",
-     "evidence": "DeepSeek-V4.1-Flash-1210 Token 免费领取及反代方法 n/baipiao · Nightelf · 5 天前 79 赞同 27 条评论 【小白福音】VP",
-     "source": "https://www.nodeloc.com/t/123654",
-     "magnitude": 1210.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.nodeloc.com/t/123654"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.nodeloc.com/t/123654"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.nodeloc.com/t/123654"
-    },
-    "claim_entry": {
-     "value": "https://www.nodeloc.com/t/122685",
-     "evidence": "链接锚文本:10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取",
-     "source": "https://www.nodeloc.com/t/123654"
-    }
-   },
-   "detail_delta": 1,
-   "verified_at": "2026-12-23T12:41:15+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "直接白嫖",
-   "pipeline": "ai",
-   "id": 712,
    "featured": false
   },
   {
