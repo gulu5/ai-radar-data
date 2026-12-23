@@ -62,6 +62,68 @@
    "featured": false
   },
   {
+   "name": "ChatGPT dots 云电脑免费领养",
+   "category": "AI云电脑",
+   "benefit": "自带云电脑，Plus 免费领养",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认",
+   "auto_renewal": "未确认",
+   "eligibility": "未确认",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b3926112a4f7d89e9d8e931838513&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2026-12-03%2fdoc-inkauxhr2339810.shtml&c=11969939784101802816&mkt=en-ww",
+   "source": "Bing新闻 免费云电脑线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:00:02+08:00",
+   "status": "新发现",
+   "note": "活动真实性待核实，额度及规格未确认",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 52,
+   "detail_fields": {
+    "quota": {
+     "value": "68万元",
+     "evidence": "预期 网红财商导师“梭哈哥”被刑拘 曾售68万元课程 人民日报评速成车：可以警示问题 但不能用来扣帽子 董明珠痛骂的造车害虫 到底是谁？ 最接近微单的运动相机，影石 A",
+     "source": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkauxhr2339810.shtml",
+     "magnitude": 680000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkauxhr2339810.shtml"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkauxhr2339810.shtml"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkauxhr2339810.shtml"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkauxhr2339810.shtml"
+    }
+   },
+   "detail_delta": 2,
+   "verified_at": "2026-12-23T13:18:06+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "云服务",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 715,
+   "featured": false
+  },
+  {
    "name": "DeepSeek按量计费服务",
    "category": "免费模型/API",
    "benefit": "网页端与手机端按量计费，默认免费，免费额度是标价的开始",
