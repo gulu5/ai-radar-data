@@ -1601,6 +1601,67 @@
    "featured": false
   },
   {
+   "name": "2026 年阿里云 GPU 云服务器选购报价表，双 12 优惠盘点",
+   "category": "免费模型/API",
+   "benefit": "提供阿里云 GPU 云服务器选购报价表及双 12 优惠信息",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1803552",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-22T13:20:31+08:00",
+   "status": "新发现",
+   "note": "内容为阿里云官方发布，但未提供具体优惠详情和截止日期",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803552"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803552"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803552"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803552"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1803552"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T18:21:10+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 721,
+   "featured": false
+  },
+  {
    "name": "DeepSeek付费活动",
    "category": "免费模型/API",
    "benefit": "未提供额度/规格详情",
