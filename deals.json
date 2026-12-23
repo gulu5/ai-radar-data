@@ -757,6 +757,68 @@
    "featured": false
   },
   {
+   "name": "EU.org 长期免费域名：个人与非营利组织可 0 元申请 .eu.org 二级域名",
+   "category": "免费模型/API",
+   "benefit": "个人与非营利组织可 0 元申请 .eu.org 二级域名",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.nodeloc.com/t/123717",
+   "source": "NodeLoc线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:08:05+08:00",
+   "status": "新发现",
+   "note": "未提供；核实差异：未提供",
+   "verify_discrepancy": "未提供",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 51,
+   "detail_fields": {
+    "quota": {
+     "value": "6202年",
+     "evidence": "金 3 YEARS · 3 小时前 这都6202年居然还有人分享eu.org？ 0 分享 分享 复制文本 zheermao u/shine1991 黄金 3 YEARS",
+     "source": "https://www.nodeloc.com/t/123717",
+     "magnitude": 6202.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123717"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123717"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.nodeloc.com/t/123717"
+    },
+    "claim_entry": {
+     "value": "https://www.nodeloc.com/t/122685",
+     "evidence": "链接锚文本:10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取",
+     "source": "https://www.nodeloc.com/t/123717"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-23T18:47:54+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 722,
+   "featured": false
+  },
+  {
    "name": "阿里云服务器特惠采购指南：38元起多配置可选，4核8G年付898.20元",
    "category": "免费模型/API",
    "benefit": "2核2G配置年费低至38元，2核4G配置199元/年，4核8G配置898.20元/年",
