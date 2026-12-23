@@ -3594,68 +3594,6 @@
    "featured": false
   },
   {
-   "name": "DeepSeek免费API额度",
-   "category": "免费模型/API",
-   "benefit": "DeepSeek首次向个人用户收费，告别免费时代，提供按量计费和订阅制两种方案",
-   "deadline": "未提供",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+需实名",
-   "auto_renewal": "未确认+是",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d3fde7704723bd75228c23cc0f27&url=https%3a%2f%2fbusinesstimescn.com%2farticles%2f635318.html&c=9095251757785997441&mkt=ja-jp",
-   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-24",
-   "discovered_at": "2026-12-22T09:36:21+08:00",
-   "status": "新发现",
-   "note": "按量计费模式可能存在成本不确定性；核实差异：无差异",
-   "verify_discrepancy": "无差异",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 50,
-   "detail_fields": {
-    "quota": {
-     "value": "2027年",
-     "evidence": "印尼财政部与央行延长双边债务置换机制至2027年 15小时前 TOP2 马来西亚约四分之一出口来自转口贸易 15小时前 TOP3 美国收紧先进AI芯片出口管制 马来西亚",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d3fde7704723bd75228c23cc0f27&url=https%3a%2f%2fbusinesstimescn.com%2farticles%2f635318.html&c=9095251757785997441&mkt=ja-jp",
-     "magnitude": 2027.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d3fde7704723bd75228c23cc0f27&url=https%3a%2f%2fbusinesstimescn.com%2farticles%2f635318.html&c=9095251757785997441&mkt=ja-jp"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d3fde7704723bd75228c23cc0f27&url=https%3a%2f%2fbusinesstimescn.com%2farticles%2f635318.html&c=9095251757785997441&mkt=ja-jp"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d3fde7704723bd75228c23cc0f27&url=https%3a%2f%2fbusinesstimescn.com%2farticles%2f635318.html&c=9095251757785997441&mkt=ja-jp"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d3fde7704723bd75228c23cc0f27&url=https%3a%2f%2fbusinesstimescn.com%2farticles%2f635318.html&c=9095251757785997441&mkt=ja-jp"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-24T07:33:10+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 732,
-   "featured": false
-  },
-  {
    "name": "获取完全免费的 Muse AI 账号！",
    "category": "会员试用",
    "benefit": "完全免费",
