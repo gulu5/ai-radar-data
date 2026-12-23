@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "阿里云百炼决策模型预览版",
+   "category": "免费模型/API",
+   "benefit": "支持 Token Plan，限时免费",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b5146b744431f999603d687829c2e&url=https%3a%2f%2fwww.53ai.com%2fnews%2fLargeLanguageModel%2f2026092534620.html&c=15332261408139995862&mkt=ja-jp",
+   "source": "Bing新闻 阿里云免费线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T12:43:00+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 48,
+   "detail_fields": {
+    "quota": {
+     "value": "200刀",
+     "evidence": "锁内置浏览器 2026-12-16 月费200刀的ChatGPT，暗网只卖6刀：封了还包换 2026-09-28 Muse 到底有多厉害？ 一篇讲透它的实用玩法 202",
+     "source": "https://www.53ai.com/news/LargeLanguageModel/2026092534620.html",
+     "magnitude": 200.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.53ai.com/news/LargeLanguageModel/2026092534620.html"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.53ai.com/news/LargeLanguageModel/2026092534620.html"
+    },
+    "realname": {
+     "value": "需实名",
+     "evidence": "号被盗、密码泄露等损失，由您自行承担。 实名认证：根据相关法律法规要求，我们可能要求您在特定功能下完成实名认证。如您拒绝提供，可能无法使用部分或全部服务。 未成年人保护",
+     "source": "https://www.53ai.com/news/LargeLanguageModel/2026092534620.html"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.53ai.com/news/LargeLanguageModel/2026092534620.html"
+    }
+   },
+   "detail_delta": -2,
+   "verified_at": "2026-12-23T12:43:39+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 713,
+   "featured": false
+  },
+  {
    "name": "月之暗面启动Kimi科研计划 最高获2万美元API额度",
    "category": "免费模型/API",
    "benefit": "最高获2万美元API额度",
