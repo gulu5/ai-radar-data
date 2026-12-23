@@ -3627,68 +3627,6 @@
    "featured": false
   },
   {
-   "name": "DeepSeek免费API额度",
-   "category": "免费模型/API",
-   "benefit": "默认免费，用户用完免费额度后可自行开启付费功能",
-   "deadline": "未提及",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29bbb4248f43b1af822bee47c59a56&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f1960785875%2fm74df37d303301zqmx&c=4033552073762247371&mkt=ja-jp",
-   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-23",
-   "discovered_at": "2026-12-22T07:52:38+08:00",
-   "status": "新发现",
-   "note": "",
-   "verify_discrepancy": "",
-   "claim_difficulty": "易",
-   "source_type": "媒体",
-   "value_score": 58,
-   "detail_fields": {
-    "quota": {
-     "value": "74亿美元",
-     "evidence": "大家还拍手叫好 09 反转！日本拿下印尼74亿美元铁路合同，发现亏大了 10 56岁创业，年利是华为1.5倍，他是让对手发抖的人！ 新浪财经头条意见反馈留言板 40011",
-     "source": "https://cj.sina.com.cn/articles/view/1960785875/m74df37d303301zqmx",
-     "magnitude": 7400000000.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://cj.sina.com.cn/articles/view/1960785875/m74df37d303301zqmx"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://cj.sina.com.cn/articles/view/1960785875/m74df37d303301zqmx"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://cj.sina.com.cn/articles/view/1960785875/m74df37d303301zqmx"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://cj.sina.com.cn/articles/view/1960785875/m74df37d303301zqmx"
-    }
-   },
-   "detail_delta": 8,
-   "verified_at": "2026-12-23T20:44:36+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 724,
-   "featured": false
-  },
-  {
    "name": "INTELLECT-4 Free API: 284B MIT Model at $0.10",
    "category": "免费模型/API",
    "benefit": "284B MIT Model, $0.10 per 1M tokens, free within OpenRouter limits",
