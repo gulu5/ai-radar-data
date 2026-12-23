@@ -906,6 +906,68 @@
    "featured": false
   },
   {
+   "name": "OpenAI实时桌面操控Skydive免费体验",
+   "category": "免费模型/API",
+   "benefit": "每周最高免费使用1小时",
+   "deadline": "北京时间2027年1月3日凌晨2点",
+   "deadline_at": "2027-01-03T02:00:00Z",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b3c81ce564b4b86da42dc31921597&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261219A07GSI00&c=16332957501678975118&mkt=en-ww",
+   "source": "Bing新闻 AI credits线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-23T11:14:24+08:00",
+   "status": "新发现",
+   "note": "官方报道确认活动真实存在，但未提供返利规则",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "2027 年",
+     "evidence": "免费使用 1 小时。活动持续至北京时间 2027 年 1 月 3 日凌晨 2 点。 Skydive 于 12 月 14 日首发时仅支持 macOS ，常驻权限只给 Pro",
+     "source": "https://news.qq.com/rain/a/20261219A07GSI00",
+     "magnitude": 2027.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A07GSI00"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A07GSI00"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A07GSI00"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261219A07GSI00"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T07:40:24+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "试用",
+   "pipeline": "ai",
+   "id": 732,
+   "featured": false
+  },
+  {
    "name": "DeepSeek免费API额度",
    "category": "免费模型/API",
    "benefit": "保留免费额度，按量计费模式",
