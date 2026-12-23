@@ -633,6 +633,68 @@
    }
   },
   {
+   "name": "DeepSeek按量计费新模式",
+   "category": "免费模型/API",
+   "benefit": "DeepSeek计划引入付费功能，采用按量计费模式，保留免费额度，用户可自主开启付费功能",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名说明",
+   "auto_renewal": "未确认+是说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b3b60870e4ed7ad736f6e432dce7f&url=https%3a%2f%2fnews.china.com%2fsocialgd%2f10000169%2f20261222%2f50074442.html&c=8318411448075446448&mkt=en-ww",
+   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:09:42+08:00",
+   "status": "新发现",
+   "note": "活动真实存在，但具体细节未明确",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 58,
+   "detail_fields": {
+    "quota": {
+     "value": "74亿美元",
+     "evidence": ":29:39 美国比特币ETF年内净流出74亿美元 创最差月度纪录 美国比特币ETF年内净流出74亿美元 2026-12-22 15:58:41 “霍尔果斯数万车辆滞留”",
+     "source": "https://news.china.com/socialgd/10000169/20261222/50074442.html",
+     "magnitude": 7400000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.china.com/socialgd/10000169/20261222/50074442.html"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.china.com/socialgd/10000169/20261222/50074442.html"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.china.com/socialgd/10000169/20261222/50074442.html"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.china.com/socialgd/10000169/20261222/50074442.html"
+    }
+   },
+   "detail_delta": 8,
+   "verified_at": "2026-12-23T18:07:57+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 718,
+   "featured": false
+  },
+  {
    "name": "阿里云服务器特惠采购指南：38元起多配置可选，4核8G年付898.20元",
    "category": "免费模型/API",
    "benefit": "2核2G配置年费低至38元，2核4G配置199元/年，4核8G配置898.20元/年",
