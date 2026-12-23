@@ -1,54 +1,53 @@
 {
  "deals": [
   {
-   "name": "DeepSeek免费API额度",
+   "name": "月之暗面启动Kimi科研计划 最高获2万美元API额度",
    "category": "免费模型/API",
-   "benefit": "DeepSeek计划在网页端与App端上线付费功能，保留一定免费额度，按量计费",
-   "deadline": "未提及",
+   "benefit": "最高获2万美元API额度",
+   "deadline": "未提供",
    "deadline_at": null,
    "card_required": "绑卡未确认",
-   "realname_required": "未确认",
-   "auto_renewal": "未确认",
-   "eligibility": "未确认+未提及",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a221673b14d30b5de74e824dabe2b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A09VB300&c=16676921525356152643&mkt=en-ww",
-   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T15:09:35+08:00",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4d1e0fe44e48b7e907684764990e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E6%259C%2588%25E4%25B9%258B%25E6%259A%2597%25E9%259D%25A2%25E5%2590%25AF%25E5%258A%25A8kimi%25E7%25A7%2591%25E7%25A0%2594%25E8%25AE%25A1%25E5%2588%2592-%25E6%259C%2580%25E9%25AB%2598%25E8%258E%25B72%25E4%25B8%2587%25E7%25BE%258E%25E5%2585%2583api%25E9%25A2%259D%25E5%25BA%25A6%2far-AA2ixMSc&c=9412693109440031226&mkt=en-ww",
+   "source": "Bing新闻 月之暗面线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T12:25:17+08:00",
    "status": "新发现",
-   "note": "按量计费，有一定免费额度",
+   "note": "",
    "verify_discrepancy": "",
    "claim_difficulty": "中",
    "source_type": "媒体",
-   "value_score": 80,
+   "value_score": 50,
    "detail_fields": {
     "quota": {
-     "value": "2026年",
-     "evidence": "Seek在官方开放平台宣布，将于北京时间2026年9月10日12:00起，调整 deepseek-v4-flash 系列模型的定价：空 闲时段 输入 缓存命中 单价0.0",
-     "source": "https://news.qq.com/rain/a/20261222A09VB300",
-     "magnitude": 2026.0
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/news/other/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E5%90%AF%E5%8A%A8kimi%E7%A7%91%E7%A0%94%E8%AE%A1%E5%88%92-%E6%9C%80%E9%AB%98%E8%8E%B72%E4%B8%87%E7%BE%8E%E5%85%83api%E9%A2%9D%E5%BA%A6/ar-AA2ixMSc"
     },
     "deadline": {
      "value": "未确认",
      "evidence": "",
-     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+     "source": "https://www.msn.com/zh-cn/news/other/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E5%90%AF%E5%8A%A8kimi%E7%A7%91%E7%A0%94%E8%AE%A1%E5%88%92-%E6%9C%80%E9%AB%98%E8%8E%B72%E4%B8%87%E7%BE%8E%E5%85%83api%E9%A2%9D%E5%BA%A6/ar-AA2ixMSc"
     },
     "card": {
      "value": "未确认",
      "evidence": "",
-     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+     "source": "https://www.msn.com/zh-cn/news/other/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E5%90%AF%E5%8A%A8kimi%E7%A7%91%E7%A0%94%E8%AE%A1%E5%88%92-%E6%9C%80%E9%AB%98%E8%8E%B72%E4%B8%87%E7%BE%8E%E5%85%83api%E9%A2%9D%E5%BA%A6/ar-AA2ixMSc"
     },
     "realname": {
      "value": "未确认",
      "evidence": "",
-     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+     "source": "https://www.msn.com/zh-cn/news/other/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E5%90%AF%E5%8A%A8kimi%E7%A7%91%E7%A0%94%E8%AE%A1%E5%88%92-%E6%9C%80%E9%AB%98%E8%8E%B72%E4%B8%87%E7%BE%8E%E5%85%83api%E9%A2%9D%E5%BA%A6/ar-AA2ixMSc"
     },
     "claim_entry": {
      "value": "未确认",
      "evidence": "",
-     "source": "https://news.qq.com/rain/a/20261222A09VB300"
+     "source": "https://www.msn.com/zh-cn/news/other/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E5%90%AF%E5%8A%A8kimi%E7%A7%91%E7%A0%94%E8%AE%A1%E5%88%92-%E6%9C%80%E9%AB%98%E8%8E%B72%E4%B8%87%E7%BE%8E%E5%85%83api%E9%A2%9D%E5%BA%A6/ar-AA2ixMSc"
     }
    },
    "detail_delta": 0,
-   "verified_at": "2026-12-22T15:10:20+08:00",
+   "verified_at": "2026-12-23T12:26:14+08:00",
    "repost_count": 0,
    "repost_sources": [],
    "has_referral": false,
@@ -59,7 +58,736 @@
    "domain": "AI额度",
    "method": "有条件",
    "pipeline": "ai",
-   "id": 695,
+   "id": 710,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek按量计费服务",
+   "category": "免费模型/API",
+   "benefit": "网页端与手机端按量计费，默认免费，免费额度是标价的开始",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b45787a9e45b4b280b8c7107552cc&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A0BY6100&c=2971019918988399579&mkt=ja-jp",
+   "source": "Bing新闻 豆包线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:52:37+08:00",
+   "status": "新发现",
+   "note": "按量计费模式，需注意计费规则和成本",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "1399元",
+     "evidence": "500元；Kimi有五档，包月从49元到1399元。包月是“先交钱、随便用”，按量是“用多少、算多少”——一个月只问几回的人，可能只花几毛钱；天天写长文档、跑代码的人，账",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b45787a9e45b4b280b8c7107552cc&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A0BY6100&c=2971019918988399579&mkt=ja-jp",
+     "magnitude": 1399.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b45787a9e45b4b280b8c7107552cc&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A0BY6100&c=2971019918988399579&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b45787a9e45b4b280b8c7107552cc&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A0BY6100&c=2971019918988399579&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b45787a9e45b4b280b8c7107552cc&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A0BY6100&c=2971019918988399579&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b45787a9e45b4b280b8c7107552cc&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A0BY6100&c=2971019918988399579&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:52:57+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 707,
+   "featured": false
+  },
+  {
+   "name": "阿里云Coding Plan优惠活动",
+   "category": "免费模型/API",
+   "benefit": "新用户首购可享2折优惠，Lite版套餐7.9元，Pro版套餐39.9元",
+   "deadline": "每日9：30-11：30、14:30-16:30两个时间段限量供应",
+   "deadline_at": "null",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457e50254a799d1a96a5fc8dccd9&url=https%3a%2f%2fwww.leiphone.com%2fcategory%2findustrynews%2fys8CpW5WySx6uUGG.html&c=4011893299529658668&mkt=ja-jp",
+   "source": "Bing新闻 阿里云免费线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:52:37+08:00",
+   "status": "新发现",
+   "note": "性价比高，但需绑卡且自动续费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "90000次",
+     "evidence": "00次请求的Lite版仅需7.9元，每月90000次请求的Pro版仅需39.9元，极大地降低高频次编码需求场景的成本 。因极致的性价比，阿里云Coding Plan备受Ag",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457e50254a799d1a96a5fc8dccd9&url=https%3a%2f%2fwww.leiphone.com%2fcategory%2findustrynews%2fys8CpW5WySx6uUGG.html&c=4011893299529658668&mkt=ja-jp",
+     "magnitude": 90000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457e50254a799d1a96a5fc8dccd9&url=https%3a%2f%2fwww.leiphone.com%2fcategory%2findustrynews%2fys8CpW5WySx6uUGG.html&c=4011893299529658668&mkt=ja-jp"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457e50254a799d1a96a5fc8dccd9&url=https%3a%2f%2fwww.leiphone.com%2fcategory%2findustrynews%2fys8CpW5WySx6uUGG.html&c=4011893299529658668&mkt=ja-jp"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457e50254a799d1a96a5fc8dccd9&url=https%3a%2f%2fwww.leiphone.com%2fcategory%2findustrynews%2fys8CpW5WySx6uUGG.html&c=4011893299529658668&mkt=ja-jp"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457e50254a799d1a96a5fc8dccd9&url=https%3a%2f%2fwww.leiphone.com%2fcategory%2findustrynews%2fys8CpW5WySx6uUGG.html&c=4011893299529658668&mkt=ja-jp"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:53:04+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 709,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek 免费API额度",
+   "category": "免费模型/API",
+   "benefit": "按量计费，参考 API 价",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名说明",
+   "auto_renewal": "未确认+是说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4580a24a49f098dc1235d3efdc0f&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261222A0ECKR00&c=13677664118689796896&mkt=ja-jp",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:52:37+08:00",
+   "status": "新发现",
+   "note": "按量计费模式，参考现有API定价",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "detail_fields": {},
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:52:57+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 708,
+   "featured": false
+  },
+  {
+   "name": "阿里云新用户年度特惠方案解读：99元与199元云服务器配置、资格与续费规则",
+   "category": "免费模型/API",
+   "benefit": "2核2G云服务器年付99元，2核4G年付199元，限首次认证用户，支持国内及海外多节点，可连续续费4年（最长5年使用期），含5日无理由退订。",
+   "deadline": "2027年3月31日",
+   "deadline_at": "2027-03-31T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "需实名",
+   "auto_renewal": "是",
+   "eligibility": "限首次认证用户，个人认证或企业认证",
+   "official_url": "https://developer.aliyun.com/article/1804093",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:33:55+08:00",
+   "status": "新发现",
+   "note": "优惠活动，需实名认证，绑定银行卡，自动续费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "2029年",
+     "evidence": "实例\"，可于当日完成续费，续费后到期日为2029年3月31日。结论：用户可1年优惠价格续费，产品总使用期限达2年。 案例3：用户于2026年4月1日新购产品，可按以下周期",
+     "source": "https://developer.aliyun.com/article/1804093",
+     "magnitude": 2029.0
+    },
+    "deadline": {
+     "value": "2027-03-31",
+     "evidence": "，产品总使用期限达5年。 案例2：用户于活动截止前最后一日（2027年3月31日）新购\"99元e实例\"/\"199元u1实例\"，可于当日完成续费，续费后到期日为2029年3月31日。结论：用户可1年优惠",
+     "source": "https://developer.aliyun.com/article/1804093"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804093"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804093"
+    },
+    "claim_entry": {
+     "value": "活动入口",
+     "evidence": "前完成合规性与成本评估。 👉 阿里云热门活动入口及主要权益解析： 活动项目 核心权益 活动入口 云服务器ECS相关活动 云服务器最新活动大全，覆盖各实例规格优惠，38/",
+     "source": "https://developer.aliyun.com/article/1804093"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-23T11:34:22+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 706,
+   "featured": false
+  },
+  {
+   "name": "阿里云服务器活动价格全景：新老用户特惠机型、配置与采购成本分析",
+   "category": "免费模型/API",
+   "benefit": "19元解锁13款云服务器实例免费试用，38元/年起购轻量服务器，99/199元入门款续费同价；新用户专享u2a实例2.5折首年（2核4G仅504.6元）；经济型e与AMD九代c9a/g9a/r9a新老同享，支持叠加7.5折券及专项补贴。",
+   "deadline": "2026-12-23",
+   "deadline_at": "2026-12-23T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "否",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1804084",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:33:55+08:00",
+   "status": "新发现",
+   "note": "活动真实，价格优惠，适合长期使用",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 80,
+   "detail_fields": {},
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:34:20+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "试用",
+   "pipeline": "ai",
+   "id": 705,
+   "featured": false
+  },
+  {
+   "name": "阿里云 Token Plan 个人版与团队版怎么区分：四档套餐、三档坐席、额度规则与两张价目对照",
+   "category": "免费模型/API",
+   "benefit": "四档套餐、三档坐席、额度规则、价目对照",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1804087",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:33:55+08:00",
+   "status": "新发现",
+   "note": "官方信息，但未提供具体截止日期和额度详情",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "20 万 Credits",
+     "evidence": "和价格同步调整，额度由 18 万提升到 20 万 Credits，月费由 499 元降至 312 元。四档按\"月费除以月度额度\"测算，单位额度成本都下降四成以上。 套餐档位 月费 月度",
+     "source": "https://developer.aliyun.com/article/1804087",
+     "magnitude": 200000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804087"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804087"
+    },
+    "realname": {
+     "value": "需实名",
+     "evidence": "队版必须单独订阅。 实名主体限购 ：同一实名认证主体限购一份个人版和一份团队版，团队版最多可购买 1,000 个坐席。 地域限定 ：目前服务主要集中在华北 2（北京）地",
+     "source": "https://developer.aliyun.com/article/1804087"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804087"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:34:18+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 704,
+   "featured": false
+  },
+  {
+   "name": "Mint Mobile 3-Month 6GB Plan for $10 per month",
+   "category": "免费模型/API",
+   "benefit": "3个月6GB流量，每月10美元，到期后可选择新的计划，起始价为15美元/月",
+   "deadline": "This deal ends December 24 at 12 AM EST",
+   "deadline_at": "2026-12-24T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html?iref=rss",
+   "source": "自动发现:dealnews.com线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:14:24+08:00",
+   "status": "新发现",
+   "note": "活动真实，但需绑卡且可能需要实名认证",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "512GB",
+     "evidence": "Google Pixel 11 Pro 512GB is $869, down from $1,219. Refurbished iPhones start at $17",
+     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html",
+     "magnitude": 512.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:15:11+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 701,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek免费API额度",
+   "category": "免费模型/API",
+   "benefit": "保留免费额度，按量计费模式",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b3b6710d54177ac7e3d2e8cea52bb&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f8232488626%2f1eab1ceb207201z79j&c=4987141151270112631&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:09:42+08:00",
+   "status": "新发现",
+   "note": "按量计费模式降低免费额度收紧的可能性",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 88,
+   "detail_fields": {
+    "quota": {
+     "value": "74亿美元",
+     "evidence": "大家还拍手叫好 09 反转！日本拿下印尼74亿美元铁路合同，发现亏大了 10 56岁创业，年利是华为1.5倍，他是让对手发抖的人！ 新浪财经头条意见反馈留言板 40011",
+     "source": "https://cj.sina.com.cn/articles/view/8232488626/1eab1ceb207201z79j",
+     "magnitude": 7400000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://cj.sina.com.cn/articles/view/8232488626/1eab1ceb207201z79j"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://cj.sina.com.cn/articles/view/8232488626/1eab1ceb207201z79j"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://cj.sina.com.cn/articles/view/8232488626/1eab1ceb207201z79j"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://cj.sina.com.cn/articles/view/8232488626/1eab1ceb207201z79j"
+    }
+   },
+   "detail_delta": 8,
+   "verified_at": "2026-12-23T11:10:13+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 699,
+   "featured": false,
+   "claim_link": {
+    "verdict": "queued",
+    "reason": "claim signals: 注册",
+    "ts": 1797995426
+   }
+  },
+  {
+   "name": "阿里云服务器特惠采购指南：38元起多配置可选，4核8G年付898.20元",
+   "category": "免费模型/API",
+   "benefit": "2核2G配置年费低至38元，2核4G配置199元/年，4核8G配置898.20元/年",
+   "deadline": "2026-12-23",
+   "deadline_at": "2026-12-23T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "需实名",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://developer.aliyun.com/article/1804024",
+   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:00:02+08:00",
+   "status": "新发现",
+   "note": "优惠活动，需注意续费规则",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "12500元",
+     "evidence": "受7.5折，实现折上折，优惠力度最高可达12500元。以两个典型配置为例： 经济型e实例4核8G：活动价1595.11元/1年，用券减免398.78元，券后价1196.33",
+     "source": "https://developer.aliyun.com/article/1804024",
+     "magnitude": 12500.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804024"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804024"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://developer.aliyun.com/article/1804024"
+    },
+    "claim_entry": {
+     "value": "活动入口",
+     "evidence": "预算编制与选型评估参考。 👉 阿里云热门活动入口及主要权益解析： 活动项目 核心权益 活动入口 云服务器ECS相关活动 云服务器最新活动大全，覆盖各实例规格优惠，38/",
+     "source": "https://developer.aliyun.com/article/1804024"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-23T11:00:27+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 697,
+   "featured": false
+  },
+  {
+   "name": "GPT-5.6免费使用",
+   "category": "免费模型/API",
+   "benefit": "免费使用GPT-5.6模型",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hekxlY0phcXMxekV2SGtXQm5rUWRkSnFuMjdsZ0FWMWVILWFXUU9RaU0yX08xamdldF9Ldlp1MVg4UVQ4eHdCbGlQUkhHQQ?oc=5",
+   "source": "Google新闻 AI免费线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:00:02+08:00",
+   "status": "新发现",
+   "note": "模型调用量高，可能资源有限",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hekxlY0phcXMxekV2SGtXQm5rUWRkSnFuMjdsZ0FWMWVILWFXUU9RaU0yX08xamdldF9Ldlp1MVg4UVQ4eHdCbGlQUkhHQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hekxlY0phcXMxekV2SGtXQm5rUWRkSnFuMjdsZ0FWMWVILWFXUU9RaU0yX08xamdldF9Ldlp1MVg4UVQ4eHdCbGlQUkhHQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hekxlY0phcXMxekV2SGtXQm5rUWRkSnFuMjdsZ0FWMWVILWFXUU9RaU0yX08xamdldF9Ldlp1MVg4UVQ4eHdCbGlQUkhHQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hekxlY0phcXMxekV2SGtXQm5rUWRkSnFuMjdsZ0FWMWVILWFXUU9RaU0yX08xamdldF9Ldlp1MVg4UVQ4eHdCbGlQUkhHQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hekxlY0phcXMxekV2SGtXQm5rUWRkSnFuMjdsZ0FWMWVILWFXUU9RaU0yX08xamdldF9Ldlp1MVg4UVQ4eHdCbGlQUkhHQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:02:33+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 698,
+   "featured": false
+  },
+  {
+   "name": "[HyperAPI 中转站]的老友们来领鸡蛋了，送$15 体验额度",
+   "category": "免费模型/API",
+   "benefit": "$15 体验额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名说明",
+   "auto_renewal": "未确认+自动续费说明",
+   "eligibility": "未确认+资格与地区限制",
+   "official_url": "https://www.v2ex.com/t/1266858",
+   "source": "V2EX线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T11:00:02+08:00",
+   "status": "新发现",
+   "note": "无坑点",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "detail_fields": {},
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:00:23+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 696,
+   "featured": false
+  },
+  {
+   "name": "Gpt2.5和香蕉生图模型免费使用",
+   "category": "免费模型/API",
+   "benefit": "每个新号都有免费额度，还可以当API调用",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.bilibili.com/zh-Hans/video/BV1bYph6hEYP/",
+   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T10:59:56+08:00",
+   "status": "新发现",
+   "note": "额度亿级，免费使用",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "89%",
+     "evidence": "zN2R$o~?X=]߀|z)|78پڥ89%^GQ+I9\\ M.#Fg;\u0019kg/uc\u0013 |j q#{\u0003bBޗUT{~M'WK k {F ~i_sXuDэos U߽",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1bYph6hEYP/",
+     "magnitude": 89.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1bYph6hEYP/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1bYph6hEYP/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1bYph6hEYP/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1bYph6hEYP/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:13:09+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 700,
+   "featured": false
+  },
+  {
+   "name": "DeepSeek按量付费",
+   "category": "免费模型/API",
+   "benefit": "网页和App日常聊天免费，超过免费额度后可付费使用",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2a0c0ff44167ac6c53afc8df326d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118238414_121850782&c=1988724870201052250&mkt=en-ww",
+   "source": "Bing新闻 豆包线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-22T15:43:31+08:00",
+   "status": "新发现",
+   "note": "简单互动价格低，但未提供具体额度信息",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "2026年",
+     "evidence": "产 旅游 教育 时尚 科技 财经 娱乐 2026年12月23日 IT频道最新文章 IT频道最新文章 DeepSeek被传推按量付费，网页和App日常聊天仍免费 网界 文章",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2a0c0ff44167ac6c53afc8df326d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118238414_121850782&c=1988724870201052250&mkt=en-ww",
+     "magnitude": 2026.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2a0c0ff44167ac6c53afc8df326d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118238414_121850782&c=1988724870201052250&mkt=en-ww"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2a0c0ff44167ac6c53afc8df326d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118238414_121850782&c=1988724870201052250&mkt=en-ww"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2a0c0ff44167ac6c53afc8df326d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118238414_121850782&c=1988724870201052250&mkt=en-ww"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a2a0c0ff44167ac6c53afc8df326d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118238414_121850782&c=1988724870201052250&mkt=en-ww"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T11:16:50+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 702,
    "featured": false
   },
   {
@@ -123,73 +851,6 @@
    "pipeline": "ai",
    "id": 694,
    "featured": false
-  },
-  {
-   "name": "黄龙岛长期旅居免费AI Token额度",
-   "category": "免费模型/API",
-   "benefit": "基础权益：千问办公一年会员，专项权益：约10亿千问办公Token，额外增量额度",
-   "deadline": "2026年12月22日",
-   "deadline_at": "2026-12-22T23:59:59+08:00",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "是",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp",
-   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T14:58:29+08:00",
-   "status": "新发现",
-   "note": "额度高，需实名认证，有自动续费机制",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 88,
-   "detail_fields": {
-    "quota": {
-     "value": "74亿美元",
-     "evidence": "大家还拍手叫好 09 反转！日本拿下印尼74亿美元铁路合同，发现亏大了 10 56岁创业，年利是华为1.5倍，他是让对手发抖的人！ 新浪财经头条意见反馈留言板 40011",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp",
-     "magnitude": 7400000000.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1f8b1a7b4b93bf249fcb54f9a68f&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f4062110281%2ff21ee2490720323zf&c=17610308427536077895&mkt=ja-jp"
-    }
-   },
-   "detail_delta": 8,
-   "verified_at": "2026-12-22T14:58:57+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 693,
-   "featured": false,
-   "claim_link": {
-    "verdict": "blocked_card",
-    "reason": "card_required=需绑卡（（试用期后自动续费，领完关续费））",
-    "ts": 1797922760
-   }
   },
   {
    "name": "Claude5.6的API定价和免费版变化",
@@ -257,68 +918,6 @@
     "reason": "claim signals: 注册",
     "ts": 1797920879
    }
-  },
-  {
-   "name": "DeepSeek 免费API额度",
-   "category": "免费模型/API",
-   "benefit": "DeepSeek转向收费，提供按量计费模式，保留一定免费额度",
-   "deadline": "未提及具体截止日期",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1643dce147e59c06b925d4c1ac6a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118222987_122004014&c=983150371219115733&mkt=ja-jp",
-   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T14:19:11+08:00",
-   "status": "新发现",
-   "note": "DeepSeek转向收费，但保留一定免费额度",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 70,
-   "detail_fields": {
-    "quota": {
-     "value": "2026年",
-     "evidence": "产 旅游 教育 时尚 科技 财经 娱乐 2026年12月22日 商业频道最新文章 商业频道最新文章 免费盛宴终结？DeepSeek转向收费，大模型商业化浪潮下的用户抉择与",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1643dce147e59c06b925d4c1ac6a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118222987_122004014&c=983150371219115733&mkt=ja-jp",
-     "magnitude": 2026.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1643dce147e59c06b925d4c1ac6a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118222987_122004014&c=983150371219115733&mkt=ja-jp"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1643dce147e59c06b925d4c1ac6a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118222987_122004014&c=983150371219115733&mkt=ja-jp"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1643dce147e59c06b925d4c1ac6a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118222987_122004014&c=983150371219115733&mkt=ja-jp"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1643dce147e59c06b925d4c1ac6a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1118222987_122004014&c=983150371219115733&mkt=ja-jp"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T14:19:40+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 690,
-   "featured": false
   },
   {
    "name": "Inferaft free LLM API credits",
@@ -754,41 +1353,6 @@
    "featured": false
   },
   {
-   "name": "阿里云百炼免费Token",
-   "category": "免费模型/API",
-   "benefit": "每款模型100万Token额度，70余款累计超7000万",
-   "deadline": "90天",
-   "deadline_at": "2026-12-22T15:00:00Z",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "需实名",
-   "auto_renewal": "是",
-   "eligibility": "地域须切至华北2（北京）",
-   "official_url": "https://developer.aliyun.com/article/1803519",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T12:13:11+08:00",
-   "status": "新发现",
-   "note": "",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "官方",
-   "value_score": 80,
-   "detail_fields": {},
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T12:14:00+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 675,
-   "featured": false
-  },
-  {
    "name": "双12阿里云新用户活动",
    "category": "免费模型/API",
    "benefit": "云服务器、百炼大模型平台免费试用",
@@ -848,68 +1412,6 @@
    "method": "试用",
    "pipeline": "ai",
    "id": 676,
-   "featured": false
-  },
-  {
-   "name": "2026 年阿里云双 12 优惠搭配指南：试用权益 + 云服务器 + 大模型福利",
-   "category": "免费模型/API",
-   "benefit": "试用权益 + 云服务器 + 大模型福利",
-   "deadline": "2026-12-22",
-   "deadline_at": "2026-12-22T23:59:59+08:00",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "需实名",
-   "auto_renewal": "是",
-   "eligibility": "个人站长、开发者、AI研发团队以及中小微企业",
-   "official_url": "https://developer.aliyun.com/article/1803539",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T12:13:11+08:00",
-   "status": "新发现",
-   "note": "",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "官方",
-   "value_score": 78,
-   "detail_fields": {
-    "quota": {
-     "value": "2026 年",
-     "evidence": "2026 年阿里云双 12 优惠搭配指南：试用权益 + 云服务器 + 大模型福利-阿里云开发者社区 大模型 产品 解决方案 权益 定",
-     "source": "https://developer.aliyun.com/article/1803539",
-     "magnitude": 2026.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803539"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803539"
-    },
-    "realname": {
-     "value": "需实名",
-     "evidence": "续费优惠、节省计划叠加福利。企业用户完成企业实名认证后，还可以解锁批量采购阶梯满减，适合业务长期稳定运行的场景。对于需要跑AI推理、模型训练、视频渲染的项目，GPU云服",
-     "source": "https://developer.aliyun.com/article/1803539"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803539"
-    }
-   },
-   "detail_delta": -2,
-   "verified_at": "2026-12-22T12:14:05+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "试用",
-   "pipeline": "ai",
-   "id": 678,
    "featured": false
   },
   {
@@ -1104,6 +1606,68 @@
    }
   },
   {
+   "name": "ElevenLabs Sound Effects",
+   "category": "免费模型/API",
+   "benefit": "200 Credits Flat — or 40 per Second",
+   "deadline": "March 1, 2027",
+   "deadline_at": "2027-03-01T23:59:59+08:00",
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://dev.to/aiinnovationstudio/elevenlabs-sound-effects-charges-200-credits-flat-or-40-per-second-the-moment-you-set-g9",
+   "source": "Dev.to线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-22T11:51:27+08:00",
+   "status": "新发现",
+   "note": "活动真实，但需绑卡且自动续费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 81,
+   "detail_fields": {
+    "quota": {
+     "value": "200 Credits",
+     "evidence": "und Effects Charges 200 Credits Flat — or 40 per Second the Moment You Set duration_seconds",
+     "source": "https://dev.to/aiinnovationstudio/elevenlabs-sound-effects-charges-200-credits-flat-or-40-per-second-the-moment-you-set-g9",
+     "magnitude": 200.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/aiinnovationstudio/elevenlabs-sound-effects-charges-200-credits-flat-or-40-per-second-the-moment-you-set-g9"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/aiinnovationstudio/elevenlabs-sound-effects-charges-200-credits-flat-or-40-per-second-the-moment-you-set-g9"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/aiinnovationstudio/elevenlabs-sound-effects-charges-200-credits-flat-or-40-per-second-the-moment-you-set-g9"
+    },
+    "claim_entry": {
+     "value": "https://www.make.com/en/register?pc=vibecodingschool",
+     "evidence": "链接锚文本:make.com — get started",
+     "source": "https://dev.to/aiinnovationstudio/elevenlabs-sound-effects-charges-200-credits-flat-or-40-per-second-the-moment-you-set-g9"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-23T11:18:49+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 703,
+   "featured": false
+  },
+  {
    "name": "Token 自由岛 AI 会员",
    "category": "会员试用",
    "benefit": "一年AI会员",
@@ -1230,103 +1794,6 @@
    "method": "有条件",
    "pipeline": "ai",
    "id": 672,
-   "featured": false
-  },
-  {
-   "name": "阿里云免费云服务器怎么领？160余款产品试用入口与五步实操",
-   "category": "免费模型/API",
-   "benefit": "含ECS云服务器（300元/3个月额度）、轻量应用服务器（1个月）、GPU服务器、PolarDB、RDS、百炼大模型等",
-   "deadline": "2026-12-22",
-   "deadline_at": "2026-12-22T23:59:59+08:00",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "否",
-   "auto_renewal": "是",
-   "eligibility": "未确认+说明",
-   "official_url": "https://developer.aliyun.com/article/1803498",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T11:38:14+08:00",
-   "status": "新发现",
-   "note": "含ECS云服务器等160余款产品试用",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "官方",
-   "value_score": 80,
-   "detail_fields": {
-    "quota": {
-     "value": "300元",
-     "evidence": "60+款产品免费试用，含ECS云服务器（300元/3个月额度）、轻量应用服务器（1个月）、GPU服务器、PolarDB、RDS、百炼大模型等。详解两类“免费”区别、领取",
-     "source": "https://developer.aliyun.com/article/1803498",
-     "magnitude": 300.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803498"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803498"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803498"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803498"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T11:38:45+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "试用",
-   "pipeline": "ai",
-   "id": 671,
-   "featured": false
-  },
-  {
-   "name": "阿里云无影云电脑是什么？4核8G、6核12G、8核16G收费价格及使用场景",
-   "category": "AI云电脑",
-   "benefit": "4核8G、6核12G、8核16G",
-   "deadline": "2026-12-22",
-   "deadline_at": "2026-12-22T23:59:59+08:00",
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "https://t.aliyun.com/U/hIPDHK",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T10:34:52+08:00",
-   "status": "新发现",
-   "note": "",
-   "verify_discrepancy": "",
-   "claim_difficulty": "难",
-   "source_type": "媒体",
-   "value_score": 50,
-   "detail_fields": {},
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T10:39:03+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "行业资讯",
-   "domain": "云服务",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 660,
    "featured": false
   },
   {
@@ -1851,130 +2318,6 @@
     "reason": "card_required=需绑卡（（试用期后自动续费，领完关续费））",
     "ts": 1797906938
    }
-  },
-  {
-   "name": "阿里云大促攻略｜活动入口查询，老用户专属云服务器优惠详解",
-   "category": "免费模型/API",
-   "benefit": "老用户专属云服务器优惠，包括续费折扣、新购特惠、代金券、满返福利等",
-   "deadline": "2026-12-22 14",
-   "deadline_at": "2026-12-22T14:00:00Z",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "需实名",
-   "auto_renewal": "是",
-   "eligibility": "老用户",
-   "official_url": "https://developer.aliyun.com/article/1803386",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T10:34:52+08:00",
-   "status": "新发现",
-   "note": "活动针对老用户，提供续费折扣和新购特惠",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "官方",
-   "value_score": 81,
-   "detail_fields": {
-    "quota": {
-     "value": "2026年",
-     "evidence": "户低价套餐，老账号是否还有专属优惠，以及2026年阿里云 阿里云轻量应用服务器 、 阿里云ECS云服务器 、 阿里云GPU云服务器 、 阿里云大模型服务平台 大促的活动入",
-     "source": "https://developer.aliyun.com/article/1803386",
-     "magnitude": 2026.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803386"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803386"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803386"
-    },
-    "claim_entry": {
-     "value": "活动入口",
-     "evidence": "阿里云大促攻略｜活动入口查询，老用户专属云服务器优惠详解-阿里云开发者社区 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解",
-     "source": "https://developer.aliyun.com/article/1803386"
-    }
-   },
-   "detail_delta": 1,
-   "verified_at": "2026-12-22T10:39:06+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 662,
-   "featured": false
-  },
-  {
-   "name": "阿里云老用户看过来，ECS、轻量、GPU 及 AI 云产品限时优惠全梳理",
-   "category": "免费模型/API",
-   "benefit": "阿里云轻量应用服务器、阿里云ECS云服务器、阿里云GPU云服务器、阿里云大模型服务平台 限时大促，续费焕新折扣、老用户新购特惠、订单满减券、节省计划叠加权益",
-   "deadline": "2026-12-22 16",
-   "deadline_at": "2026-12-22T16:00:00Z",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "需实名",
-   "auto_renewal": "是",
-   "eligibility": "老客户",
-   "official_url": "https://developer.aliyun.com/article/1803385",
-   "source": "RSSHub阿里云开发者社区线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T10:34:52+08:00",
-   "status": "新发现",
-   "note": "活动针对老客户，优惠力度大，但需注意续费和库存限制",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "官方",
-   "value_score": 80,
-   "detail_fields": {
-    "quota": {
-     "value": "78%",
-     "evidence": "模型订阅服务，Credits 大幅提升 78%，覆盖20+旗舰模型，最新支持 Qwen4-Max 调用，Harness 权益每月免费送。 • 云产品免费试用： htt",
-     "source": "https://developer.aliyun.com/article/1803385",
-     "magnitude": 78.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803385"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803385"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803385"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://developer.aliyun.com/article/1803385"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T10:35:27+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 659,
-   "featured": false
   },
   {
    "name": "阿里云企业专场权益汇总，云服务器及 AI 产品优惠拆解，采购策略分享",
@@ -3312,41 +3655,6 @@
    "method": "有条件",
    "pipeline": "ai",
    "id": 614,
-   "featured": false
-  },
-  {
-   "name": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
-   "category": "会员试用",
-   "benefit": "终身高级会员免费领，包括不限次数的课程、AI语音陪练，以及不限次数地联系附近的语伴",
-   "deadline": "12月22日",
-   "deadline_at": "2026-12-22T23:59:59+08:00",
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "全球175个地区适用",
-   "official_url": "https://www.appinn.com/idyoma/",
-   "source": "小众软件线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-21T22:56:57+08:00",
-   "status": "新发现",
-   "note": "终身会员免费领，活动时间短，适合快速注册",
-   "verify_discrepancy": "",
-   "claim_difficulty": "易",
-   "source_type": "社区首发",
-   "value_score": 80,
-   "detail_fields": {},
-   "detail_delta": 0,
-   "verified_at": "2026-12-22T10:17:49+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "会员试用",
-   "method": "试用",
-   "pipeline": "wool",
-   "id": 646,
    "featured": false
   },
   {
@@ -11568,37 +11876,6 @@
    "pipeline": "ai"
   },
   {
-   "name": "Starlink Mini Portable Satellite Internet Kit $150 Delivered",
-   "category": "免费模型/API",
-   "benefit": "$150 delivered",
-   "deadline": "until tomorrow",
-   "deadline_at": "2026-12-22T23:59:59+08:00",
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "https://www.ozbargain.com.au/node/989836",
-   "source": "OzBargain线索+官方页核实 2026-12-21",
-   "discovered_at": "2026-12-21T09:45:44+08:00",
-   "status": "新发现",
-   "note": "需绑卡，可能需实名认证，自动续费情况未确认",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "社区首发",
-   "value_score": 80,
-   "verified_at": "2026-12-21T09:45:54+08:00",
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "id": 335,
-   "featured": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai"
-  },
-  {
    "name": "AWS Free Credits Program",
    "category": "免费模型/API",
    "benefit": "覆盖Anthropic, Meta, Mistral AI, Cohere等公司的AI模型",
@@ -12615,37 +12892,6 @@
    "invite_url": "",
    "referral_link": false,
    "id": 300,
-   "featured": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai"
-  },
-  {
-   "name": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
-   "category": "免费模型/API",
-   "benefit": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset",
-   "deadline": "22 December",
-   "deadline_at": "2026-12-22T23:59:59+08:00",
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "https://www.ozbargain.com.au/node/989758",
-   "source": "OzBargain线索+官方页核实 2026-12-20",
-   "discovered_at": "2026-12-20T23:00:55+08:00",
-   "status": "新发现",
-   "note": "活动额度较高，截止时间较短",
-   "verify_discrepancy": "",
-   "claim_difficulty": "易",
-   "source_type": "社区首发",
-   "value_score": 80,
-   "verified_at": "2026-12-20T23:01:08+08:00",
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "id": 298,
    "featured": false,
    "form": "白嫖福利",
    "domain": "AI额度",
