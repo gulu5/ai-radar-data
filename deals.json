@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "DeepSeek-V3.1火山方舟免费体验",
+   "category": "免费模型/API",
+   "benefit": "20-40ms 吐字间隔，500 万初始并发 TPM",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未提及",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84b5113d49228785cd8a8fabd083&url=https%3a%2f%2ftech.ifeng.com%2fc%2f8m3CL8dFiGn&c=15276314527002429184&mkt=en-ww",
+   "source": "Bing新闻 火山引擎免费线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-23T16:22:33+08:00",
+   "status": "新发现",
+   "note": "无需注册登录即可体验",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "2025年",
+     "evidence": "体验 IT之家 下载客户端 独家抢先看 2025年08月23日 12:21:41 来自山东 IT之家 8 月 23 日消息，火山引擎开发者社区公众号昨天宣布，DeepSe",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84b5113d49228785cd8a8fabd083&url=https%3a%2f%2ftech.ifeng.com%2fc%2f8m3CL8dFiGn&c=15276314527002429184&mkt=en-ww",
+     "magnitude": 2025.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84b5113d49228785cd8a8fabd083&url=https%3a%2f%2ftech.ifeng.com%2fc%2f8m3CL8dFiGn&c=15276314527002429184&mkt=en-ww"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84b5113d49228785cd8a8fabd083&url=https%3a%2f%2ftech.ifeng.com%2fc%2f8m3CL8dFiGn&c=15276314527002429184&mkt=en-ww"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84b5113d49228785cd8a8fabd083&url=https%3a%2f%2ftech.ifeng.com%2fc%2f8m3CL8dFiGn&c=15276314527002429184&mkt=en-ww"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b84b5113d49228785cd8a8fabd083&url=https%3a%2f%2ftech.ifeng.com%2fc%2f8m3CL8dFiGn&c=15276314527002429184&mkt=en-ww"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T16:25:02+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "试用",
+   "pipeline": "ai",
+   "id": 716,
+   "featured": false
+  },
+  {
    "name": "月之暗面启动Kimi科研计划 最高获2万美元API额度",
    "category": "免费模型/API",
    "benefit": "最高获2万美元API额度",
