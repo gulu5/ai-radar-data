@@ -4308,6 +4308,67 @@
    "featured": false
   },
   {
+   "name": "DeepSeek网页与App端按量付费",
+   "category": "免费模型/API",
+   "benefit": "免费额度用完后可切换按量付费",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2934e9cdd94c96a535f2f92f5bb361&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2fdeepseek%25E7%25BD%2591%25E9%25A1%25B5%25E4%25B8%258Eapp%25E7%25AB%25AF%25E5%25B0%2586%25E8%25AF%2595%25E6%25B0%25B4%25E6%258C%2589%25E9%2587%258F%25E4%25BB%2598%25E8%25B4%25B9-%25E5%2585%2583%25E8%25B4%25B9%25E9%25A2%259D%25E5%25BA%25A6%25E7%2594%25A8%25E5%25AE%258C%25E5%2590%258E%25E5%258F%25AF%25E5%2588%2587%25E6%258D%25A2%2far-AA2k3zeL&c=5631054604606728285&mkt=ja-jp",
+   "source": "Bing新闻 DeepSeek线索+官方页核实 2026-12-23",
+   "discovered_at": "2026-12-21T22:17:29+08:00",
+   "status": "新发现",
+   "note": "新闻来源为Bing新闻DeepSeek，可能存在误导性信息",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/news/other/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E7%AB%AF%E5%B0%86%E8%AF%95%E6%B0%B4%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%AE%8C%E5%90%8E%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k3zeL"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/news/other/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E7%AB%AF%E5%B0%86%E8%AF%95%E6%B0%B4%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%AE%8C%E5%90%8E%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k3zeL"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/news/other/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E7%AB%AF%E5%B0%86%E8%AF%95%E6%B0%B4%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%AE%8C%E5%90%8E%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k3zeL"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/news/other/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E7%AB%AF%E5%B0%86%E8%AF%95%E6%B0%B4%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%AE%8C%E5%90%8E%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k3zeL"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/news/other/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E7%AB%AF%E5%B0%86%E8%AF%95%E6%B0%B4%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%AE%8C%E5%90%8E%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k3zeL"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-23T19:14:10+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 723,
+   "featured": false
+  },
+  {
    "name": "Antihost | KVM VPS from $23.88/yr",
    "category": "免费VPS",
    "benefit": "Ryzen 9950X3D NJ, Xeon & SSD Storage NL | Up to 30% off",
