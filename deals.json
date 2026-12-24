@@ -1,6 +1,130 @@
 {
  "deals": [
   {
+   "name": "Firefox Free VPN for iPhone",
+   "category": "免费模型/API",
+   "benefit": "5GB每月免费VPN额度",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未提及",
+   "official_url": "https://dev.to/fixstandards/firefox-free-vpn-is-on-iphone-no-account-4i9",
+   "source": "Dev.to线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T10:50:22+08:00",
+   "status": "新发现",
+   "note": "5GB免费额度，但可能受限于特定国家或地区",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "50GB",
+     "evidence": "s a different pile, 50GB, and flipping it on there doesn't flip it on here. The two",
+     "source": "https://dev.to/fixstandards/firefox-free-vpn-is-on-iphone-no-account-4i9",
+     "magnitude": 50.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/fixstandards/firefox-free-vpn-is-on-iphone-no-account-4i9"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/fixstandards/firefox-free-vpn-is-on-iphone-no-account-4i9"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/fixstandards/firefox-free-vpn-is-on-iphone-no-account-4i9"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/fixstandards/firefox-free-vpn-is-on-iphone-no-account-4i9"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T10:52:59+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 739,
+   "featured": false
+  },
+  {
+   "name": "AI 快讯 2026-12-24（8 条）",
+   "category": "免费模型/API",
+   "benefit": "包含8条AI相关快讯，包括OpenAI、谷歌、Mistral、Prime Intellect、Anthropic等公司的最新动态和公告",
+   "deadline": "每日更新",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://guji.dpdns.org/p/2026-12-24-2.html",
+   "source": "Dev.to线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T10:50:22+08:00",
+   "status": "新发现",
+   "note": "每日更新，提供最新AI动态",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "456张",
+     "evidence": "文 #开源模型 #MoE #智能体 使用456张B200 GPU训练9.5天 [S] OpenAI 披露内部研究模型 EIM-1 于 12 月 17 至 19 日发生意",
+     "source": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae",
+     "magnitude": 456.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T10:53:01+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 740,
+   "featured": false
+  },
+  {
    "name": "DeepSeek免费额度调整",
    "category": "免费模型/API",
    "benefit": "免费额度调整，按量付费试水",
