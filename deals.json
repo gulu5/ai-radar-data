@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "DeepSeek免费额度调整",
+   "category": "免费模型/API",
+   "benefit": "免费额度调整，按量付费试水",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c801f546f4d46a6fab92a8fb75358&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119009697_362225&c=16170118804353993105&mkt=en-ww",
+   "source": "Bing新闻 豆包线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T10:15:10+08:00",
+   "status": "新发现",
+   "note": "按量付费模式引入，可能涉及较高算力消耗",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "detail_fields": {
+    "quota": {
+     "value": "2023年",
+     "evidence": "调节需求。 订阅制在互联网行业运行多年。2023年2月，OpenAI 推出 ChatGPT Plus，随后 Claude、Gemini 建立多档订阅体系，国内豆包、Kim",
+     "source": "https://www.sohu.com/a/1119009697_362225",
+     "magnitude": 2023.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1119009697_362225"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1119009697_362225"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1119009697_362225"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.sohu.com/a/1119009697_362225"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T10:16:47+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 738,
+   "featured": false
+  },
+  {
    "name": "Legacy Free Tier",
    "category": "免费模型/API",
    "benefit": "Free Cloud Computing Services",
