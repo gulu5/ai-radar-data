@@ -3830,68 +3830,6 @@
    "featured": false
   },
   {
-   "name": "DeepSeek付费功能",
-   "category": "免费模型/API",
-   "benefit": "基础免费保留，超额使用按量计费",
-   "deadline": "未公布",
-   "deadline_at": null,
-   "card_required": "绑卡未确认",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "未确认+说明",
-   "eligibility": "未确认+说明",
-   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29e4a8493d44e4a06c118893b0afb7&url=https%3a%2f%2fwww.digitaltoday.co.kr%2fcn%2fview%2f142329%2fdeepseek-shifts-from-free-ai-strategy-sets-stage-for-monetisation&c=4517302690877515505&mkt=ja-jp",
-   "source": "Bing新闻 国内免费额度线索+官方页核实 2026-12-22",
-   "discovered_at": "2026-12-22T10:47:43+08:00",
-   "status": "新发现",
-   "note": "具体上线时间、免费额度及最终定价尚未公布",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 58,
-   "detail_fields": {
-    "quota": {
-     "value": "2500亿美元",
-     "evidence": "元）；在推进上市过程中，公司目标估值约为2500亿美元（约333.425万亿韩元）。 不过，截至目前，DeepSeek尚未就上述付费计划发布正式公告。具体上线时间、免费使用额",
-     "source": "https://www.digitaltoday.co.kr/cn/view/142329/deepseek-shifts-from-free-ai-strategy-sets-stage-for-monetisation",
-     "magnitude": 250000000000.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.digitaltoday.co.kr/cn/view/142329/deepseek-shifts-from-free-ai-strategy-sets-stage-for-monetisation"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.digitaltoday.co.kr/cn/view/142329/deepseek-shifts-from-free-ai-strategy-sets-stage-for-monetisation"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.digitaltoday.co.kr/cn/view/142329/deepseek-shifts-from-free-ai-strategy-sets-stage-for-monetisation"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.digitaltoday.co.kr/cn/view/142329/deepseek-shifts-from-free-ai-strategy-sets-stage-for-monetisation"
-    }
-   },
-   "detail_delta": 8,
-   "verified_at": "2026-12-22T10:48:02+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 665,
-   "featured": false
-  },
-  {
    "name": "Zoom AI Launchpad",
    "category": "免费模型/API",
    "benefit": "提供高达150,000美元的Zoom AI服务使用额度",
