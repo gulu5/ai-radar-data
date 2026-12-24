@@ -13985,7 +13985,35 @@
    "method": "有条件",
    "id": 349,
    "featured": false,
-   "pipeline": "ai"
+   "pipeline": "ai",
+   "detail_fields": {
+    "quota": {
+     "value": "50%",
+     "evidence": "in Sign up Sign Up 50% off Mistral 5 Flash &amp; Mistral 5 Nano . Exclusive on Ope",
+     "source": "https://openrouter.ai/models",
+     "magnitude": 50.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://openrouter.ai/models"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://openrouter.ai/models"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://openrouter.ai/models"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://openrouter.ai/models"
+    }
+   }
   },
   {
    "name": "【抽5台香港云服务器】2核2G免费用一个季度，回复即可参与，慈云数据送福利！",
