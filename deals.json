@@ -376,6 +376,68 @@
    "featured": false
   },
   {
+   "name": "DeepSeek普通用户按量付费 免费额度怎么划",
+   "category": "免费模型/API",
+   "benefit": "按量计费，具体价格见官网",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bab8109084d8eac1c331e47cb4fce&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261222%2fc683160318.shtml&c=11610361793054595899&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-23T19:08:08+08:00",
+   "status": "新发现",
+   "note": "按量计费模式，轻度用户免费，重度用户付费",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 78,
+   "detail_fields": {
+    "quota": {
+     "value": "7.15亿元",
+     "evidence": "中API业务毛利率82.9%，同期净亏损7.15亿元。API赚钱，整体亏损，这个结构决定了它必须找到新的收入来源。 调用量暴涨，算力成本压向C端 压力还来自调用量。11月9",
+     "source": "https://news.10jqka.com.cn/20261222/c683160318.shtml",
+     "magnitude": 715000000.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.10jqka.com.cn/20261222/c683160318.shtml"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.10jqka.com.cn/20261222/c683160318.shtml"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.10jqka.com.cn/20261222/c683160318.shtml"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.10jqka.com.cn/20261222/c683160318.shtml"
+    }
+   },
+   "detail_delta": 8,
+   "verified_at": "2026-12-24T08:31:14+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 735,
+   "featured": false
+  },
+  {
    "name": "DeepSeek-V3.1火山方舟免费体验",
    "category": "免费模型/API",
    "benefit": "20-40ms 吐字间隔，500 万初始并发 TPM",
