@@ -1,6 +1,67 @@
 {
  "deals": [
   {
+   "name": "Legacy Free Tier",
+   "category": "免费模型/API",
+   "benefit": "Free Cloud Computing Services",
+   "deadline": "未确认",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认",
+   "auto_renewal": "未确认",
+   "eligibility": "未确认",
+   "official_url": "https://aws.amazon.com/free/legacy/?p=ft&z=subnav&loc=7",
+   "source": "RSSHubAWS免费层线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T09:07:06+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 51,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://aws.amazon.com/free/legacy/?p=ft&z=subnav&loc=7"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://aws.amazon.com/free/legacy/?p=ft&z=subnav&loc=7"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://aws.amazon.com/free/legacy/?p=ft&z=subnav&loc=7"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://aws.amazon.com/free/legacy/?p=ft&z=subnav&loc=7"
+    },
+    "claim_entry": {
+     "value": "https://aws.amazon.com/getting-started/hands-on/?nc2=h_rsc_lrn_gs_h",
+     "evidence": "链接锚文本:Tutorials \n                           Ge",
+     "source": "https://aws.amazon.com/free/legacy/?p=ft&z=subnav&loc=7"
+    }
+   },
+   "detail_delta": 1,
+   "verified_at": "2026-12-24T09:09:53+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 737,
+   "featured": false
+  },
+  {
    "name": "GenixNode | KVM NVMe VPS in 14 Locations | 4GB RAM from $2.99/mo | +1 Week Free for LET",
    "category": "免费VPS",
    "benefit": "4GB RAM from $2.99/mo, +1 Week Free",
