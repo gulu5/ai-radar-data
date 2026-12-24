@@ -2320,6 +2320,68 @@
    "featured": false
   },
   {
+   "name": "周五继续领鸡蛋｜MiniMax-M4、GLM-5.4、DeepSeek V4.1 Flash 全免费！",
+   "category": "免费模型/API",
+   "benefit": "MiniMax-M4、GLM-5.4、DeepSeek V4.1 Flash 全免费！",
+   "deadline": "本周",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.bilibili.com/zh-Hans/video/BV16dkszFEcP/",
+   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-23T10:59:56+08:00",
+   "status": "新发现",
+   "note": "官方确认活动真实存在，额度/规格大体属实",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "97%",
+     "evidence": "ZѶr%iq\u0017@LUv uP#h&3\u0004U97%k;R(\u0013 P6zr2Fdv2\"3' rCXC~єO_m5QHWkEpȶ2{*橪yV=>\u0010گ 絕Y\b> 5ible5j",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV16dkszFEcP/",
+     "magnitude": 97.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV16dkszFEcP/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV16dkszFEcP/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV16dkszFEcP/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV16dkszFEcP/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T22:05:53+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 757,
+   "featured": false
+  },
+  {
    "name": "ChatGPT Plus免费试用一个月，立省20刀！",
    "category": "会员试用",
    "benefit": "免费试用一个月，立省20刀",
