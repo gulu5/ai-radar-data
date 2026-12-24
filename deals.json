@@ -1,6 +1,129 @@
 {
  "deals": [
   {
+   "name": "OakLM free LLM API credits",
+   "category": "免费模型/API",
+   "benefit": "免费模型/API额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未确认+说明",
+   "official_url": "https://oaklm.com/",
+   "source": "free-llm目录线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T19:16:41+08:00",
+   "status": "新发现",
+   "note": "额度亿级，价格优惠",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "官方",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "95%",
+     "evidence": "odel. Input $0.065 (95% less than the $1.40 at Z.ai), Output $0.55 (87% less than t",
+     "source": "https://oaklm.com/",
+     "magnitude": 95.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://oaklm.com/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://oaklm.com/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://oaklm.com/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://oaklm.com/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T19:19:59+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 752,
+   "featured": false
+  },
+  {
+   "name": "dl.new free LLM API credits",
+   "category": "免费模型/API",
+   "benefit": "免费LLM API额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名说明",
+   "auto_renewal": "未确认+自动续费说明",
+   "eligibility": "未确认+资格与地区限制",
+   "official_url": "https://dl.new/",
+   "source": "free-llm目录线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T19:16:41+08:00",
+   "status": "新发现",
+   "note": "坑点一句话；核实差异：无差异",
+   "verify_discrepancy": "无差异",
+   "claim_difficulty": "中",
+   "source_type": "官方",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dl.new/"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dl.new/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dl.new/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dl.new/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dl.new/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T19:20:02+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 753,
+   "featured": false
+  },
+  {
    "name": "DeepSeek网页与App免费API额度",
    "category": "免费模型/API",
    "benefit": "免费额度用尽可切换",
