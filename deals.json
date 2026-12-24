@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "豆包工作正式向企业开放“AI同事”，赠送14天免费试用额度",
+   "category": "免费模型/API",
+   "benefit": "14天免费试用额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+未提供",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d0056ee9341d5a7b40afc2b0247d0&url=https%3a%2f%2fstock.stockstar.com%2fIG2026120300028490.shtml&c=9185693215053183556&mkt=en-us",
+   "source": "Bing新闻 豆包线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T19:22:11+08:00",
+   "status": "新发现",
+   "note": "活动真实，但具体细节未确认",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "30%",
+     "evidence": "񻷽ڡǼAIͬ²빩Ӧ飬ϰѯʷۡ¼ۣ񲢸ȣ󷵹Լ30%ĲӰСʱѹ5ӣĳзŶAIͬ»ܶȺڿͻϷ׫д沢ѶӦ˴ùʦרעڹϷһͷţλAIͬ·ֱЭԴԼŶӣʱѲ߹ϡȱ仯Ӱ죬Ŷӵƻٿ粿ŷˡ",
+     "source": "https://stock.stockstar.com/IG2026120300028490.shtml",
+     "magnitude": 30.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://stock.stockstar.com/IG2026120300028490.shtml"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://stock.stockstar.com/IG2026120300028490.shtml"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://stock.stockstar.com/IG2026120300028490.shtml"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://stock.stockstar.com/IG2026120300028490.shtml"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T19:25:06+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "试用",
+   "pipeline": "ai",
+   "id": 754,
+   "featured": false
+  },
+  {
    "name": "OakLM free LLM API credits",
    "category": "免费模型/API",
    "benefit": "免费模型/API额度",
