@@ -1,6 +1,68 @@
 {
  "deals": [
   {
+   "name": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
+   "category": "免费模型/API",
+   "benefit": "混元 Hy4.1 flash 模型，限时免费",
+   "deadline": "2027年1月31日",
+   "deadline_at": "2027-01-31T23:59:59+08:00",
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.ithome.com/1/046/823.htm",
+   "source": "IT之家线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T14:57:10+08:00",
+   "status": "新发现",
+   "note": "官方报道确认活动真实存在",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "2027 年",
+     "evidence": "kbuddy 已首发接入， 限时免费至 2027 年 1 月 31 日 。 IT之家从腾讯 Workbuddy 公众号获悉，Hy4.1 flash 进一步扩大了后训练规模，",
+     "source": "https://www.ithome.com/1/046/823.htm",
+     "magnitude": 2027.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ithome.com/1/046/823.htm"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ithome.com/1/046/823.htm"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ithome.com/1/046/823.htm"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.ithome.com/1/046/823.htm"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T14:59:48+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 748,
+   "featured": false
+  },
+  {
    "name": "AI API Keys Needed! Azure GPT | OpenAI | Anthropic | VT Gemini 💰 High rates offered | USD payments Buying available cred",
    "category": "免费模型/API",
    "benefit": "High rates offered | USD payments Buying available cred",
