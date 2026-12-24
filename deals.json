@@ -2119,6 +2119,68 @@
    "featured": false
   },
   {
+   "name": "Kimi K3.2 Flash API",
+   "category": "免费模型/API",
+   "benefit": "1M token context window, $0.30 per million tokens input",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+需实名",
+   "auto_renewal": "未确认+是",
+   "eligibility": "未确认+官网写清才填",
+   "official_url": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061",
+   "source": "Dev.to线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-22T15:00:26+08:00",
+   "status": "新发现",
+   "note": "价格优惠，但API尚未开放",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "98%",
+     "evidence": ", a cache hit costs 98% less than a fresh input token. Run the numbers on a realist",
+     "source": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061",
+     "magnitude": 98.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T14:16:21+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 742,
+   "featured": false
+  },
+  {
    "name": "Flyn URL Shortener and QR Code Generator",
    "category": "免费模型/API",
    "benefit": "25 links/month on a Flyn short domain, unlimited destination edits, unlimited tracked clicks, bot-filtered analytics, Chrome extension, and hosted MCP access",
