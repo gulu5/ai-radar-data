@@ -1,6 +1,67 @@
 {
  "deals": [
   {
+   "name": "DeepSeek网页与App免费API额度",
+   "category": "免费模型/API",
+   "benefit": "免费额度用尽可切换",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ccb14ccba4e6f8ead1688ecfe5f96&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E8%25BD%25AF%25E4%25BB%25B6%2fdeepseek%25E7%25BD%2591%25E9%25A1%25B5%25E4%25B8%258Eapp%25E6%258B%259F%25E6%258C%2589%25E9%2587%258F%25E4%25BB%2598%25E8%25B4%25B9-%25E5%2585%2583%25E8%25B4%25B9%25E9%25A2%259D%25E5%25BA%25A6%25E7%2594%25A8%25E5%25B0%25BD%25E5%258F%25AF%25E5%2588%2587%25E6%258D%25A2%2far-AA2k4hnF&c=13035006430871726552&mkt=en-ww",
+   "source": "Bing新闻 免费API额度线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T15:34:54+08:00",
+   "status": "新发现",
+   "note": "",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E8%BD%AF%E4%BB%B6/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E6%8B%9F%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%B0%BD%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k4hnF"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E8%BD%AF%E4%BB%B6/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E6%8B%9F%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%B0%BD%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k4hnF"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E8%BD%AF%E4%BB%B6/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E6%8B%9F%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%B0%BD%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k4hnF"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E8%BD%AF%E4%BB%B6/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E6%8B%9F%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%B0%BD%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k4hnF"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E8%BD%AF%E4%BB%B6/deepseek%E7%BD%91%E9%A1%B5%E4%B8%8Eapp%E6%8B%9F%E6%8C%89%E9%87%8F%E4%BB%98%E8%B4%B9-%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E7%94%A8%E5%B0%BD%E5%8F%AF%E5%88%87%E6%8D%A2/ar-AA2k4hnF"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T15:38:04+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 750,
+   "featured": false
+  },
+  {
    "name": "AI API Keys Needed! Azure GPT | OpenAI | Anthropic | VT Gemini 💰 High rates offered | USD payments Buying available cred",
    "category": "免费模型/API",
    "benefit": "High rates offered, USD payments Buying available cred",
