@@ -1,6 +1,67 @@
 {
  "deals": [
   {
+   "name": "AI API Keys Needed! Azure GPT | OpenAI | Anthropic | VT Gemini 💰 High rates offered | USD payments Buying available cred",
+   "category": "免费模型/API",
+   "benefit": "High rates offered, USD payments Buying available cred",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "是",
+   "eligibility": "未确认+说明",
+   "official_url": "https://mastodon.social/@chenyu552/117840022854214663",
+   "source": "Mastodon AI线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-24T15:11:45+08:00",
+   "status": "新发现",
+   "note": "高回报率，美元支付购买可用积分",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://mastodon.social/@chenyu552/117840022854214663"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://mastodon.social/@chenyu552/117840022854214663"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://mastodon.social/@chenyu552/117840022854214663"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://mastodon.social/@chenyu552/117840022854214663"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://mastodon.social/@chenyu552/117840022854214663"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T15:15:18+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 749,
+   "featured": false
+  },
+  {
    "name": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
    "category": "免费模型/API",
    "benefit": "混元 Hy4.1 flash 模型，限时免费",
