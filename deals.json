@@ -1565,6 +1565,67 @@
    "featured": false
   },
   {
+   "name": "Your 16th testimonial shouldn't cost $29/month: a free Wall of Love maker",
+   "category": "免费模型/API",
+   "benefit": "免费 Wall of Love 制作工具，可展示客户评价",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "不绑卡",
+   "realname_required": "否",
+   "auto_renewal": "否",
+   "eligibility": "未确认+说明",
+   "official_url": "https://dev.to/virabuilds/your-16th-testimonial-shouldnt-cost-29month-a-free-wall-of-love-maker-1m6d",
+   "source": "Dev.to线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-22T15:12:08+08:00",
+   "status": "新发现",
+   "note": "免费工具，无付费额度",
+   "verify_discrepancy": "",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 80,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/virabuilds/your-16th-testimonial-shouldnt-cost-29month-a-free-wall-of-love-maker-1m6d"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/virabuilds/your-16th-testimonial-shouldnt-cost-29month-a-free-wall-of-love-maker-1m6d"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/virabuilds/your-16th-testimonial-shouldnt-cost-29month-a-free-wall-of-love-maker-1m6d"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/virabuilds/your-16th-testimonial-shouldnt-cost-29month-a-free-wall-of-love-maker-1m6d"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://dev.to/virabuilds/your-16th-testimonial-shouldnt-cost-29month-a-free-wall-of-love-maker-1m6d"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T08:24:16+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "直接白嫖",
+   "pipeline": "ai",
+   "id": 734,
+   "featured": false
+  },
+  {
    "name": "Seedance 3.0 API",
    "category": "免费模型/API",
    "benefit": "200免费额度",
