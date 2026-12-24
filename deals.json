@@ -1503,6 +1503,67 @@
    "featured": false
   },
   {
+   "name": "WorkBuddy云电脑",
+   "category": "AI云电脑",
+   "benefit": "任务多端同步",
+   "deadline": "未提及",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a217ee3194f4d84b878e9e6450e54&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261201A05S5V00&c=2123514509723430170&mkt=en-ww",
+   "source": "Bing新闻 云电脑线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-22T15:07:10+08:00",
+   "status": "新发现",
+   "note": "Beta版，功能待完善",
+   "verify_discrepancy": "",
+   "claim_difficulty": "中",
+   "source_type": "媒体",
+   "value_score": 70,
+   "detail_fields": {
+    "quota": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261201A05S5V00"
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261201A05S5V00"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261201A05S5V00"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261201A05S5V00"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://news.qq.com/rain/a/20261201A05S5V00"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T08:37:07+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "行业资讯",
+   "domain": "云服务",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 736,
+   "featured": false
+  },
+  {
    "name": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1",
    "category": "免费模型/API",
    "benefit": "额度翻倍，老用户重置卡 +1",
