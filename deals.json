@@ -2196,6 +2196,68 @@
    "featured": false
   },
   {
+   "name": "全球 16 家官方免费大模型 API ：Gemini-2.5-pro | o3 | DeepSeek——2506最新重置版",
+   "category": "免费模型/API",
+   "benefit": "免费模型/API额度",
+   "deadline": "未提供",
+   "deadline_at": null,
+   "card_required": "绑卡未确认",
+   "realname_required": "未确认+说明",
+   "auto_renewal": "未确认+说明",
+   "eligibility": "未确认+说明",
+   "official_url": "https://www.bilibili.com/zh-Hans/video/BV1S6KezyEMn/",
+   "source": "RSSHubB站免费额度线索+官方页核实 2026-12-24",
+   "discovered_at": "2026-12-23T11:00:02+08:00",
+   "status": "新发现",
+   "note": "未提供坑点；核实差异：无差异",
+   "verify_discrepancy": "无差异",
+   "claim_difficulty": "易",
+   "source_type": "社区首发",
+   "value_score": 50,
+   "detail_fields": {
+    "quota": {
+     "value": "59 %",
+     "evidence": "W/kط🞜m\u0017ҽ N cW4~%pe59 %N\"\u0019a\u001bD\"uI\u0007RC)^D@\u0019Z\u0005fHad1 Nd\u0018uc\u0017$Y\u000eko\u0000SD:}bje^_UkJ\u0018\\jK?\u0000'/v",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1S6KezyEMn/",
+     "magnitude": 59.0
+    },
+    "deadline": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1S6KezyEMn/"
+    },
+    "card": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1S6KezyEMn/"
+    },
+    "realname": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1S6KezyEMn/"
+    },
+    "claim_entry": {
+     "value": "未确认",
+     "evidence": "",
+     "source": "https://www.bilibili.com/zh-Hans/video/BV1S6KezyEMn/"
+    }
+   },
+   "detail_delta": 0,
+   "verified_at": "2026-12-24T22:01:22+08:00",
+   "repost_count": 0,
+   "repost_sources": [],
+   "has_referral": false,
+   "referral_note": "",
+   "invite_url": "",
+   "referral_link": false,
+   "form": "白嫖福利",
+   "domain": "AI额度",
+   "method": "有条件",
+   "pipeline": "ai",
+   "id": 756,
+   "featured": false
+  },
+  {
    "name": "Gpt2.5和香蕉生图模型免费使用",
    "category": "免费模型/API",
    "benefit": "每个新号都有免费额度，还可以当API调用",
