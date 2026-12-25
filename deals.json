@@ -1653,68 +1653,6 @@
    "featured": false
   },
   {
-   "name": "Mint Mobile 3-Month 6GB Plan for $10 per month",
-   "category": "免费模型/API",
-   "benefit": "3个月6GB流量，每月10美元，到期后可选择新的计划，起始价为15美元/月",
-   "deadline": "This deal ends December 24 at 12 AM EST",
-   "deadline_at": "2026-12-24T23:59:59+08:00",
-   "card_required": "需绑卡（（试用期后自动续费，领完关续费））",
-   "realname_required": "未确认+说明",
-   "auto_renewal": "是",
-   "eligibility": "未确认+说明",
-   "official_url": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html?iref=rss",
-   "source": "自动发现:dealnews.com线索+官方页核实 2026-12-23",
-   "discovered_at": "2026-12-23T11:14:24+08:00",
-   "status": "新发现",
-   "note": "活动真实，但需绑卡且可能需要实名认证",
-   "verify_discrepancy": "",
-   "claim_difficulty": "中",
-   "source_type": "媒体",
-   "value_score": 80,
-   "detail_fields": {
-    "quota": {
-     "value": "512GB",
-     "evidence": "Google Pixel 11 Pro 512GB is $869, down from $1,219. Refurbished iPhones start at $17",
-     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html",
-     "magnitude": 512.0
-    },
-    "deadline": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
-    },
-    "card": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
-    },
-    "realname": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
-    },
-    "claim_entry": {
-     "value": "未确认",
-     "evidence": "",
-     "source": "https://www.dealnews.com/Mint-Mobile-3-Month-6-GB-Plan-for-10-per-month-ending-soon-free-digital-delivery-w-eSIM/22530092.html"
-    }
-   },
-   "detail_delta": 0,
-   "verified_at": "2026-12-23T11:15:11+08:00",
-   "repost_count": 0,
-   "repost_sources": [],
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "有条件",
-   "pipeline": "ai",
-   "id": 701,
-   "featured": false
-  },
-  {
    "name": "OpenAI实时桌面操控Skydive免费体验",
    "category": "免费模型/API",
    "benefit": "每周最高免费使用1小时",
@@ -11381,37 +11319,6 @@
    "method": "试用",
    "pipeline": "ai",
    "id": 442,
-   "featured": false
-  },
-  {
-   "name": "Free Fast Delivery On Orders Above $30 (Some Exclusions), 1/2 Price Cancer Council, Hamilton SPF @ Chemist Warehouse",
-   "category": "免费模型/API",
-   "benefit": "订单满30美元以上免费快速配送，部分商品除外；Cancer Council和Hamilton防晒霜半价",
-   "deadline": "12/21/2026 - 12/24/2026",
-   "deadline_at": "2026-12-21T00:00:00Z/2026-12-24T23:59:59Z",
-   "card_required": "不绑卡",
-   "realname_required": "否",
-   "auto_renewal": "否",
-   "eligibility": "未确认+说明",
-   "official_url": "https://www.ozbargain.com.au/node/989815",
-   "source": "OzBargain线索+官方页核实 2026-12-21",
-   "discovered_at": "2026-12-21T17:09:24+08:00",
-   "status": "新发现",
-   "note": "活动真实，但未确认资格与地区限制",
-   "verify_discrepancy": "",
-   "claim_difficulty": "易",
-   "source_type": "社区首发",
-   "value_score": 80,
-   "verified_at": "2026-12-21T17:09:54+08:00",
-   "has_referral": false,
-   "referral_note": "",
-   "invite_url": "",
-   "referral_link": false,
-   "form": "白嫖福利",
-   "domain": "AI额度",
-   "method": "直接白嫖",
-   "pipeline": "ai",
-   "id": 437,
    "featured": false
   },
   {
